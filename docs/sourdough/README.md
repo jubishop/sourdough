@@ -50,6 +50,13 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **Crumb / texture:** Fine, tight crumb with scattered bigger upper pockets, a denser lower band, and **still a bit gummy after completely cooling**. The baker reports that fully cooling before slicing is always standard practice. This rules out premature slicing, while the history of extended baking makes insufficient oven time a less compelling leading explanation (without proving every loaf fully baked).
 - **Next priority:** The user agrees **fermentation is the main variable to investigate next**, given recent sluggish starter, levain, and bulk behavior. Record actual starter vigor, dough temperature, elapsed bulk time, dome/volume cues and endpoint; consider a controlled later-endpoint trial only when vigor is stable. **No new endpoint, hydration, or baking schedule has been approved and neither deployed recipe was changed.** See [November 21 bake notes](bakes/2026-11-21.md), which include the exterior and crumb photos.
 
+## Latest loaf-pan outcome and next trial — November 28, 2026
+
+- **Observed:** Decent loaf overall, but sticky crumb residue on the knife after full cooling. Insufficient drying is the baker's hypothesis, not a proven cause.
+- **Scoring:** The November 26 unscored loaf blew out the side; retain the lengthwise score (LP-1 evaluated).
+- **Next priority (LP-2):** 420 g main water (85.5% overall hydration), 45 min covered at 465°F from a cold oven, then 60 min uncovered at 315°F (15 minutes longer than the recipe reference). Hold other variables constant. This is intentionally a combined hydration/drying trial to avoid optimizing the lower hydration first.
+- See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). The site's Experiment already specifies higher hydration; this notes update does not modify either recipe.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -74,6 +81,8 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [November 17 — 30-minute covered trial, low apparent spring, and next 20/45-minute plan](bakes/2026-11-17.md)
 - [November 19 — slow fermentation, late expansion, 205°F at 20/45, and crumb review](bakes/2026-11-19.md)
 - [November 21 — some covered-phase expansion, tight slightly gummy crumb, and fermentation priority](bakes/2026-11-21.md)
+
+- [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
