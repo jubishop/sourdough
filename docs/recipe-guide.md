@@ -70,6 +70,15 @@ The user approved the full step text the same day, including the parchment
 peel and the hot-pan cue, which they had not specified. Both loaf pan
 recipes started identical, so the site shows no loaf pan experiment.
 
+On 2026-11-28, the user extended the loaf pan experiment's uncovered bake
+from 45 to 60 minutes at 315°F, an experiment only; the loaf pan baseline
+keeps 45 minutes. With the unchanged 45-minute covered bake, the timed bake
+totals 105 minutes. The November 28 loaf left sticky crumb on the knife, and
+the user suspects too little drying in the uncovered phase; they chose a
+longer rather than hotter bake to limit crust browning. It pairs with the
+experiment's 420 g dough water as trial LP-2; see the
+[November 28 bake record](sourdough/bakes/2026-11-28.md).
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

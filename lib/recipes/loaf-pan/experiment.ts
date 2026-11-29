@@ -60,10 +60,10 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-uncovered-bake',
     phase: 'Bake',
-    time: '45 min uncovered',
+    time: '60 min uncovered',
     icon: Flame,
     title: 'Finish uncovered at 315°F',
-    body: 'Lift off the top pan, lower the oven to 315°F, and bake for 45 minutes. The uncovered bake lets the crust dry and brown. Then remove the loaf pan from the oven.',
+    body: 'Lift off the top pan, lower the oven to 315°F, and bake for 60 minutes. The uncovered bake lets the crust dry and brown. Then remove the loaf pan from the oven.',
     cue: 'Both pans are extremely hot. Use dry oven mitts.',
   },
   {
