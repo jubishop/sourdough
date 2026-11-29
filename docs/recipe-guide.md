@@ -79,6 +79,16 @@ longer rather than hotter bake to limit crust browning. It pairs with the
 experiment's 420 g dough water as trial LP-2; see the
 [November 28 bake record](sourdough/bakes/2026-11-28.md).
 
+Later on 2026-11-28, the user added a silicone liner under the parchment in
+the loaf pan experiment, an experiment only; the loaf pan baseline still oils
+the pan directly. The experiment's squash-and-fold transfer sets the liner in
+the pan, then rubs the thin layer of avocado oil over the liner so the
+parchment sticks to it; the user chose oil on the liner over oil on the pan
+or no oil. The liner is meant to reduce the overly dark sides of the
+November 28 loaf by cutting contact heat from the cast-iron pan. It may also
+slow heating of the sides and base, working against the longer uncovered
+bake's extra drying; LP-2 watches the lower crumb's density for this.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
