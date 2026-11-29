@@ -55,7 +55,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **Observed:** Decent loaf overall, but sticky crumb residue on the knife after full cooling. Insufficient drying is the baker's hypothesis, not a proven cause.
 - **Scoring:** The November 26 unscored loaf blew out the side; retain the lengthwise score (LP-1 evaluated).
 - **Next priority (LP-2):** 420 g main water (85.5% overall hydration), 45 min covered at 465°F from a cold oven, then 60 min uncovered at 315°F (15 minutes longer than the recipe reference). Hold other variables constant. This is intentionally a combined hydration/drying trial to avoid optimizing the lower hydration first.
-- See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). The site's Experiment already specifies higher hydration; this notes update does not modify either recipe.
+- See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). Later on November 28, the site's loaf-pan Experiment was updated to match this plan; the baseline is unchanged. The record includes an exterior photo.
 
 ## Documentation rules
 
@@ -92,4 +92,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, and November 21 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, and November 28 photos. The October 29 photos remain unconfirmed.
