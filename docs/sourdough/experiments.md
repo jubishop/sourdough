@@ -12,7 +12,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 | ID | Experiment | Status |
 |---|---|---|
-| LP-1 | No scoring before baking | Proposed; not yet tested |
+| LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
+| LP-2 | Higher hydration with longer uncovered bake | Next planned trial; priority |
 
 ### LP-1 — No scoring
 
@@ -25,6 +26,20 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 **Test:** Omit scoring entirely; leave the dough surface intact when loading the covered pan into the cold oven. Keep the flour, dough mass, hydration, levain, salt, mixing, folds, bulk endpoint, shaping, cold proof, pan preparation, cover, and bake schedule identical to the scored control as far as practical. Record actual fermentation and baking conditions.
 
 **Assessment:** Compare cooled loaf height above the rim, dome shape and symmetry, uncontrolled cracks or side blowouts, crumb openness and uniformity, gumminess, and any compressed regions. Photograph the top, sides, and center slice consistently. Repeat a promising result before adopting it as the loaf-pan baseline.
+
+**Outcome (November 26):** The first loaf-pan loaf was baked without a score and blew out the side. The baker accepted that scoring is needed. Retain the longitudinal score. See the [November 28 record](bakes/2026-11-28.md) for the follow-up decision.
+
+### LP-2 — Higher hydration with longer uncovered bake
+
+**Status:** Agreed November 28; next planned loaf-pan trial. Prioritize establishing a workable higher-hydration formula before optimizing the drying schedule.
+
+**Motivation:** The November 28 loaf was decent but left sticky crumb residue on the knife after cooling. Inadequate moisture loss is a plausible but unproven explanation. The pan supports wetter dough, making increased hydration attractive for more open crumb and vertical rise.
+
+**Protocol:** Increase main water from 400 to 420 g (81.8% to 85.5% overall); keep 500 g flour, 100 g 100%-hydration levain, 12 g salt. Retain scoring and 45 min covered at 465°F from a cold oven. Extend the uncovered phase from 45 to 60 min at 315°F; hold other process parameters constant. This is a deliberate exception to one-variable testing: longer drying accommodates higher hydration without first optimizing the old formula. The current loaf-pan Experiment recipe already includes 420 g water; this documentation change does not modify the recipe code.
+
+**Assessment:** Compare cooled knife residue, chewiness, pore size/distribution, rise and crust. Optionally measure center temperature and pre-bake/cooled loaf weights. Improvement cannot be attributed independently to hydration or drying. If airier but sticky, adjust drying; if structure worsens, reconsider hydration. Repeat promising results before promoting to baseline. Consider 440 g water (89.1%) only as a subsequent trial.
+
+[November 28 bake and agreed next plan](bakes/2026-11-28.md).
 
 ## Experiment overview
 
