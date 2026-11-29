@@ -87,7 +87,13 @@ parchment sticks to it; the user chose oil on the liner over oil on the pan
 or no oil. The liner is meant to reduce the overly dark sides of the
 November 28 loaf by cutting contact heat from the cast-iron pan. It may also
 slow heating of the sides and base, working against the longer uncovered
-bake's extra drying; LP-2 watches the lower crumb's density for this.
+bake's extra drying.
+
+Later still on 2026-11-28, the user removed the liner from the loaf pan
+experiment, because it would not arrive in time for the next bake. They plan
+to add it in a later bake. The experiment again oils the pan directly, as the
+baseline does. The liner waits in the loaf-pan register as LP-3; see the
+[experiment register](sourdough/experiments.md#loaf-pan-experiments--separate-register).
 
 ## Autolyse water
 

@@ -13,7 +13,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | ID | Experiment | Status |
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
-| LP-2 | Higher hydration, longer uncovered bake, silicone liner | Next planned trial; priority |
+| LP-2 | Higher hydration with longer uncovered bake | Next planned trial; priority |
+| LP-3 | Silicone liner under the parchment | Deferred until the liner arrives; not in the next bake |
 
 ### LP-1 — No scoring
 
@@ -29,17 +30,29 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Outcome (November 26):** The first loaf-pan loaf was baked without a score and blew out the side. The baker accepted that scoring is needed. Retain the longitudinal score. See the [November 28 record](bakes/2026-11-28.md) for the follow-up decision.
 
-### LP-2 — Higher hydration, longer uncovered bake, silicone liner
+### LP-2 — Higher hydration with longer uncovered bake
 
 **Status:** Agreed November 28; next planned loaf-pan trial. Prioritize establishing a workable higher-hydration formula before optimizing the drying schedule.
 
 **Motivation:** The November 28 loaf was decent but left sticky crumb residue on the knife after cooling. Inadequate moisture loss is a plausible but unproven explanation. The pan supports wetter dough, making increased hydration attractive for more open crumb and vertical rise. The crumb photo shows good height and mostly small pores, with a denser lower quarter. The baker reports overly dark sides, supported by a dark lower-side band in the exterior photo; the top crust and opened longitudinal score look good.
 
-**Protocol:** Increase main water from 400 to 420 g (81.8% to 85.5% overall); keep 500 g flour, 100 g 100%-hydration levain, 12 g salt. Retain scoring and 45 min covered at 465°F from a cold oven. Extend the uncovered phase from 45 to 60 min at 315°F. Add a silicone liner inside the pan to reduce side browning (rated for 465°F; a single thin liner suggested; the parchment goes on top, with the avocado oil on the liner instead of the pan). Hold other process parameters constant. This is a deliberate three-variable exception to one-variable testing: longer drying accommodates higher hydration without first optimizing the old formula, and the liner may counter excessive contact browning. The loaf-pan Experiment recipe carries all three changes: 420 g water since November 27, and the 60-minute uncovered bake and the liner since November 28.
+**Protocol:** Increase main water from 400 to 420 g (81.8% to 85.5% overall); keep 500 g flour, 100 g 100%-hydration levain, 12 g salt. Retain scoring and 45 min covered at 465°F from a cold oven. Extend the uncovered phase from 45 to 60 min at 315°F. Hold other process parameters constant, including the pan preparation: avocado oil on the pan, then parchment. This is a deliberate two-variable exception to one-variable testing: longer drying accommodates higher hydration without first optimizing the old formula. The loaf-pan Experiment recipe carries both changes: 420 g water since November 27 and the 60-minute uncovered bake since November 28. A silicone liner was briefly part of LP-2 on November 28; the user removed it the same day because it would not arrive in time, and it is now LP-3.
 
-**Assessment:** Compare cooled knife residue, chewiness, pore size/distribution, rise and crust. Optionally measure center temperature and pre-bake/cooled loaf weights. Specifically compare side and bottom browning and lower-crumb density, since the liner could slow heat transfer. Improvement cannot be attributed independently to hydration, drying, or the liner. If airier but sticky, adjust drying; if structure worsens, reconsider hydration. Repeat promising results before promoting to baseline. Consider 440 g water (89.1%) only as a subsequent trial.
+**Assessment:** Compare cooled knife residue, chewiness, pore size/distribution, rise and crust. Optionally measure center temperature and pre-bake/cooled loaf weights. Compare side and bottom browning with the November 28 exterior photo. Improvement cannot be attributed independently to hydration or drying. If airier but sticky, adjust drying; if structure worsens, reconsider hydration. Repeat promising results before promoting to baseline. Consider 440 g water (89.1%) only as a subsequent trial.
 
 [November 28 bake and agreed next plan](bakes/2026-11-28.md).
+
+### LP-3 — Silicone liner under the parchment
+
+**Status:** Agreed November 28 and briefly put on the site's Experiment, then deferred the same day because the liner would not arrive in time for the next bake. The user plans to add it to a later bake. Not on either published recipe.
+
+**Question:** Does a silicone liner between the cast-iron pan and the parchment reduce the overly dark lower sides without making the lower crumb denser?
+
+**Rationale:** The November 28 loaf's lower sides were darker than the baker wanted, consistent with contact heat from the cast-iron pan. A liner may reduce that browning, but it may also slow heating of the sides and base.
+
+**Setup:** A single thin silicone liner rated for 465°F, set in the pan with the avocado oil rubbed on the liner instead of the pan, so the parchment sticks to it; the parchment goes on top as now.
+
+**Assessment:** Compare lower-side and bottom browning with the preceding loaf's photos, and check whether lower-crumb density increases.
 
 ## Experiment overview
 
