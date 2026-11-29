@@ -52,10 +52,10 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 ## Latest loaf-pan outcome and next trial — November 28, 2026
 
-- **Observed:** Decent loaf overall, but sticky crumb residue on the knife after full cooling. Insufficient drying is the baker's hypothesis, not a proven cause.
+- **Observed:** Decent loaf with sticky crumb residue after cooling and overly dark sides. Photos show good height, a clean score without a side blowout, predominantly small pores, a denser lower quarter and a dark lower-side band. Insufficient drying is the baker's hypothesis, not a proven cause.
 - **Scoring:** The November 26 unscored loaf blew out the side; retain the lengthwise score (LP-1 evaluated).
-- **Next priority (LP-2):** 420 g main water (85.5% overall hydration), 45 min covered at 465°F from a cold oven, then 60 min uncovered at 315°F (15 minutes longer than the recipe reference). Hold other variables constant. This is intentionally a combined hydration/drying trial to avoid optimizing the lower hydration first.
-- See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). Later on November 28, the site's loaf-pan Experiment was updated to match this plan; the baseline is unchanged. The record includes an exterior photo.
+- **Next priority (LP-2):** 420 g main water (85.5% overall hydration), 45 min covered at 465°F from a cold oven, then 60 min uncovered at 315°F (15 minutes longer than the recipe reference). Add a silicone liner inside the pan to reduce contact browning. Hold other variables constant. This is intentionally a three-variable exploratory trial to establish a workable higher-hydration formula with adequate drying and less side browning.
+- See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). Later on November 28, the site's loaf-pan Experiment was updated to match the hydration and bake duration; the liner is documented as a planned change only. The baseline is unchanged. The record includes an exterior photo and the crumb-photo assessment.
 
 ## Documentation rules
 
