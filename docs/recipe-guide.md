@@ -95,6 +95,13 @@ to add it in a later bake. The experiment again oils the pan directly, as the
 baseline does. The liner waits in the loaf-pan register as LP-3; see the
 [experiment register](sourdough/experiments.md#loaf-pan-experiments--separate-register).
 
+On 2026-11-30, the user switched the loaf pan experiment's mixing from the
+stand mixer's flat mixing paddle to its C-shaped bread paddle, for both the
+starter-and-salt dispersal and the flour, an experiment only; the loaf pan
+baseline and the Dutch oven path keep the mixing paddle. Mixing is a shared
+step, so the experiment edits its own copy, which already held the 420 g
+water. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
@@ -324,6 +331,9 @@ mix". Mixer speed and mixing time are not specified.
 
 On 2026-11-16, the experiment dropped the autolyse, so it has a single paddle
 mixing step; see [Autolyse water](#autolyse-water).
+
+On 2026-11-30, the loaf pan experiment switched to the C-shaped bread
+paddle; see [Loaf pan path](#loaf-pan-path).
 
 ## Proofing container and mixing bowl
 

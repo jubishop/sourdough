@@ -7,10 +7,11 @@ import { mixDough as sharedMixDough, motherRefresh, squashAndFold, wakeStarter }
 import type { Recipe, RecipeStep } from '../types';
 
 // The experiment's own copy of the shared mix step, with 420 g water instead of
-// 400 g. It keeps the step's ID so the comparison shows the change.
+// 400 g and the C-shaped bread paddle instead of the mixing paddle. It keeps the
+// step's ID so the comparison shows the change.
 const mixDough: RecipeStep = {
   ...sharedMixDough,
-  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during squash and fold.',
+  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the C-shaped bread paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the bread paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during squash and fold.',
   cue: 'The dough is at about 85.5% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 
