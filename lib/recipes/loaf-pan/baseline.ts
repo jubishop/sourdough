@@ -1,7 +1,7 @@
 // The loaf pan baseline: the tested loaf pan recipe the owner has confirmed as their best so far.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough, motherRefresh, squashAndFold, wakeStarter } from '../shared';
+import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
@@ -9,7 +9,7 @@ import type { Recipe, RecipeStep } from '../types';
 const steps: RecipeStep[] = [
   wakeStarter,
   mixDough,
-  squashAndFold('Before transferring the dough, rub a thin layer of avocado oil over the inside of your loaf pan so the parchment paper sticks to it. Then line the pan with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last round, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
+  stretchAndFold('Before transferring the dough, rub a thin layer of avocado oil over the inside of your loaf pan so the parchment paper sticks to it. Then line the pan with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',

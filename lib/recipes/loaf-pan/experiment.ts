@@ -3,7 +3,7 @@
 // what the experiment changes.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough as sharedMixDough, motherRefresh, squashAndFold, wakeStarter } from '../shared';
+import { mixDough as sharedMixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
 // The experiment's own copy of the shared mix step, with 420 g water instead of
@@ -11,7 +11,7 @@ import type { Recipe, RecipeStep } from '../types';
 // It keeps the step's ID so the comparison shows the change.
 const mixDough: RecipeStep = {
   ...sharedMixDough,
-  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then remove the paddle, turn the screw that sets how far the mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low. Immediately add 500 g King Arthur Golden Whole Wheat Flour and mix until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during squash and fold.',
+  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then remove the paddle, turn the screw that sets how far the mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low. Immediately add 500 g King Arthur Golden Whole Wheat Flour and mix until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
   cue: 'The dough is at about 85.5% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 
@@ -20,7 +20,7 @@ const mixDough: RecipeStep = {
 const steps: RecipeStep[] = [
   wakeStarter,
   mixDough,
-  squashAndFold('Before transferring the dough, rub a thin layer of avocado oil over the inside of your loaf pan so the parchment paper sticks to it. Then line the pan with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last round, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
+  stretchAndFold('Before transferring the dough, rub a thin layer of avocado oil over the inside of your loaf pan so the parchment paper sticks to it. Then line the pan with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',

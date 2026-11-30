@@ -1,13 +1,13 @@
 // The Dutch oven baseline: the tested recipe the owner has confirmed as their best so far.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough, motherRefresh, squashAndFold, wakeStarter } from '../shared';
+import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
 const steps: RecipeStep[] = [
   wakeStarter,
   mixDough,
-  squashAndFold('Before transferring the dough, spread a thin, even film of olive oil over the entire bottom and sides of your 2-quart proofing container. Leave no bare spots or pools of oil. After the last round, gently transfer the dough to the oiled container and cover it.'),
+  stretchAndFold('Before transferring the dough, spread a thin, even film of olive oil over the entire bottom and sides of your 2-quart proofing container. Leave no bare spots or pools of oil. After the last session, gently transfer the dough to the oiled container and cover it.'),
   {
     id: 'bulk',
     phase: 'Bulk fermentation',

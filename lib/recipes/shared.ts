@@ -30,18 +30,18 @@ export const mixDough: RecipeStep = {
   time: 'Mix until uniform',
   icon: Scale,
   title: 'Mix the dough',
-  body: 'In your stand mixer bowl, mix all 400 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during squash and fold.',
+  body: 'In your stand mixer bowl, mix all 400 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
   cue: 'The dough is at about 81.8% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 
-// Each path ends squash and fold with its own transfer, which closes the cue.
-export const squashAndFold = (transfer: string): RecipeStep => ({
+// Each path ends stretch and fold with its own transfer, which closes the cue.
+export const stretchAndFold = (transfer: string): RecipeStep => ({
   id: 'slap-and-fold',
   phase: 'Day 1',
-  time: '4–6 rounds · 30 min before each',
+  time: '4–6 sessions · 30 min before each',
   icon: RotateCcw,
-  title: 'Squash and fold',
-  body: 'Squash and fold for four to six rounds. In each round, first release the dough from the bowl with a bench scraper as needed, then do some Rubaud mixing, then as many squash and folds as you can before the dough becomes excessively tight and stiff. Rest 30 minutes before each round, starting after you mix in the flour.',
+  title: 'Stretch and fold',
+  body: 'Stretch and fold for four to six sessions. Rest 30 minutes before each session, starting after you mix in the flour.',
   cue: `During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
 });
 

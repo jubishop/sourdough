@@ -41,11 +41,12 @@ with a switch on the site. Steps 1–3 and the mother-starter refresh are
 shared; see [baking paths and recipe versions](recipe-versions.md). The
 loaf pan path has no bulk container, shaping, banneton, or preheat:
 
-- **Squash and fold:** the shared rounds, but before the transfer, line the
-  loaf pan with parchment paper that sticks out above the rim enough to lift
-  the baked loaf out by it. On 2026-11-23, the user added rubbing a thin
-  layer of avocado oil inside the pan first, so the parchment sticks to it. After the last round, transfer the dough straight
-  into the lined pan and cover it with plastic wrap.
+- **Stretch and fold:** the shared sessions, but before the transfer, line
+  the loaf pan with parchment paper that sticks out above the rim enough to
+  lift the baked loaf out by it. On 2026-11-23, the user added rubbing a thin
+  layer of avocado oil inside the pan first, so the parchment sticks to it.
+  After the last session, transfer the dough straight into the lined pan and
+  cover it with plastic wrap.
 - **Rise:** in the proofing box at 72–78°F, warmer finishing sooner, left
   undisturbed until the dough at the sides of the pan is 1 cm below the rim.
 - **Cold proof:** take off the plastic wrap, seal the pan in a large Ziploc
@@ -1777,6 +1778,15 @@ replace them. Leave the amount of Rubaud mixing unspecified, as the 2026-09-29
 entries under [Mixing starter and salt](#mixing-starter-and-salt) did. Keep
 four to six rounds, the 30-minute rest before each, and each path's transfer
 after the last round. The reason was not stated.
+
+Later on 2026-11-30, the user replaced squash and fold with plain stretch and
+fold in every path and recipe: four to six sessions, with no technique
+guidance beyond the name. This supersedes the Rubaud mixing, bench scraper,
+and squash-and-fold instructions above, including "as many as the dough
+allows". The step is now titled "Stretch and fold" and keeps the ID
+`slap-and-fold`. Keep the 30-minute rest before each session, the covered
+rests in the glass bowl, and each path's transfer after the last session.
+The reason was not stated.
 
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
