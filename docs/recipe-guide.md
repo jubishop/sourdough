@@ -104,6 +104,12 @@ then kept the flat paddle for the liquid the same day, because a C-shaped hook
 stirs plain liquid much less. Mixing is a shared step, so the experiment edits
 its own copy, which already held the 420 g water.
 
+Later on 2026-11-30, the user added the mixer adjustment the bread paddle
+needs: it does not reach as low in the bowl as the flat paddle, so after
+removing the flat paddle, turn the screw that sets how far the mixer head
+lowers a half turn (180°) tighter, then turn it back the same half turn after
+mixing with the bread paddle.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
