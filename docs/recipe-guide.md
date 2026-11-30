@@ -1768,6 +1768,16 @@ allows, the 30-minute rest before each round, and the covered rests in the
 mixing bowl. Transfer to the oiled proofing container after the last round.
 The reason was not stated.
 
+On 2026-11-30, the user added Rubaud mixing to every squash-and-fold round,
+in every path and recipe. Each round first releases the dough from the glass
+bowl with a bench scraper as needed, then does some Rubaud mixing, then as
+many squash and folds as the dough allows before it becomes excessively tight
+and stiff. The Rubaud work comes before the squash and folds and does not
+replace them. Leave the amount of Rubaud mixing unspecified, as the 2026-09-29
+entries under [Mixing starter and salt](#mixing-starter-and-salt) did. Keep
+four to six rounds, the 30-minute rest before each, and each path's transfer
+after the last round. The reason was not stated.
+
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
 Step 6, preheat is Step 7, and scoring/loading is Step 8. Covered bake,

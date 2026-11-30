@@ -41,7 +41,7 @@ export const squashAndFold = (transfer: string): RecipeStep => ({
   time: '4–6 rounds · 30 min before each',
   icon: RotateCcw,
   title: 'Squash and fold',
-  body: 'Squash and fold for four to six rounds. In each round, do as many squash and folds as you can before the dough becomes excessively tight and stiff. Rest 30 minutes before each round, starting after you mix in the flour.',
+  body: 'Squash and fold for four to six rounds. In each round, first release the dough from the bowl with a bench scraper as needed, then do some Rubaud mixing, then as many squash and folds as you can before the dough becomes excessively tight and stiff. Rest 30 minutes before each round, starting after you mix in the flour.',
   cue: `During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
 });
 
