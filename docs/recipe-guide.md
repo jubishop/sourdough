@@ -107,8 +107,9 @@ its own copy, which already held the 420 g water.
 Later on 2026-11-30, the user added the mixer adjustment the bread paddle
 needs: it does not reach as low in the bowl as the flat paddle, so after
 removing the flat paddle, turn the screw that sets how far the mixer head
-lowers a half turn (180°) tighter, then turn it back the same half turn after
-mixing with the bread paddle.
+lowers three-quarters of a turn (270°) tighter, then turn it back the same
+amount after mixing with the bread paddle. The user first said a half turn
+(180°), then chose 270° the same day.
 
 ## Autolyse water
 
