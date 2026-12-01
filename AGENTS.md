@@ -38,10 +38,11 @@ the production build; see the
 
 ## Baking paths and recipe versions
 
-The site has two baking paths, Dutch oven and loaf pan, which share steps 1–3
-and the mother-starter refresh. A change to a shared step changes both paths.
-For a step with a counterpart in both paths, such as the cold proof or the
-bakes, ask which path a change targets when the instruction does not say.
+The site has two baking paths, Dutch oven and loaf pan, which share the
+starter build, stretch and fold, and the mother-starter refresh. A change to a
+shared step changes both paths. For a step with a counterpart in both paths,
+such as mixing, the cold proof, or the bakes, ask which path a change targets
+when the instruction does not say.
 
 Each path has two recipes: the baseline, the owner's tested best, and the
 experiment, what they are trying on the next loaf. While a path's two match,

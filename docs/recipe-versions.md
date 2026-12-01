@@ -4,8 +4,8 @@ status: current
 
 # Baking paths and recipe versions
 
-The site holds two baking paths, Dutch oven and loaf pan, which share their
-first three steps and then part. Each path holds two complete recipes. The
+The site holds two baking paths, Dutch oven and loaf pan, which share the
+starter build and stretch and fold, then part. Each path holds two complete recipes. The
 baseline is the tested recipe. The experiment is what the owner is trying on
 the next loaf, and the site highlights every way it differs from that path's
 baseline. While a path's two recipes match, that path has no experiment, and
@@ -38,14 +38,18 @@ and to be asked which path a change targets when a step has a counterpart in
 both, because those steps could diverge. The loaf pan recipe itself is under
 [Loaf pan path](recipe-guide.md#loaf-pan-path).
 
+On 2026-12-01, the owner promoted a loaf pan experiment with its own mix step,
+420 g water and the bread paddle, so mixing now differs between the paths and
+counts as a step with a counterpart in both.
+
 ## Choose which recipe to change
 
 First choose the path:
 
-- **Shared steps:** the starter build, mixing, stretch and fold except its
-  closing transfer, and the mother-starter refresh change both paths at once.
-- **Steps with a counterpart in both paths:** such as the cold proof, the
-  bakes, the temperature check, the olive-oil brush, and the cooling rest. If
+- **Shared steps:** the starter build, stretch and fold except its closing
+  transfer, and the mother-starter refresh change both paths at once.
+- **Steps with a counterpart in both paths:** such as mixing, the cold proof,
+  the bakes, the temperature check, the olive-oil brush, and the cooling rest. If
   the owner's instruction does not name a path, ask: Dutch oven, loaf pan, or
   both. The owner set this rule on 2026-11-22.
 - **Steps only one path has:** such as the Dutch oven's preheat and shaping,
@@ -70,8 +74,9 @@ nor recipe, so a change to it needs no such question.
 ## Recipe files
 
 - [Shared steps](../lib/recipes/shared.ts) hold steps 1–3 and the
-  mother-starter refresh, written once. All four recipe files use them, so an
-  edit there reaches every path and recipe. Stretch and fold takes each path's
+  mother-starter refresh, written once. An edit there reaches every recipe
+  file that imports the step: all four, except that both loaf pan recipes
+  use their own copy of the mix step. Stretch and fold takes each path's
   closing transfer as an argument. To change a shared step in one experiment
   only, replace that file's import with an edited copy that keeps the step's
   ID. To change one for the baselines while an experiment keeps the old text,

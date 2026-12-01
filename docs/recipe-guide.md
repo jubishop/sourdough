@@ -71,39 +71,28 @@ The user approved the full step text the same day, including the parchment
 peel and the hot-pan cue, which they had not specified. Both loaf pan
 recipes started identical, so the site shows no loaf pan experiment.
 
-On 2026-11-28, the user extended the loaf pan experiment's uncovered bake
-from 45 to 60 minutes at 315°F, an experiment only; the loaf pan baseline
-keeps 45 minutes. With the unchanged 45-minute covered bake, the timed bake
+On 2026-11-28, the user extended the loaf pan uncovered bake from 45 to 60
+minutes at 315°F. With the unchanged 45-minute covered bake, the timed bake
 totals 105 minutes. The November 28 loaf left sticky crumb on the knife, and
 the user suspects too little drying in the uncovered phase; they chose a
 longer rather than hotter bake to limit crust browning. It pairs with the
-experiment's 420 g dough water as trial LP-2; see the
+420 g dough water as trial LP-2; see the
 [November 28 bake record](sourdough/bakes/2026-11-28.md).
 
-Later on 2026-11-28, the user added a silicone liner under the parchment in
-the loaf pan experiment, an experiment only; the loaf pan baseline still oils
-the pan directly. The experiment's squash-and-fold transfer sets the liner in
-the pan, then rubs the thin layer of avocado oil over the liner so the
-parchment sticks to it; the user chose oil on the liner over oil on the pan
-or no oil. The liner is meant to reduce the overly dark sides of the
-November 28 loaf by cutting contact heat from the cast-iron pan. It may also
-slow heating of the sides and base, working against the longer uncovered
-bake's extra drying.
-
-Later still on 2026-11-28, the user removed the liner from the loaf pan
-experiment, because it would not arrive in time for the next bake. They plan
-to add it in a later bake. The experiment again oils the pan directly, as the
-baseline does. The liner waits in the loaf-pan register as LP-3; see the
+Later on 2026-11-28, the user briefly added a silicone liner under the
+parchment to the loaf pan experiment, with the avocado oil rubbed on the liner,
+to cut contact heat from the cast-iron pan. They removed it the same day
+because it would not arrive in time for the next bake, and plan to add it in a
+later bake. The pan is still oiled directly. The liner waits as LP-3 in the
 [experiment register](sourdough/experiments.md#loaf-pan-experiments--separate-register).
 
-On 2026-11-30, the user switched the loaf pan experiment to the stand
-mixer's C-shaped bread paddle for mixing in the flour, an experiment only; the
-loaf pan baseline and the Dutch oven path keep the flat mixing paddle
-throughout. The flat paddle still disperses the starter and dissolves the salt
+On 2026-11-30, the user switched the loaf pan mix to the stand mixer's
+C-shaped bread paddle for mixing in the flour; the Dutch oven path keeps the
+flat mixing paddle throughout. The flat paddle still disperses the starter and dissolves the salt
 in the water first: the user first chose the bread paddle for both stages,
 then kept the flat paddle for the liquid the same day, because a C-shaped hook
-stirs plain liquid much less. Mixing is a shared step, so the experiment edits
-its own copy, which already held the 420 g water.
+stirs plain liquid much less. The loaf pan path uses its own copy of the
+shared mix step, which already held the 420 g water.
 
 Later on 2026-11-30, the user added the mixer adjustment the bread paddle
 needs: it does not reach as low in the bowl as the flat paddle, so after
@@ -112,12 +101,28 @@ lowers three-quarters of a turn (270°) tighter, then turn it back the same
 amount after mixing with the bread paddle. The user first said a half turn
 (180°), then chose 270° the same day.
 
-On 2026-12-01, the user switched the loaf pan experiment to the bread paddle
-for the whole mix, superseding the flat paddle for the liquid: adjust the
-screw and attach the bread paddle first, disperse the starter and dissolve the
-salt in the water with it, then add the flour and keep mixing. Turn the screw
-back afterward, as before. The loaf pan baseline and the Dutch oven path keep
-the flat mixing paddle throughout. The reason was not stated.
+On 2026-12-01, the user switched the loaf pan mix to the bread paddle for the
+whole mix, superseding the flat paddle for the liquid: adjust the screw and
+attach the bread paddle first, disperse the starter and dissolve the salt in
+the water with it, then add the flour and keep mixing. Turn the screw back
+afterward, as before. The Dutch oven path keeps the flat mixing paddle
+throughout. The reason was not stated.
+
+The 420 g water, the bread paddle, and the 60-minute uncovered bake began as
+loaf pan experiments, and the user promoted them to the baseline on
+2026-12-01. Their loaf had more lift and larger holes but more gumminess; see
+the [December 1 bake record](sourdough/bakes/2026-12-01.md).
+
+Later on 2026-12-01, the user started a new loaf pan experiment, trial LP-4,
+to dry the loaf out more: for the final 20 of the 60 uncovered minutes, take
+the pan out, lift the loaf out by the parchment, peel the parchment away from
+its sides, and bake the loaf on its parchment directly on the oven rack at
+315°F. The parchment stays underneath to keep the rack clean. The pan's
+uncovered bake drops to 40 minutes, a new `pan-rack-bake` step holds the final
+20, and the cooling step only peels the parchment off the base, since the loaf
+is already out of the pan. A hotter 340°F finish was considered and rejected
+for crust browning. Closing the oven door while the loaf is out and the
+hot-loaf cue were added to the step text without being specified.
 
 ## Autolyse water
 
@@ -179,10 +184,10 @@ during the autolyse: 80% hydration before levain and about 81.8% total
 hydration with 100 g of levain, before any water from wet hands. Keep the
 stated hydration based on the weighed water only.
 
-On 2026-11-27, the user set the loaf pan experiment's dough water to 420 g,
-an experiment only; the loaf pan baseline and both Dutch oven recipes keep
-400 g. The reason was not stated. The experiment replaces the shared `mix`
-step with its own copy, keeping the step's ID: mix all 420 g water with the
+On 2026-11-27, the user set the loaf pan dough water to 420 g; both Dutch
+oven recipes keep 400 g. The reason was not stated. It began as an experiment,
+and the user promoted it to the baseline on 2026-12-01. The loaf pan recipes
+replace the shared `mix` step with their own copy, keeping the step's ID: mix all 420 g water with the
 starter and salt, for about 85.5% total hydration (470 g water, 550 g
 flour), before any water from wet hands.
 
@@ -349,7 +354,7 @@ mix". Mixer speed and mixing time are not specified.
 On 2026-11-16, the experiment dropped the autolyse, so it has a single paddle
 mixing step; see [Autolyse water](#autolyse-water).
 
-On 2026-11-30, the loaf pan experiment switched to the C-shaped bread
+On 2026-11-30, the loaf pan recipe switched to the C-shaped bread
 paddle for mixing in the flour, and on 2026-12-01 for the whole mix; see
 [Loaf pan path](#loaf-pan-path).
 

@@ -13,9 +13,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | ID | Experiment | Status |
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
-| LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess |
+| LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
 | LP-3 | Silicone liner under the parchment | Deferred; separate from next trial |
-| LP-4 | Out-of-pan finish at unchanged temperature and duration | Next planned trial; priority |
+| LP-4 | Out-of-pan finish at unchanged temperature and duration | On the site's loaf-pan Experiment; next planned trial |
 
 ### LP-1 — No scoring
 
@@ -33,7 +33,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-2 — Higher hydration with longer uncovered bake
 
-**Status:** Agreed November 28; tested December 1. Improved lift and crumb openness, but increased gumminess. Retain 420 g for the next drying trial (LP-4).
+**Status:** Agreed November 28; tested December 1. Improved lift and crumb openness, but increased gumminess. Retain 420 g for the next drying trial (LP-4). Later on December 1, the user promoted the loaf-pan Experiment, LP-2 and the bread paddle, to the loaf-pan Baseline.
 
 **Motivation:** The November 28 loaf was decent but left sticky crumb residue on the knife after cooling. Inadequate moisture loss is a plausible but unproven explanation. The pan supports wetter dough, making increased hydration attractive for more open crumb and vertical rise. The crumb photo shows good height and mostly small pores, with a denser lower quarter. The baker reports overly dark sides, supported by a dark lower-side band in the exterior photo; the top crust and opened longitudinal score look good.
 
@@ -59,7 +59,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-4 — Out-of-pan finish
 
-**Status:** Agreed December 1; next planned loaf-pan trial. Not yet applied to the published Experiment recipe.
+**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish.
 
 **Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains at 85.5% hydration?
 

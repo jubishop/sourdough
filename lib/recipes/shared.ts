@@ -1,7 +1,7 @@
-// What both paths share, written once: steps 1–3 and the mother-starter refresh.
-// Every recipe file uses these, so a change here changes the Dutch oven and loaf
-// pan recipes alike. An experiment that changes one for its path alone
-// replaces the import with its own edited copy, keeping the step's ID.
+// Steps 1–3 and the mother-starter refresh, written once. A change here reaches
+// every recipe file that imports the step. A recipe that changes one for its
+// path alone replaces the import with its own edited copy, keeping the step's
+// ID, as both loaf pan recipes do for the mix step.
 import { RotateCcw, Scale, Sprout } from 'lucide-react';
 
 import type { Recipe, RecipeStep } from './types';
