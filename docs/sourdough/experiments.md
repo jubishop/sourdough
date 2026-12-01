@@ -65,7 +65,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Control:** December 1 LP-2 loaf: 420 g main water, 45 min covered at 465°F from a cold oven, 60 min uncovered in the pan at 315°F.
 
-**Test:** Hold the formula and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 40 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 20 min at 315°F. Total bake time and temperatures remain unchanged. Do not add the silicone liner during this trial.
+**Test:** Hold the formula and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 30 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 30 min at 315°F. Total bake time and temperatures remain unchanged. The split was first agreed as 40 min in the pan and 20 on the rack; later on December 1, the user lengthened the rack finish to 30 min. Do not add the silicone liner during this trial.
 
 **Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes.
 

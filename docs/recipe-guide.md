@@ -124,6 +124,11 @@ is already out of the pan. A hotter 340°F finish was considered and rejected
 for crust browning. Closing the oven door while the loaf is out and the
 hot-loaf cue were added to the step text without being specified.
 
+Later on 2026-12-01, the user lengthened the experiment's rack finish to the
+final 30 of the 60 uncovered minutes, so the pan's uncovered bake drops to 30
+minutes. Total bake time and temperatures are unchanged. The reason was not
+stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
