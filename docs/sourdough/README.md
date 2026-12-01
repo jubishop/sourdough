@@ -57,6 +57,12 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **Next priority (LP-2):** 420 g main water (85.5% overall hydration), 45 min covered at 465°F from a cold oven, then 60 min uncovered at 315°F (15 minutes longer than the recipe reference). Hold other variables constant. This is intentionally a two-variable exploratory trial to establish a workable higher-hydration formula with adequate drying. A silicone liner to reduce the dark sides is deferred to a later bake (LP-3) because it will not arrive in time. On November 30 the user also switched the Experiment to the C-shaped bread paddle for mixing in the flour, a third change, and on December 1 to the bread paddle for the whole mix, levain and salt dispersal included.
 - See [November 28 bake record](bakes/2026-11-28.md) and [loaf-pan register](experiments.md#loaf-pan-experiments--separate-register). Later on November 28, the site's loaf-pan Experiment was updated to match LP-2; the liner was added and then removed the same day. The baseline is unchanged. The record includes an exterior photo and the crumb-photo assessment.
 
+## Latest loaf-pan outcome and next trial — December 1, 2026
+
+- **LP-2 result:** 420 g water (85.5% hydration) and 60 minutes uncovered at 315°F yielded more lift and larger crumb holes, but increased gumminess. The bread paddle change is considered an ease-of-operation change by the baker.
+- **Next trial (LP-4):** Hold hydration, temperature, and total baking time constant: 45 min covered at 465°F from cold, 40 min uncovered in pan at 315°F, then 20 min out of pan on the oven rack at 315°F. Peel parchment away from the sides but leave it underneath. Avoid the proposed 340°F finish because of crust-browning concerns. LP-3 remains separate.
+- See [December 1 bake record](bakes/2026-12-01.md). No recipe code changed; photos will be added separately.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -83,6 +89,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [November 21 — some covered-phase expansion, tight slightly gummy crumb, and fermentation priority](bakes/2026-11-21.md)
 
 - [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
+- [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 

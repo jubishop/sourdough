@@ -13,8 +13,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | ID | Experiment | Status |
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
-| LP-2 | Higher hydration with longer uncovered bake | Next planned trial; priority |
-| LP-3 | Silicone liner under the parchment | Deferred until the liner arrives; not in the next bake |
+| LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess |
+| LP-3 | Silicone liner under the parchment | Deferred; separate from next trial |
+| LP-4 | Out-of-pan finish at unchanged temperature and duration | Next planned trial; priority |
 
 ### LP-1 — No scoring
 
@@ -32,15 +33,17 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-2 — Higher hydration with longer uncovered bake
 
-**Status:** Agreed November 28; next planned loaf-pan trial. Prioritize establishing a workable higher-hydration formula before optimizing the drying schedule.
+**Status:** Agreed November 28; tested December 1. Improved lift and crumb openness, but increased gumminess. Retain 420 g for the next drying trial (LP-4).
 
 **Motivation:** The November 28 loaf was decent but left sticky crumb residue on the knife after cooling. Inadequate moisture loss is a plausible but unproven explanation. The pan supports wetter dough, making increased hydration attractive for more open crumb and vertical rise. The crumb photo shows good height and mostly small pores, with a denser lower quarter. The baker reports overly dark sides, supported by a dark lower-side band in the exterior photo; the top crust and opened longitudinal score look good.
 
-**Protocol:** Increase main water from 400 to 420 g (81.8% to 85.5% overall); keep 500 g flour, 100 g 100%-hydration levain, 12 g salt. Retain scoring and 45 min covered at 465°F from a cold oven. Extend the uncovered phase from 45 to 60 min at 315°F. Hold other process parameters constant, including the pan preparation: avocado oil on the pan, then parchment. This is a deliberate two-variable exception to one-variable testing: longer drying accommodates higher hydration without first optimizing the old formula. The loaf-pan Experiment recipe carries both changes: 420 g water since November 27 and the 60-minute uncovered bake since November 28. A silicone liner was briefly part of LP-2 on November 28; the user removed it the same day because it would not arrive in time, and it is now LP-3. On November 30, the user also switched the Experiment to the C-shaped bread paddle for mixing in the flour, a third changed variable, and on December 1 to the bread paddle for the whole mix, levain and salt dispersal included.
+**Protocol:** Increase main water from 400 to 420 g (81.8% to 85.5% overall); keep 500 g flour, 100 g 100%-hydration levain, 12 g salt. Retain scoring and 45 min covered at 465°F from a cold oven. Extend the uncovered phase from 45 to 60 min at 315°F. Hold other process parameters constant, including the pan preparation: avocado oil on the pan, then parchment. This is a deliberate two-variable exception to one-variable testing: longer drying accommodates higher hydration without first optimizing the old formula. The loaf-pan Experiment recipe carries both changes: 420 g water since November 27 and the 60-minute uncovered bake since November 28. A silicone liner was briefly part of LP-2 on November 28; the user removed it the same day because it would not arrive in time, and it is now LP-3. On November 30, the user also switched the Experiment to the C-shaped bread paddle for mixing in the flour, and on December 1 to the bread paddle for the whole mix, levain and salt dispersal included. The baker clarified December 1 that this is an ease-of-operation change, not an intended experimental variable.
 
 **Assessment:** Compare cooled knife residue, chewiness, pore size/distribution, rise and crust. Optionally measure center temperature and pre-bake/cooled loaf weights. Compare side and bottom browning with the November 28 exterior photo. Improvement cannot be attributed independently to hydration or drying. If airier but sticky, adjust drying; if structure worsens, reconsider hydration. Repeat promising results before promoting to baseline. Consider 440 g water (89.1%) only as a subsequent trial.
 
 [November 28 bake and agreed next plan](bakes/2026-11-28.md).
+
+**Outcome (December 1):** The baker reports increased vertical lift and larger crumb holes, but greater gumminess despite the 60-minute uncovered bake. Keep 420 g while testing the out-of-pan finish rather than raising hydration or oven temperature immediately. See [December 1 bake record](bakes/2026-12-01.md).
 
 ### LP-3 — Silicone liner under the parchment
 
@@ -53,6 +56,20 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 **Setup:** A single thin silicone liner rated for 465°F, set in the pan with the avocado oil rubbed on the liner instead of the pan, so the parchment sticks to it; the parchment goes on top as now.
 
 **Assessment:** Compare lower-side and bottom browning with the preceding loaf's photos, and check whether lower-crumb density increases.
+
+### LP-4 — Out-of-pan finish
+
+**Status:** Agreed December 1; next planned loaf-pan trial. Not yet applied to the published Experiment recipe.
+
+**Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains at 85.5% hydration?
+
+**Control:** December 1 LP-2 loaf: 420 g main water, 45 min covered at 465°F from a cold oven, 60 min uncovered in the pan at 315°F.
+
+**Test:** Hold the formula and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 40 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 20 min at 315°F. Total bake time and temperatures remain unchanged. Do not add the silicone liner during this trial.
+
+**Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes.
+
+[December 1 bake and next-bake decision](bakes/2026-12-01.md).
 
 ## Experiment overview
 
