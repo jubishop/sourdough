@@ -7,11 +7,11 @@ import { mixDough as sharedMixDough, motherRefresh, stretchAndFold, wakeStarter 
 import type { Recipe, RecipeStep } from '../types';
 
 // The experiment's own copy of the shared mix step, with 420 g water instead of
-// 400 g and the C-shaped bread paddle instead of the mixing paddle for the flour.
+// 400 g and the C-shaped bread paddle instead of the mixing paddle throughout.
 // It keeps the step's ID so the comparison shows the change.
 const mixDough: RecipeStep = {
   ...sharedMixDough,
-  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then remove the paddle, turn the screw that sets how far the mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low. Immediately add 500 g King Arthur Golden Whole Wheat Flour and mix until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
+  body: 'Turn the screw that sets how far your stand mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low as the flat paddle. In the mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the bread paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and keep mixing until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the flat paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
   cue: 'The dough is at about 85.5% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 

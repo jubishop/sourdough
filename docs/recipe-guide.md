@@ -112,6 +112,13 @@ lowers three-quarters of a turn (270°) tighter, then turn it back the same
 amount after mixing with the bread paddle. The user first said a half turn
 (180°), then chose 270° the same day.
 
+On 2026-12-01, the user switched the loaf pan experiment to the bread paddle
+for the whole mix, superseding the flat paddle for the liquid: adjust the
+screw and attach the bread paddle first, disperse the starter and dissolve the
+salt in the water with it, then add the flour and keep mixing. Turn the screw
+back afterward, as before. The loaf pan baseline and the Dutch oven path keep
+the flat mixing paddle throughout. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
@@ -343,7 +350,8 @@ On 2026-11-16, the experiment dropped the autolyse, so it has a single paddle
 mixing step; see [Autolyse water](#autolyse-water).
 
 On 2026-11-30, the loaf pan experiment switched to the C-shaped bread
-paddle for mixing in the flour; see [Loaf pan path](#loaf-pan-path).
+paddle for mixing in the flour, and on 2026-12-01 for the whole mix; see
+[Loaf pan path](#loaf-pan-path).
 
 ## Proofing container and mixing bowl
 
