@@ -61,7 +61,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - **LP-2 result:** 420 g water (85.5% hydration) and 60 minutes uncovered at 315°F yielded more lift and larger crumb holes, but increased gumminess. The bread paddle change is considered an ease-of-operation change by the baker.
 - **Next trial (LP-4):** Hold hydration, temperature, and total baking time constant: 45 min covered at 465°F from cold, 40 min uncovered in pan at 315°F, then 20 min out of pan on the oven rack at 315°F. Peel parchment away from the sides but leave it underneath. Avoid the proposed 340°F finish because of crust-browning concerns. LP-3 remains separate.
-- See [December 1 bake record](bakes/2026-12-01.md). Later on December 1, the user promoted the LP-2 Experiment, bread paddle included, to the site's loaf-pan Baseline and put LP-4 on the loaf-pan Experiment. Photos will be added separately.
+- See [December 1 bake record](bakes/2026-12-01.md). Later on December 1, the user promoted the LP-2 Experiment, bread paddle included, to the site's loaf-pan Baseline and put LP-4 on the loaf-pan Experiment. The record includes the exterior and crumb photos.
 
 ## Documentation rules
 
@@ -99,4 +99,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, and November 28 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, and December 1 photos. The October 29 photos remain unconfirmed.
