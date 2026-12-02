@@ -59,15 +59,15 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-4 — Out-of-pan finish
 
-**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish.
+**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish.
 
-**Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains at 85.5% hydration?
+**Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains of higher hydration?
 
 **Control:** December 1 LP-2 loaf: 420 g main water, 45 min covered at 465°F from a cold oven, 60 min uncovered in the pan at 315°F.
 
-**Test:** Hold the formula and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 30 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 30 min at 315°F. Total bake time and temperatures remain unchanged. The split was first agreed as 40 min in the pan and 20 on the rack; later on December 1, the user lengthened the rack finish to 30 min. Do not add the silicone liner during this trial.
+**Test:** Hold salt, flour, levain, and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 30 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 30 min at 315°F. Total bake time and temperatures remain unchanged. The split was first agreed as 40 min in the pan and 20 on the rack; later on December 1, the user lengthened the rack finish to 30 min. Later still, the user raised main water from 420 to 450 g (85.5% to 90.9% overall), knowingly making this a two-variable trial against the advice to hold 420 g. Do not add the silicone liner during this trial.
 
-**Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes.
+**Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes. With 450 g water, a change in gumminess or structure cannot be attributed independently to the finish or the hydration.
 
 [December 1 bake and next-bake decision](bakes/2026-12-01.md).
 

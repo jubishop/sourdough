@@ -129,6 +129,13 @@ final 30 of the 60 uncovered minutes, so the pan's uncovered bake drops to 30
 minutes. Total bake time and temperatures are unchanged. The reason was not
 stated.
 
+Later on 2026-12-01, the user raised the experiment's dough water from 420 g
+to 450 g, for about 90.9% total hydration (500 g water, 550 g flour), before
+any water from wet hands; the baseline keeps 420 g. The user chose this
+knowing the December 1 bake record had advised holding 420 g while LP-4 tests
+the rack finish, so the next loaf changes both hydration and the finish. The
+reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
