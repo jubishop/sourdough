@@ -1,8 +1,7 @@
 // Steps 1–3 and the mother-starter refresh, written once. A change here reaches
 // every recipe file that imports the step. A recipe that changes one for its
 // path alone replaces the import with its own edited copy, keeping the step's
-// ID, as both loaf pan recipes do for the mix step and the loaf pan experiment
-// does for stretch and fold.
+// ID.
 import { RotateCcw, Scale, Sprout } from 'lucide-react';
 
 import type { Recipe, RecipeStep } from './types';
@@ -31,18 +30,18 @@ export const mixDough: RecipeStep = {
   time: 'Mix until uniform',
   icon: Scale,
   title: 'Mix the dough',
-  body: 'In your stand mixer bowl, mix all 400 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
-  cue: 'The dough is at about 81.8% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
+  body: 'In your stand mixer bowl, mix all 450 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.',
+  cue: 'The dough is at about 90.9% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 
 // Each path ends stretch and fold with its own transfer, which closes the cue.
 export const stretchAndFold = (transfer: string): RecipeStep => ({
   id: 'slap-and-fold',
   phase: 'Day 1',
-  time: '4–6 sessions · 30 min before each',
+  time: '4–6 sessions · 20–30 min before each',
   icon: RotateCcw,
   title: 'Stretch and fold',
-  body: 'Stretch and fold for four to six sessions. Rest 30 minutes before each session, starting after you mix in the flour.',
+  body: 'Stretch and fold for four to six sessions, using the Rubaud method in every session. Rest 20–30 minutes before each session, starting after the Rubaud round at the end of mixing.',
   cue: `During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
 });
 

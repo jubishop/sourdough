@@ -113,60 +113,69 @@ loaf pan experiments, and the user promoted them to the baseline on
 2026-12-01. Their loaf had more lift and larger holes but more gumminess; see
 the [December 1 bake record](sourdough/bakes/2026-12-01.md).
 
-Later on 2026-12-01, the user started a new loaf pan experiment, trial LP-4,
-to dry the loaf out more: for the final 20 of the 60 uncovered minutes, take
-the pan out, lift the loaf out by the parchment, peel the parchment away from
-its sides, and bake the loaf on its parchment directly on the oven rack at
-315°F. The parchment stays underneath to keep the rack clean. The pan's
-uncovered bake drops to 40 minutes, a new `pan-rack-bake` step holds the final
-20, and the cooling step only peels the parchment off the base, since the loaf
-is already out of the pan. A hotter 340°F finish was considered and rejected
-for crust browning. Closing the oven door while the loaf is out and the
-hot-loaf cue were added to the step text without being specified.
+Later on 2026-12-01, the user started trial LP-4 to dry the loaf out more:
+for the final 20 of the 60 uncovered minutes, take the pan out, lift the loaf
+out by the parchment, peel the parchment away from its sides, and bake the
+loaf on its parchment directly on the oven rack at 315°F. The parchment stays
+underneath to keep the rack clean. The pan's uncovered bake drops to 40
+minutes, a new `pan-rack-bake` step holds the final 20, and the cooling step
+only peels the parchment off the base, since the loaf is already out of the
+pan. A hotter 340°F finish was considered and rejected for crust browning.
+Closing the oven door while the loaf is out and the hot-loaf cue were added to
+the step text without being specified.
 
-Later on 2026-12-01, the user lengthened the experiment's rack finish to the
-final 30 of the 60 uncovered minutes, so the pan's uncovered bake drops to 30
-minutes. Total bake time and temperatures are unchanged. The reason was not
-stated.
+Later on 2026-12-01, the user lengthened the rack finish to the final 30 of
+the 60 uncovered minutes, so the pan's uncovered bake drops to 30 minutes.
+Total bake time and temperatures are unchanged. The reason was not stated.
 
-Later on 2026-12-01, the user raised the experiment's dough water from 420 g
-to 450 g, for about 90.9% total hydration (500 g water, 550 g flour), before
-any water from wet hands; the baseline keeps 420 g. The user chose this
-knowing the December 1 bake record had advised holding 420 g while LP-4 tests
-the rack finish, so the next loaf changes both hydration and the finish. The
-reason was not stated.
+Later on 2026-12-01, the user raised the loaf pan dough water from 420 g to
+450 g, for about 90.9% total hydration (500 g water, 550 g flour), before any
+water from wet hands. The user chose this knowing the December 1 bake record
+had advised holding 420 g while LP-4 tests the rack finish, so the next loaf
+changes both hydration and the finish. The reason was not stated.
 
-Later still on 2026-12-01, the user added the silicone liner, trial LP-3, to
-the experiment: set the liner inside the loaf pan, then line it with
-parchment. The user dropped the avocado oil, judging it no longer needed with
-the liner; the November 28 version had rubbed the oil on the liner instead.
-The baseline still oils the pan directly and has no liner. The next loaf
-therefore changes hydration, the rack finish, and the liner at once.
+Later still on 2026-12-01, the user added the silicone liner, trial LP-3: set
+the liner inside the loaf pan, then line it with parchment. The user dropped
+the avocado oil, judging it no longer needed with the liner; the November 28
+version had rubbed the oil on the liner instead. The next loaf therefore
+changes hydration, the rack finish, and the liner at once.
 
-On 2026-12-02, the user shortened the experiment's rest before each stretch
-and fold session from 30 minutes to 20–30 minutes, saying only that much is
-needed. The experiment holds its own copy of the shared step for this; the
-loaf pan baseline and both Dutch oven recipes keep 30 minutes.
+On 2026-12-02, the user shortened the loaf pan rest before each stretch and
+fold session from 30 minutes to 20–30 minutes, saying only that much is
+needed.
 
-Later on 2026-12-02, the user added a round of Rubaud mixing to the
-experiment, done in the glass bowl immediately after the dough moves into it
-from the mixer, at the end of the mix step. The amount is left unspecified,
-as in earlier Rubaud entries. The first stretch and fold rest now starts
-after the Rubaud mixing rather than after the flour is mixed in, which the
-user did not specify. The reason was not stated.
+Later on 2026-12-02, the user added a round of Rubaud mixing to the loaf pan
+mix, done in the glass bowl immediately after the dough moves into it from the
+mixer, at the end of the mix step. The amount is left unspecified, as in
+earlier Rubaud entries. The first stretch and fold rest now starts after the
+Rubaud mixing rather than after the flour is mixed in, which the user did not
+specify. The reason was not stated.
 
-Later on 2026-12-02, the user said every stretch and fold session in the
-experiment should use the Rubaud method. The step keeps its title and says to
-use the Rubaud method in every session, in the user's words, without saying
-whether it replaces the stretching and folding or joins it. The first rest
-is now timed from "the Rubaud round at the end of mixing" to tell that round
-apart from the sessions. The reason was not stated.
+Later on 2026-12-02, the user said every loaf pan stretch and fold session
+should use the Rubaud method. The step keeps its title and says to use the
+Rubaud method in every session, in the user's words, without saying whether
+it replaces the stretching and folding or joins it. The first rest is now
+timed from "the Rubaud round at the end of mixing" to tell that round apart
+from the sessions. The reason was not stated.
 
-Later on 2026-12-02, the user returned the experiment to the flat mixing
-paddle for the whole mix, superseding the C-shaped bread paddle there. The
+Later on 2026-12-02, the user returned the loaf pan mix to the flat mixing
+paddle for the whole mix, superseding the C-shaped bread paddle. The
 mixer-head screw adjustment, needed only for the bread paddle, is gone from
-the step, which now uses the same paddle wording as the Dutch oven's mix. The
-loaf pan baseline keeps the bread paddle. The reason was not stated.
+the step. The reason was not stated.
+
+The 450 g water, the flat paddle, the Rubaud round and Rubaud stretch and fold
+with 20–30-minute rests, the silicone liner without avocado oil, and the rack
+finish began as loaf pan experiments, and the user promoted them to the
+baseline on 2026-12-02. No bake record of this combination existed when it was
+promoted.
+
+The same day, the user made the Dutch oven path the same as the loaf pan path
+until the transfer that closes stretch and fold, where the Dutch oven dough
+goes into the oiled proofing container instead of the lined loaf pan. Both
+paths again use the shared mix and stretch and fold steps. For the Dutch oven,
+this supersedes 400 g water (about 81.8% total hydration), the 30-minute
+rests, and plain stretch and fold. Its oiled container, bulk target, shaping,
+and bake are unchanged. The reason was not stated.
 
 ## Autolyse water
 
@@ -231,9 +240,15 @@ stated hydration based on the weighed water only.
 On 2026-11-27, the user set the loaf pan dough water to 420 g; both Dutch
 oven recipes keep 400 g. The reason was not stated. It began as an experiment,
 and the user promoted it to the baseline on 2026-12-01. The loaf pan recipes
-replace the shared `mix` step with their own copy, keeping the step's ID: mix all 420 g water with the
-starter and salt, for about 85.5% total hydration (470 g water, 550 g
-flour), before any water from wet hands.
+replaced the shared `mix` step with their own copy, keeping the step's ID: mix
+all 420 g water with the starter and salt, for about 85.5% total hydration
+(470 g water, 550 g flour), before any water from wet hands.
+
+On 2026-12-02, every path and recipe moved to 450 g of dough water, for about
+90.9% total hydration (500 g water, 550 g flour), before any water from wet
+hands. This supersedes the Dutch oven's 400 g and the loaf pan's 420 g, and
+both paths use the shared `mix` step again; see
+[Loaf pan path](#loaf-pan-path).
 
 On 2026-09-09, the user requested removal of all Step 2 substeps. Keep the
 main mixing instruction, the rest, and the starter-overlap cue.
@@ -399,8 +414,9 @@ On 2026-11-16, the experiment dropped the autolyse, so it has a single paddle
 mixing step; see [Autolyse water](#autolyse-water).
 
 On 2026-11-30, the loaf pan recipe switched to the C-shaped bread
-paddle for mixing in the flour, and on 2026-12-01 for the whole mix; see
-[Loaf pan path](#loaf-pan-path).
+paddle for mixing in the flour, and on 2026-12-01 for the whole mix. On
+2026-12-02 it returned to the flat paddle, so every path and recipe again
+mixes with the flat paddle throughout; see [Loaf pan path](#loaf-pan-path).
 
 ## Proofing container and mixing bowl
 
@@ -1844,6 +1860,13 @@ allows". The step is now titled "Stretch and fold" and keeps the ID
 `slap-and-fold`. Keep the 30-minute rest before each session, the covered
 rests in the glass bowl, and each path's transfer after the last session.
 The reason was not stated.
+
+On 2026-12-02, every path and recipe took the loaf pan's stretch and fold:
+four to six sessions using the Rubaud method in every session, with 20–30
+minutes before each, timed from a round of Rubaud mixing in the glass bowl at
+the end of the mix step. This supersedes plain stretch and fold and the
+30-minute rest above. Keep the covered rests in the glass bowl and each path's
+transfer after the last session. See [Loaf pan path](#loaf-pan-path).
 
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is

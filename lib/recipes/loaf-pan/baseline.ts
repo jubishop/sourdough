@@ -1,24 +1,15 @@
 // The loaf pan baseline: the tested loaf pan recipe the owner has confirmed as their best so far.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough as sharedMixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
+import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
-
-// The loaf pan's own copy of the shared mix step, with 420 g water instead of
-// 400 g and the C-shaped bread paddle instead of the flat paddle throughout.
-// It keeps the step's ID so saved progress carries over.
-const mixDough: RecipeStep = {
-  ...sharedMixDough,
-  body: 'Turn the screw that sets how far your stand mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low as the flat paddle. In the mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the bread paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and keep mixing until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the flat paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
-  cue: 'The dough is at about 85.5% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
-};
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
 // carries over from a Dutch oven step.
 const steps: RecipeStep[] = [
   wakeStarter,
   mixDough,
-  stretchAndFold('Before transferring the dough, rub a thin layer of avocado oil over the inside of your loaf pan so the parchment paper sticks to it. Then line the pan with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
+  stretchAndFold('Before transferring the dough, set a silicone liner inside your loaf pan. Then line it with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',
@@ -59,11 +50,20 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-uncovered-bake',
     phase: 'Bake',
-    time: '60 min uncovered',
+    time: '30 min uncovered',
     icon: Flame,
-    title: 'Finish uncovered at 315°F',
-    body: 'Lift off the top pan, lower the oven to 315°F, and bake for 60 minutes. The uncovered bake lets the crust dry and brown. Then remove the loaf pan from the oven.',
+    title: 'Bake uncovered at 315°F',
+    body: 'Lift off the top pan, lower the oven to 315°F, and bake for 30 minutes. The uncovered bake lets the crust dry and brown. Then take the loaf pan out of the oven and close the oven door to hold the heat.',
     cue: 'Both pans are extremely hot. Use dry oven mitts.',
+  },
+  {
+    id: 'pan-rack-bake',
+    phase: 'Bake',
+    time: '30 min on the rack',
+    icon: Flame,
+    title: 'Finish on the oven rack at 315°F',
+    body: 'Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake for the final 30 minutes at 315°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
+    cue: 'The loaf is extremely hot. Use dry oven mitts.',
   },
   {
     id: 'pan-cool',
@@ -71,7 +71,7 @@ const steps: RecipeStep[] = [
     time: 'At least 3 hr',
     icon: Sparkles,
     title: 'Let the crumb set',
-    body: 'As soon as the pan is out of the oven, lift the loaf out by the parchment, peel the parchment away, and set the loaf on a wire rack. Optionally, probe its center with a thermometer. If it reads below 208°F, adjust the next bake; do not put this loaf back in the oven. Then immediately brush the crust with olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
+    body: 'As soon as the loaf is out of the oven, peel the parchment off its base and set the loaf on a wire rack. Optionally, probe its center with a thermometer. If it reads below 208°F, adjust the next bake; do not put this loaf back in the oven. Then immediately brush the crust with olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
     cue: 'Cutting early can make a properly baked loaf seem gummy.',
   },
 ];

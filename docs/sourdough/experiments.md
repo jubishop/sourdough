@@ -14,8 +14,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
-| LP-3 | Silicone liner under the parchment | On the site's loaf-pan Experiment with LP-4, Dec 1 |
-| LP-4 | Out-of-pan finish at unchanged temperature and duration | On the site's loaf-pan Experiment; next planned trial |
+| LP-3 | Silicone liner under the parchment | Added to the loaf-pan Experiment with LP-4 Dec 1; promoted untested to the loaf-pan Baseline Dec 2 |
+| LP-4 | Out-of-pan finish at unchanged temperature and duration | Promoted untested to the loaf-pan Baseline Dec 2; next planned trial |
 
 ### LP-1 — No scoring
 
@@ -47,7 +47,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-3 — Silicone liner under the parchment
 
-**Status:** Agreed November 28 and briefly put on the site's Experiment, then deferred the same day because the liner would not arrive in time for the next bake. The user plans to add it to a later bake. Later on December 1, the user put it on the site's loaf-pan Experiment, combined with LP-4 and 450 g water, and dropped the avocado oil.
+**Status:** Agreed November 28 and briefly put on the site's Experiment, then deferred the same day because the liner would not arrive in time for the next bake. The user plans to add it to a later bake. Later on December 1, the user put it on the site's loaf-pan Experiment, combined with LP-4 and 450 g water, and dropped the avocado oil. On December 2, the user promoted the Experiment to the loaf-pan Baseline, with no bake record of it yet, and gave the Dutch oven path the same mix and stretch and fold.
 
 **Question:** Does a silicone liner between the cast-iron pan and the parchment reduce the overly dark lower sides without making the lower crumb denser?
 
@@ -59,7 +59,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-4 — Out-of-pan finish
 
-**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change. On December 2, the user shortened the rest before each stretch and fold session from 30 minutes to 20–30 minutes, a fourth, and added a round of Rubaud mixing right after the dough moves into the glass bowl, a fifth, with the Rubaud method in every stretch and fold session, a sixth. The user also returned the Experiment to the flat mixing paddle, a seventh.
+**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change. On December 2, the user shortened the rest before each stretch and fold session from 30 minutes to 20–30 minutes, a fourth, and added a round of Rubaud mixing right after the dough moves into the glass bowl, a fifth, with the Rubaud method in every stretch and fold session, a sixth. The user also returned the Experiment to the flat mixing paddle, a seventh. On December 2, the user promoted the Experiment to the loaf-pan Baseline, with no bake record of it yet, and gave the Dutch oven path the same mix and stretch and fold.
 
 **Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains of higher hydration?
 

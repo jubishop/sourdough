@@ -3,27 +3,8 @@
 // what the experiment changes.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough as sharedMixDough, motherRefresh, stretchAndFold as sharedStretchAndFold, wakeStarter } from '../shared';
+import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
-
-// The loaf pan's own copy of the shared mix step, with 450 g water instead of
-// 400 g and a round of Rubaud mixing after the move to the glass bowl.
-// It keeps the step's ID so saved progress carries over.
-const mixDough: RecipeStep = {
-  ...sharedMixDough,
-  body: 'In your stand mixer bowl, mix all 450 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.',
-  cue: 'The dough is at about 90.9% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
-};
-
-// The loaf pan's own copy of the shared stretch and fold step, with 20–30
-// minutes before each session instead of 30, timed from the Rubaud round, and
-// the Rubaud method in every session. It keeps the step's ID so saved
-// progress carries over.
-const stretchAndFold = (transfer: string): RecipeStep => ({
-  ...sharedStretchAndFold(transfer),
-  time: '4–6 sessions · 20–30 min before each',
-  body: 'Stretch and fold for four to six sessions, using the Rubaud method in every session. Rest 20–30 minutes before each session, starting after the Rubaud round at the end of mixing.',
-});
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
 // carries over from a Dutch oven step.
