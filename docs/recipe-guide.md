@@ -162,6 +162,12 @@ whether it replaces the stretching and folding or joins it. The first rest
 is now timed from "the Rubaud round at the end of mixing" to tell that round
 apart from the sessions. The reason was not stated.
 
+Later on 2026-12-02, the user returned the experiment to the flat mixing
+paddle for the whole mix, superseding the C-shaped bread paddle there. The
+mixer-head screw adjustment, needed only for the bread paddle, is gone from
+the step, which now uses the same paddle wording as the Dutch oven's mix. The
+loaf pan baseline keeps the bread paddle. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
