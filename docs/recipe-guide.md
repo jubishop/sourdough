@@ -1244,9 +1244,16 @@ bake is 30 minutes, and the total is 75 minutes. This supersedes the
 20-minute covered bake and the same-day 60-minute uncovered bake. The reason
 was not stated.
 
+On 2026-12-02, the user extended the Dutch oven's uncovered bake to 60
+minutes at the 315°F setting, so the total is 90 minutes. This supersedes the
+45-minute uncovered bake and keeps the 30-minute covered bake. It follows the
+same day's move of the Dutch oven dough to about 90.9% hydration, and matches
+the loaf pan's 60 minutes at 315°F, split there between pan and rack; the user
+did not state a reason.
+
 Bake for 30 minutes covered: 20 minutes at a 465°F oven setting, then
 10 minutes at a 390°F setting. Then remove the lid and bake uncovered for
-45 minutes at a 315°F setting. These settings include the
+60 minutes at a 315°F setting. These settings include the
 [oven temperature adjustment](#oven-temperature-adjustment).
 Then remove the Dutch oven from the oven. Optionally, probe the center of the
 loaf with a thermometer right away; a reading below 208°F adjusts the next
