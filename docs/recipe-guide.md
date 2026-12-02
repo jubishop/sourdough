@@ -155,6 +155,13 @@ as in earlier Rubaud entries. The first stretch and fold rest now starts
 after the Rubaud mixing rather than after the flour is mixed in, which the
 user did not specify. The reason was not stated.
 
+Later on 2026-12-02, the user said every stretch and fold session in the
+experiment should use the Rubaud method. The step keeps its title and says to
+use the Rubaud method in every session, in the user's words, without saying
+whether it replaces the stretching and folding or joins it. The first rest
+is now timed from "the Rubaud round at the end of mixing" to tell that round
+apart from the sessions. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

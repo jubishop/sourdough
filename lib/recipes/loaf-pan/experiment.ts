@@ -17,12 +17,13 @@ const mixDough: RecipeStep = {
 };
 
 // The loaf pan's own copy of the shared stretch and fold step, with 20–30
-// minutes before each session instead of 30, timed from the Rubaud round. It keeps the step's ID so saved
+// minutes before each session instead of 30, timed from the Rubaud round, and
+// the Rubaud method in every session. It keeps the step's ID so saved
 // progress carries over.
 const stretchAndFold = (transfer: string): RecipeStep => ({
   ...sharedStretchAndFold(transfer),
   time: '4–6 sessions · 20–30 min before each',
-  body: 'Stretch and fold for four to six sessions. Rest 20–30 minutes before each session, starting after the Rubaud mixing.',
+  body: 'Stretch and fold for four to six sessions, using the Rubaud method in every session. Rest 20–30 minutes before each session, starting after the Rubaud round at the end of mixing.',
 });
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
