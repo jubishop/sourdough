@@ -76,7 +76,8 @@ nor recipe, so a change to it needs no such question.
 - [Shared steps](../lib/recipes/shared.ts) hold steps 1–3 and the
   mother-starter refresh, written once. An edit there reaches every recipe
   file that imports the step: all four, except that both loaf pan recipes
-  use their own copy of the mix step. Stretch and fold takes each path's
+  use their own copy of the mix step and the loaf pan experiment its own
+  stretch and fold. Stretch and fold takes each path's
   closing transfer as an argument. To change a shared step in one experiment
   only, replace that file's import with an edited copy that keeps the step's
   ID. To change one for the baselines while an experiment keeps the old text,

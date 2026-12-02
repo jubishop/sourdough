@@ -1,7 +1,8 @@
 // Steps 1–3 and the mother-starter refresh, written once. A change here reaches
 // every recipe file that imports the step. A recipe that changes one for its
 // path alone replaces the import with its own edited copy, keeping the step's
-// ID, as both loaf pan recipes do for the mix step.
+// ID, as both loaf pan recipes do for the mix step and the loaf pan experiment
+// does for stretch and fold.
 import { RotateCcw, Scale, Sprout } from 'lucide-react';
 
 import type { Recipe, RecipeStep } from './types';

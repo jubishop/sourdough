@@ -143,6 +143,11 @@ the liner; the November 28 version had rubbed the oil on the liner instead.
 The baseline still oils the pan directly and has no liner. The next loaf
 therefore changes hydration, the rack finish, and the liner at once.
 
+On 2026-12-02, the user shortened the experiment's rest before each stretch
+and fold session from 30 minutes to 20–30 minutes, saying only that much is
+needed. The experiment holds its own copy of the shared step for this; the
+loaf pan baseline and both Dutch oven recipes keep 30 minutes.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

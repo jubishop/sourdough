@@ -3,7 +3,7 @@
 // what the experiment changes.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough as sharedMixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
+import { mixDough as sharedMixDough, motherRefresh, stretchAndFold as sharedStretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
 // The loaf pan's own copy of the shared mix step, with 450 g water instead of
@@ -14,6 +14,15 @@ const mixDough: RecipeStep = {
   body: 'Turn the screw that sets how far your stand mixer head lowers three-quarters of a turn (270°) tighter, and attach the C-shaped bread paddle, which does not reach as low as the flat paddle. In the mixer bowl, mix all 450 g water, 100 g active starter (levain), and 12 g salt with the bread paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and keep mixing until reasonably uniform, with no dry pockets. Afterward, turn the screw back the same three-quarters of a turn so the flat paddle fits again. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold.',
   cue: 'The dough is at about 90.9% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
+
+// The loaf pan's own copy of the shared stretch and fold step, with 20–30
+// minutes before each session instead of 30. It keeps the step's ID so saved
+// progress carries over.
+const stretchAndFold = (transfer: string): RecipeStep => ({
+  ...sharedStretchAndFold(transfer),
+  time: '4–6 sessions · 20–30 min before each',
+  body: 'Stretch and fold for four to six sessions. Rest 20–30 minutes before each session, starting after you mix in the flour.',
+});
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
 // carries over from a Dutch oven step.
