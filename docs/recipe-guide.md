@@ -1251,9 +1251,14 @@ same day's move of the Dutch oven dough to about 90.9% hydration, and matches
 the loaf pan's 60 minutes at 315°F, split there between pan and rack; the user
 did not state a reason.
 
-Bake for 30 minutes covered: 20 minutes at a 465°F oven setting, then
-10 minutes at a 390°F setting. Then remove the lid and bake uncovered for
-60 minutes at a 315°F setting. These settings include the
+Later on 2026-12-02, the user dropped the 10-minute 390°F stretch from the
+Dutch oven's covered bake, so all 30 covered minutes hold the 465°F setting.
+The total stays 90 minutes. This supersedes 20 minutes at 465°F then
+10 minutes at 390°F. The step is titled "Bake covered at 465°F" and loses its
+cue to lower the oven after 20 minutes. The reason was not stated.
+
+Bake for 30 minutes covered at a 465°F oven setting. Then remove the lid and
+bake uncovered for 60 minutes at a 315°F setting. These settings include the
 [oven temperature adjustment](#oven-temperature-adjustment).
 Then remove the Dutch oven from the oven. Optionally, probe the center of the
 loaf with a thermometer right away; a reading below 208°F adjusts the next

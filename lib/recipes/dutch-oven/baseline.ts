@@ -66,9 +66,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min covered',
     icon: CookingPot,
-    title: 'Bake covered at 465°F, then 390°F',
+    title: 'Bake covered at 465°F',
     body: 'Lower the oven to 465°F and bake with the lid on for 30 minutes. The covered bake traps steam so the loaf can expand.',
-    cue: 'After 20 minutes, lower the oven to 390°F and keep the lid on for the last 10 minutes.',
   },
   {
     id: 'uncovered-bake',
