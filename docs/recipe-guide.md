@@ -136,6 +136,13 @@ knowing the December 1 bake record had advised holding 420 g while LP-4 tests
 the rack finish, so the next loaf changes both hydration and the finish. The
 reason was not stated.
 
+Later still on 2026-12-01, the user added the silicone liner, trial LP-3, to
+the experiment: set the liner inside the loaf pan, then line it with
+parchment. The user dropped the avocado oil, judging it no longer needed with
+the liner; the November 28 version had rubbed the oil on the liner instead.
+The baseline still oils the pan directly and has no liner. The next loaf
+therefore changes hydration, the rack finish, and the liner at once.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

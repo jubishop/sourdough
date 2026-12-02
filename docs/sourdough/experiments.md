@@ -14,7 +14,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
-| LP-3 | Silicone liner under the parchment | Deferred; separate from next trial |
+| LP-3 | Silicone liner under the parchment | On the site's loaf-pan Experiment with LP-4, Dec 1 |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | On the site's loaf-pan Experiment; next planned trial |
 
 ### LP-1 — No scoring
@@ -47,27 +47,27 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-3 — Silicone liner under the parchment
 
-**Status:** Agreed November 28 and briefly put on the site's Experiment, then deferred the same day because the liner would not arrive in time for the next bake. The user plans to add it to a later bake. Not on either published recipe.
+**Status:** Agreed November 28 and briefly put on the site's Experiment, then deferred the same day because the liner would not arrive in time for the next bake. The user plans to add it to a later bake. Later on December 1, the user put it on the site's loaf-pan Experiment, combined with LP-4 and 450 g water, and dropped the avocado oil.
 
 **Question:** Does a silicone liner between the cast-iron pan and the parchment reduce the overly dark lower sides without making the lower crumb denser?
 
 **Rationale:** The November 28 loaf's lower sides were darker than the baker wanted, consistent with contact heat from the cast-iron pan. A liner may reduce that browning, but it may also slow heating of the sides and base.
 
-**Setup:** A single thin silicone liner rated for 465°F, set in the pan with the avocado oil rubbed on the liner instead of the pan, so the parchment sticks to it; the parchment goes on top as now.
+**Setup:** A single thin silicone liner rated for 465°F, set in the pan, with the parchment on top as now. No avocado oil: the November 28 plan rubbed it on the liner instead of the pan, but on December 1 the user judged it unnecessary with the liner.
 
 **Assessment:** Compare lower-side and bottom browning with the preceding loaf's photos, and check whether lower-crumb density increases.
 
 ### LP-4 — Out-of-pan finish
 
-**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish.
+**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change.
 
 **Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains of higher hydration?
 
 **Control:** December 1 LP-2 loaf: 420 g main water, 45 min covered at 465°F from a cold oven, 60 min uncovered in the pan at 315°F.
 
-**Test:** Hold salt, flour, levain, and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 30 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 30 min at 315°F. Total bake time and temperatures remain unchanged. The split was first agreed as 40 min in the pan and 20 on the rack; later on December 1, the user lengthened the rack finish to 30 min. Later still, the user raised main water from 420 to 450 g (85.5% to 90.9% overall), knowingly making this a two-variable trial against the advice to hold 420 g. Do not add the silicone liner during this trial.
+**Test:** Hold salt, flour, levain, and all other process variables constant. Bake covered for 45 min at 465°F from cold, then uncovered in the pan for 30 min at 315°F. Lift the loaf out, peel parchment away from its sides but retain parchment underneath to keep the oven rack clean, and finish directly on the rack for 30 min at 315°F. Total bake time and temperatures remain unchanged. The split was first agreed as 40 min in the pan and 20 on the rack; later on December 1, the user lengthened the rack finish to 30 min. Later still, the user raised main water from 420 to 450 g (85.5% to 90.9% overall), knowingly making this a two-variable trial against the advice to hold 420 g. The silicone liner was first kept out of this trial; later on December 1, the user added it (LP-3), set in the pan under the parchment with no avocado oil.
 
-**Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes. With 450 g water, a change in gumminess or structure cannot be attributed independently to the finish or the hydration.
+**Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes. With 450 g water and the liner, a change in gumminess, structure, or side and base browning cannot be attributed independently to the finish, the hydration, or the liner.
 
 [December 1 bake and next-bake decision](bakes/2026-12-01.md).
 
