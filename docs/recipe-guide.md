@@ -148,6 +148,13 @@ and fold session from 30 minutes to 20–30 minutes, saying only that much is
 needed. The experiment holds its own copy of the shared step for this; the
 loaf pan baseline and both Dutch oven recipes keep 30 minutes.
 
+Later on 2026-12-02, the user added a round of Rubaud mixing to the
+experiment, done in the glass bowl immediately after the dough moves into it
+from the mixer, at the end of the mix step. The amount is left unspecified,
+as in earlier Rubaud entries. The first stretch and fold rest now starts
+after the Rubaud mixing rather than after the flour is mixed in, which the
+user did not specify. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

@@ -59,7 +59,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-4 — Out-of-pan finish
 
-**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change. On December 2, the user shortened the rest before each stretch and fold session from 30 minutes to 20–30 minutes, a fourth.
+**Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change. On December 2, the user shortened the rest before each stretch and fold session from 30 minutes to 20–30 minutes, a fourth, and added a round of Rubaud mixing right after the dough moves into the glass bowl, a fifth.
 
 **Question:** Can increased exposure to oven air improve drying and reduce side browning without sacrificing the structural gains of higher hydration?
 
