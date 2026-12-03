@@ -26,7 +26,7 @@ const steps: RecipeStep[] = [
     time: '8–16 hr at ~38°F',
     icon: Snowflake,
     title: 'Cold-proof overnight',
-    body: 'Take off the plastic wrap, then place the loaf pan inside a large Ziploc bag and seal it closed to keep the moisture in. Refrigerate immediately for 8–16 hours. Bake directly from the refrigerator.',
+    body: 'Keep the same plastic wrap on and move the covered loaf pan straight from the proofing box to the refrigerator. Refrigerate for 8–16 hours. Bake directly from the refrigerator.',
   },
   {
     id: 'pan-load',
@@ -34,7 +34,7 @@ const steps: RecipeStep[] = [
     time: 'After 8–16 hr · no preheat',
     icon: CookingPot,
     title: 'Score, cover, and load the pan',
-    body: 'When your chosen 8–16-hour cold proof is complete, take the loaf pan from the refrigerator and remove it from the Ziploc bag. Do not preheat the oven.',
+    body: 'When your chosen 8–16-hour cold proof is complete, take the loaf pan from the refrigerator and take off the plastic wrap. Do not preheat the oven.',
     details: [
       'Score one long cut lengthwise down the middle of the loaf. Start and end it about 1 inch from the ends of the dough. Hold the blade straight down and cut ¼ inch deep.',
       'Turn the second matching loaf pan upside down and set it on top as a lid.',

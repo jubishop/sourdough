@@ -49,13 +49,16 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   cover it with plastic wrap.
 - **Rise:** in the proofing box at 72–78°F, warmer finishing sooner, left
   undisturbed until the dough at the sides of the pan is 1 cm below the rim.
-- **Cold proof:** take off the plastic wrap, seal the pan in a large Ziploc
-  bag, and refrigerate immediately for 8–16 hours at about 38°F.
-- **Load:** take the pan from the refrigerator and the bag. Score one long
-  cut lengthwise down the middle, starting and ending about 1 inch from the
-  ends of the dough, blade straight down, ¼ inch deep; the user chose a
-  shallower cut than the Dutch oven's ½ inch. Turn a second matching loaf pan
-  upside down on top as a lid and place the covered pan in a cold oven.
+- **Cold proof:** keep the plastic wrap on and move the covered pan straight
+  from the proofing box to the refrigerator for 8–16 hours at about 38°F. On
+  2026-12-02, the user dropped the large Ziploc bag the pan was first sealed
+  in; there is no bag on this path.
+- **Load:** take the pan from the refrigerator and take off the plastic wrap.
+  Score one long cut lengthwise down the middle, starting and ending about
+  1 inch from the ends of the dough, blade straight down, ¼ inch deep; the
+  user chose a shallower cut than the Dutch oven's ½ inch. Turn a second
+  matching loaf pan upside down on top as a lid and place the covered pan in a
+  cold oven.
 - **Bake:** turn the oven on to 465°F and start timing at once, so the
   warm-up counts, for 45 minutes covered. The user first said 30 minutes,
   then chose 45 the same day. Then lift off the top pan, lower the oven to
