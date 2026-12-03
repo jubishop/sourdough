@@ -66,7 +66,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 ## Latest loaf-pan outcome and next trial — December 3, 2026
 
 - **LP-3/LP-4 result:** With 450 g water (90.9% hydration), the silicone liner, and the final 30 of 60 uncovered minutes on the rack at 315°F, the loaf had good height and decent crumb, but the middle stayed gummy; toasting seemed to remove it. The sides and base were not overly browned. The baker suspects the last dough-development session tore the gluten. Center temperature was not measured.
-- **Next trial (LP-5):** Both uncovered phases at 340°F, now on the site's loaf-pan Experiment, with gentler dough development and a center-temperature reading. The two changes cannot be isolated. See [December 3 bake record](bakes/2026-12-03.md), which includes the crumb photo.
+- **Next trial (LP-5):** Both uncovered phases at 340°F and the covered bake at 440°F instead of 465°F, now on the site's loaf-pan Experiment, with gentler dough development and a center-temperature reading. The changes cannot be isolated. See [December 3 bake record](bakes/2026-12-03.md), which includes the crumb photo.
 
 ## Documentation rules
 
@@ -95,7 +95,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
 - [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
-- [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered phases planned](bakes/2026-12-03.md)
+- [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered and 440°F covered planned](bakes/2026-12-03.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 

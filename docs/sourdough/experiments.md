@@ -16,7 +16,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
 | LP-3 | Silicone liner under the parchment | Tested Dec 3 alongside LP-4 and higher hydration; crust color promising, gumminess persists |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
-| LP-5 | Uncovered phases at 340°F | On the loaf-pan Experiment Dec 3; untested |
+| LP-5 | Covered at 440°F, uncovered phases at 340°F | On the loaf-pan Experiment Dec 3; untested |
 
 ### LP-1 — No scoring
 
@@ -76,11 +76,11 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Outcome (December 3):** With 450 g water, the silicone liner and the final 30 minutes out of the pan, the loaf had good height and decent crumb but remained gummy in the middle. Toasting appeared to eliminate the gumminess. The last dough-development session may have torn the gluten; center temperature was not measured. See the [December 3 bake](bakes/2026-12-03.md).
 
-### LP-5 — Uncovered phases at 340°F
+### LP-5 — Covered at 440°F, uncovered phases at 340°F
 
 **Status:** Put on the site's loaf-pan Experiment December 3; untested. The motivation is persistent center gumminess despite a 60-minute uncovered bake and 30-minute rack finish at 315°F. The baker also plans gentler dough handling to avoid tearing during the last folding session. Keep hydration and liner unchanged; the two changes cannot be isolated if the crumb improves. See the [December 3 bake](bakes/2026-12-03.md).
 
-**Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. The 45 min covered at 465°F from a cold oven and all times are unchanged.
+**Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. Later on December 3, the user also lowered the 45 min covered bake from a cold oven from 465°F to 440°F; the reason was not stated. All times are unchanged, and with gentler handling the next loaf changes three things at once.
 
 **Assessment:** As for LP-4, compare gumminess and knife residue, crust color and firmness, especially on the sides and base, and optionally center temperature and cooled loaf weight. LP-4 passed over 340°F for crust-browning concerns, so watch browning closely.
 

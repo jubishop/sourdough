@@ -46,8 +46,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '45 min covered',
     icon: CookingPot,
-    title: 'Bake covered at 465°F from a cold oven',
-    body: 'Turn the oven on to 465°F and start timing right away; the warm-up counts toward the 45 minutes. Bake with the top pan on for 45 minutes. The covered bake traps steam so the loaf can expand.',
+    title: 'Bake covered at 440°F from a cold oven',
+    body: 'Turn the oven on to 440°F and start timing right away; the warm-up counts toward the 45 minutes. Bake with the top pan on for 45 minutes. The covered bake traps steam so the loaf can expand.',
   },
   {
     id: 'pan-uncovered-bake',

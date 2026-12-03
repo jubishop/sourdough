@@ -188,6 +188,10 @@ from 315°F to 340°F. Their times are unchanged, so the timed bake still totals
 105 minutes. This revisits the hotter finish considered and rejected on
 2026-12-01 for crust browning. The reason was not stated.
 
+Later on 2026-12-03, the user also lowered the loaf pan experiment's covered
+bake from 465°F to 440°F, keeping its 45 minutes from a cold oven. The reason
+was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
