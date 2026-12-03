@@ -14,8 +14,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 |---|---|---|
 | LP-1 | No scoring before baking | Tested Nov 26; side blowout; retain scoring |
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
-| LP-3 | Silicone liner under the parchment | Added to the loaf-pan Experiment with LP-4 Dec 1; promoted untested to the loaf-pan Baseline Dec 2 |
-| LP-4 | Out-of-pan finish at unchanged temperature and duration | Promoted untested to the loaf-pan Baseline Dec 2; next planned trial |
+| LP-3 | Silicone liner under the parchment | Tested Dec 3 alongside LP-4 and higher hydration; crust color promising, gumminess persists |
+| LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Uncovered phases at 340°F | On the loaf-pan Experiment Dec 3; untested |
 
 ### LP-1 — No scoring
@@ -58,6 +58,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Assessment:** Compare lower-side and bottom browning with the preceding loaf's photos, and check whether lower-crumb density increases.
 
+**Outcome (December 3):** The baker confirms use of the liner. The photographed sides and base appear not excessively browned, but gumminess persists. The independent effect of the liner cannot be isolated. See the [December 3 bake](bakes/2026-12-03.md).
+
 ### LP-4 — Out-of-pan finish
 
 **Status:** Agreed December 1; next planned loaf-pan trial. Later on December 1, the user put it on the site's loaf-pan Experiment, on top of the newly promoted Baseline, so the Experiment differs only in the out-of-pan finish. Later still on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so the next loaf changes hydration as well as the finish. Later still, the user added the LP-3 silicone liner without avocado oil, a third change. On December 2, the user shortened the rest before each stretch and fold session from 30 minutes to 20–30 minutes, a fourth, and added a round of Rubaud mixing right after the dough moves into the glass bowl, a fifth, with the Rubaud method in every stretch and fold session, a sixth. The user also returned the Experiment to the flat mixing paddle, a seventh. On December 2, the user promoted the Experiment to the loaf-pan Baseline, with no bake record of it yet, and gave the Dutch oven path the same mix and stretch and fold.
@@ -72,9 +74,11 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 [December 1 bake and next-bake decision](bakes/2026-12-01.md).
 
+**Outcome (December 3):** With 450 g water, the silicone liner and the final 30 minutes out of the pan, the loaf had good height and decent crumb but remained gummy in the middle. Toasting appeared to eliminate the gumminess. The last dough-development session may have torn the gluten; center temperature was not measured. See the [December 3 bake](bakes/2026-12-03.md).
+
 ### LP-5 — Uncovered phases at 340°F
 
-**Status:** Put on the site's loaf-pan Experiment December 3; untested. The reason was not stated.
+**Status:** Put on the site's loaf-pan Experiment December 3; untested. The motivation is persistent center gumminess despite a 60-minute uncovered bake and 30-minute rack finish at 315°F. The baker also plans gentler dough handling to avoid tearing during the last folding session. Keep hydration and liner unchanged; the two changes cannot be isolated if the crumb improves. See the [December 3 bake](bakes/2026-12-03.md).
 
 **Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. The 45 min covered at 465°F from a cold oven and all times are unchanged.
 
