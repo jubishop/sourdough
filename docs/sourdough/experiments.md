@@ -16,6 +16,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
 | LP-3 | Silicone liner under the parchment | Added to the loaf-pan Experiment with LP-4 Dec 1; promoted untested to the loaf-pan Baseline Dec 2 |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Promoted untested to the loaf-pan Baseline Dec 2; next planned trial |
+| LP-5 | Uncovered phases at 340°F | On the loaf-pan Experiment Dec 3; untested |
 
 ### LP-1 — No scoring
 
@@ -70,6 +71,14 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 **Assessment:** Compare cooled crumb gumminess/knife residue, pore size and distribution, vertical lift, crust color/firmness (especially sides and base), and optionally center temperature and cooled loaf weight. A hotter 340°F finish was discussed but not chosen because of crust-browning concerns. Greater moisture loss and less side browning are hypotheses, not assured outcomes. With 450 g water and the liner, a change in gumminess, structure, or side and base browning cannot be attributed independently to the finish, the hydration, or the liner.
 
 [December 1 bake and next-bake decision](bakes/2026-12-01.md).
+
+### LP-5 — Uncovered phases at 340°F
+
+**Status:** Put on the site's loaf-pan Experiment December 3; untested. The reason was not stated.
+
+**Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. The 45 min covered at 465°F from a cold oven and all times are unchanged.
+
+**Assessment:** As for LP-4, compare gumminess and knife residue, crust color and firmness, especially on the sides and base, and optionally center temperature and cooled loaf weight. LP-4 passed over 340°F for crust-browning concerns, so watch browning closely.
 
 ## Experiment overview
 

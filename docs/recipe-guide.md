@@ -182,6 +182,12 @@ this supersedes 400 g water (about 81.8% total hydration), the 30-minute
 rests, and plain stretch and fold. Its oiled container, bulk target, shaping,
 and bake are unchanged. The reason was not stated.
 
+On 2026-12-03, the user started a loaf pan experiment that raises both
+uncovered phases, the 30 minutes in the pan and the 30-minute rack finish,
+from 315°F to 340°F. Their times are unchanged, so the timed bake still totals
+105 minutes. This revisits the hotter finish considered and rejected on
+2026-12-01 for crust browning. The reason was not stated.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

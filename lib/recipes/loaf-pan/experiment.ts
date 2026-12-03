@@ -54,8 +54,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min uncovered',
     icon: Flame,
-    title: 'Bake uncovered at 315°F',
-    body: 'Lift off the top pan, lower the oven to 315°F, and bake for 30 minutes. The uncovered bake lets the crust dry and brown. Then take the loaf pan out of the oven and close the oven door to hold the heat.',
+    title: 'Bake uncovered at 340°F',
+    body: 'Lift off the top pan, lower the oven to 340°F, and bake for 30 minutes. The uncovered bake lets the crust dry and brown. Then take the loaf pan out of the oven and close the oven door to hold the heat.',
     cue: 'Both pans are extremely hot. Use dry oven mitts.',
   },
   {
@@ -63,8 +63,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min on the rack',
     icon: Flame,
-    title: 'Finish on the oven rack at 315°F',
-    body: 'Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake for the final 30 minutes at 315°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
+    title: 'Finish on the oven rack at 340°F',
+    body: 'Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake for the final 30 minutes at 340°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
     cue: 'The loaf is extremely hot. Use dry oven mitts.',
   },
   {
