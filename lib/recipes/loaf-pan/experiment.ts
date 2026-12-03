@@ -36,7 +36,7 @@ const steps: RecipeStep[] = [
     title: 'Score, cover, and load the pan',
     body: 'When your chosen 8–16-hour cold proof is complete, take the loaf pan from the refrigerator and take off the plastic wrap. Do not preheat the oven.',
     details: [
-      'Score one long cut lengthwise down the middle of the loaf. Start and end it about 1 inch from the ends of the dough. Hold the blade straight down and cut ¼ inch deep.',
+      'Score three diagonal cuts, spaced evenly along the loaf. Make each cut about two-thirds as long as the loaf is wide. Hold the blade at 90° to the dough surface and cut ¼ inch deep.',
       'Turn the second matching loaf pan upside down and set it on top as a lid.',
       'Place the covered pan in the cold oven.',
     ],
