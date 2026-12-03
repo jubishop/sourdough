@@ -63,6 +63,11 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **Next trial (LP-4):** Hold temperature and total baking time constant: 45 min covered at 465°F from cold, 30 min uncovered in pan at 315°F, then 30 min out of pan on the oven rack at 315°F; the rack finish was first agreed as 20 min and lengthened to 30 later on December 1. Peel parchment away from the sides but leave it underneath. Avoid the proposed 340°F finish because of crust-browning concerns. LP-3 was first kept separate. Later on December 1, the user also raised the Experiment's main water to 450 g (90.9% overall), so hydration is no longer held constant, and added the LP-3 silicone liner under the parchment with no avocado oil. On December 2, the user shortened the Experiment's rest before each stretch and fold session from 30 minutes to 20–30 minutes and added a round of Rubaud mixing right after the dough moves into the glass bowl, with the Rubaud method in every stretch and fold session, and returned the Experiment to the flat mixing paddle.
 - See [December 1 bake record](bakes/2026-12-01.md). Later on December 1, the user promoted the LP-2 Experiment, bread paddle included, to the site's loaf-pan Baseline and put LP-4 on the loaf-pan Experiment. The record includes the exterior and crumb photos. On December 2, the user promoted the Experiment to the loaf-pan Baseline, with no bake record of it yet, and gave the Dutch oven path the same mix and stretch and fold. The paths now differ only from the transfer that closes stretch and fold.
 
+## Latest loaf-pan outcome and next trial — December 3, 2026
+
+- **LP-3/LP-4 result:** With 450 g water (90.9% hydration), the silicone liner, and the final 30 of 60 uncovered minutes on the rack at 315°F, the loaf had good height and decent crumb, but the middle stayed gummy; toasting seemed to remove it. The sides and base were not overly browned. The baker suspects the last dough-development session tore the gluten. Center temperature was not measured.
+- **Next trial (LP-5):** Both uncovered phases at 340°F, now on the site's loaf-pan Experiment, with gentler dough development and a center-temperature reading. The two changes cannot be isolated. See [December 3 bake record](bakes/2026-12-03.md), which includes the crumb photo.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -90,6 +95,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
 - [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
+- [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered phases planned](bakes/2026-12-03.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
