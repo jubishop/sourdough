@@ -68,6 +68,11 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **LP-3/LP-4 result:** With 450 g water (90.9% hydration), the silicone liner, and the final 30 of 60 uncovered minutes on the rack at 315°F, the loaf had good height and decent crumb, but the middle stayed gummy; toasting seemed to remove it. The sides and base were not overly browned. The baker suspects the last dough-development session tore the gluten. Center temperature was not measured.
 - **Next trial (LP-5):** Both uncovered phases at 340°F and the covered bake at 440°F instead of 465°F, now on the site's loaf-pan Experiment, with gentler dough development and a center-temperature reading. The changes cannot be isolated. See [December 3 bake record](bakes/2026-12-03.md), which includes the crumb photo.
 
+## Latest loaf-pan outcome and next trial — December 5, 2026
+
+- **LP-5 result:** With 450 g water (90.9% hydration), the silicone liner, 45 minutes covered at 440°F from cold, and 60 minutes uncovered at 340°F (30 in pan, 30 on rack), the loaf had acceptable crust color and good lift, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling.
+- **Proposed next trial:** Keep the formula, liner, covered phase, and 30-minute in-pan uncovered phase unchanged, and extend only the 340°F rack finish from 30 to 50 minutes (125 minutes total) while repeating weight-loss measurements. Journal proposal only; no recipe change made. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -96,6 +101,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
 - [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
 - [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered and 440°F covered planned](bakes/2026-12-03.md)
+- [December 5 — 440°F covered and 340°F uncovered with measured weight loss; gummy crumb persists; longer rack finish proposed](bakes/2026-12-05.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -105,4 +111,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, and December 1 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, and December 5 photos. The October 29 photos remain unconfirmed.
