@@ -16,7 +16,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-2 | Higher hydration with longer uncovered bake | Tested Dec 1; more lift and larger pores, but more gumminess; promoted to the loaf-pan Baseline Dec 1 |
 | LP-3 | Silicone liner under the parchment | Tested Dec 3 alongside LP-4 and higher hydration; crust color promising, gumminess persists |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
-| LP-5 | Covered at 440°F, uncovered phases at 340°F | On the loaf-pan Experiment Dec 3; untested |
+| LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
+| LP-6 | Rearranged 60-minute uncovered split (15 min in pan, 45 min on rack at 340°F) | On the loaf-pan Experiment Dec 5; untested |
 
 ### LP-1 — No scoring
 
@@ -78,11 +79,21 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-5 — Covered at 440°F, uncovered phases at 340°F
 
-**Status:** Put on the site's loaf-pan Experiment December 3; untested. The motivation is persistent center gumminess despite a 60-minute uncovered bake and 30-minute rack finish at 315°F. The baker also plans gentler dough handling to avoid tearing during the last folding session. Keep hydration and liner unchanged; the two changes cannot be isolated if the crumb improves. See the [December 3 bake](bakes/2026-12-03.md).
+**Status:** Put on the site's loaf-pan Experiment December 3; tested December 5 and promoted to the loaf-pan Baseline December 5. The motivation was persistent center gumminess despite a 60-minute uncovered bake and 30-minute rack finish at 315°F. The baker also planned gentler dough handling to avoid tearing during the last folding session. See the [December 3 bake](bakes/2026-12-03.md) and [December 5 bake](bakes/2026-12-05.md).
 
-**Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. Later on December 3, the user also lowered the 45 min covered bake from a cold oven from 465°F to 440°F; the reason was not stated. All times are unchanged, and with gentler handling the next loaf changes three things at once.
+**Change from the loaf-pan Baseline:** Raise both uncovered phases, 30 min in the pan and the 30-min rack finish, from 315°F to 340°F. Later on December 3, the user also lowered the 45 min covered bake from a cold oven from 465°F to 440°F; the reason was not stated. All times are unchanged.
 
 **Assessment:** As for LP-4, compare gumminess and knife residue, crust color and firmness, especially on the sides and base, and optionally center temperature and cooled loaf weight. LP-4 passed over 340°F for crust-browning concerns, so watch browning closely.
+
+**Outcome (December 5):** Acceptable crust color and good vertical expansion, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling. Since both covered and uncovered temperatures changed, their individual effects cannot be isolated. See the [December 5 bake](bakes/2026-12-05.md).
+
+### LP-6 — Rearranged 60-minute uncovered split (15 min in pan, 45 min on rack at 340°F)
+
+**Status:** Put on the site's loaf-pan Experiment December 5, after promoting LP-5 to the loaf-pan Baseline; untested. The December 5 bake record had proposed extending the rack finish to 50 minutes (125 minutes total), whereas the user chose to keep the 60 uncovered minutes (105 minutes total) and shift 15 minutes from the pan to the rack to try to drive off more moisture. See the [December 5 bake](bakes/2026-12-05.md).
+
+**Change from the loaf-pan Baseline:** Shorten the uncovered bake in the pan at 340°F from 30 minutes to 15 minutes, and lengthen the out-of-pan rack finish at 340°F from 30 minutes to 45 minutes. Formula, liner, 45-minute covered bake at 440°F from cold, and 105-minute total timed bake are unchanged.
+
+**Assessment:** Compare measured baking/cooling weight loss (using the December 5 145 g total loss as a reference), cooled crumb gumminess and knife residue, crust color and firmness on the sides and base, and optionally end-of-bake center temperature. Greater moisture loss is a hypothesis, not an assured outcome.
 
 ## Experiment overview
 

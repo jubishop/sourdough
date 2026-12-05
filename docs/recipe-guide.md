@@ -182,15 +182,22 @@ this supersedes 400 g water (about 81.8% total hydration), the 30-minute
 rests, and plain stretch and fold. Its oiled container, bulk target, shaping,
 and bake are unchanged. The reason was not stated.
 
-On 2026-12-03, the user started a loaf pan experiment that raises both
-uncovered phases, the 30 minutes in the pan and the 30-minute rack finish,
-from 315°F to 340°F. Their times are unchanged, so the timed bake still totals
-105 minutes. This revisits the hotter finish considered and rejected on
-2026-12-01 for crust browning. The reason was not stated.
+On 2026-12-03, the user raised both loaf pan uncovered phases, the 30 minutes
+in the pan and the 30-minute rack finish, from 315°F to 340°F, keeping the
+60 uncovered minutes and 105-minute timed bake unchanged. This revisits the
+hotter finish considered and rejected on 2026-12-01 for crust browning. Later
+on 2026-12-03, the user also lowered the loaf pan covered bake from 465°F to
+440°F, keeping its 45 minutes from a cold oven. The reasons were not stated.
+Both temperature changes began as loaf pan experiments (LP-5), and the user
+promoted them to the baseline on 2026-12-05; their loaf had acceptable crust
+color and good lift, though the crumb remained gummy. See the
+[December 5 bake record](sourdough/bakes/2026-12-05.md).
 
-Later on 2026-12-03, the user also lowered the loaf pan experiment's covered
-bake from 465°F to 440°F, keeping its 45 minutes from a cold oven. The reason
-was not stated.
+Later on 2026-12-05, the user started a loaf pan experiment (LP-6) that
+rearranges the 60 uncovered minutes at 340°F from 30 minutes in the pan and 30
+minutes on the rack to 15 minutes in the pan and 45 minutes on the rack,
+keeping the 45-minute covered bake at 440°F and the 105-minute total unchanged,
+to try to drive off more moisture.
 
 ## Autolyse water
 

@@ -71,7 +71,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 ## Latest loaf-pan outcome and next trial — December 5, 2026
 
 - **LP-5 result:** With 450 g water (90.9% hydration), the silicone liner, 45 minutes covered at 440°F from cold, and 60 minutes uncovered at 340°F (30 in pan, 30 on rack), the loaf had acceptable crust color and good lift, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling.
-- **Proposed next trial:** Keep the formula, liner, covered phase, and 30-minute in-pan uncovered phase unchanged, and extend only the 340°F rack finish from 30 to 50 minutes (125 minutes total) while repeating weight-loss measurements. Journal proposal only; no recipe change made. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
+- **Next trial (LP-6):** Keep the formula, liner, 45-minute covered phase at 440°F, and 60 uncovered minutes at 340°F (105 minutes total) unchanged, shifting 15 minutes from the pan to the rack (15 minutes uncovered in the pan, 45 minutes on the rack) to try to drive off more moisture while repeating weight-loss measurements. On December 5, the user promoted LP-5 to the site's loaf-pan Baseline and put LP-6 on the Experiment. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
 
 ## Documentation rules
 
@@ -101,7 +101,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [November 28 — loaf-pan knife residue and higher-hydration/longer-drying trial](bakes/2026-11-28.md)
 - [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
 - [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered and 440°F covered planned](bakes/2026-12-03.md)
-- [December 5 — 440°F covered and 340°F uncovered with measured weight loss; gummy crumb persists; longer rack finish proposed](bakes/2026-12-05.md)
+- [December 5 — 440°F covered and 340°F uncovered with measured weight loss; gummy crumb persists; earlier rack transfer planned](bakes/2026-12-05.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
