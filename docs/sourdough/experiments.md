@@ -17,7 +17,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-3 | Silicone liner under the parchment | Tested Dec 3 alongside LP-4 and higher hydration; crust color promising, gumminess persists |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
-| LP-6 | Rearranged 60-minute uncovered split (15 min in pan, 45 min on rack at 340°F) | On the loaf-pan Experiment Dec 5; untested |
+| LP-6 | All 60 uncovered minutes on the rack at 340°F | On the loaf-pan Experiment Dec 5; untested |
 
 ### LP-1 — No scoring
 
@@ -87,13 +87,13 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Outcome (December 5):** Acceptable crust color and good vertical expansion, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling. Since both covered and uncovered temperatures changed, their individual effects cannot be isolated. See the [December 5 bake](bakes/2026-12-05.md).
 
-### LP-6 — Rearranged 60-minute uncovered split (15 min in pan, 45 min on rack at 340°F)
+### LP-6 — All 60 uncovered minutes on the rack at 340°F
 
-**Status:** Put on the site's loaf-pan Experiment December 5, after promoting LP-5 to the loaf-pan Baseline; untested. The December 5 bake record had proposed extending the rack finish to 50 minutes (125 minutes total), whereas the user chose to keep the 60 uncovered minutes (105 minutes total) and shift 15 minutes from the pan to the rack to try to drive off more moisture. See the [December 5 bake](bakes/2026-12-05.md).
+**Status:** Put on the site's loaf-pan Experiment December 5, after promoting LP-5 to the loaf-pan Baseline; untested. The December 5 bake record had first proposed extending the rack finish to 50 minutes (125 minutes total), then the user shifted 15 minutes from the pan to the rack (15 min in pan, 45 min on rack), and later the same day revised the Experiment to move all 60 uncovered minutes directly onto the oven rack (removing the loaf from the pan immediately after the covered bake) while keeping 105 minutes total to try to drive off more moisture. See the [December 5 bake](bakes/2026-12-05.md).
 
-**Change from the loaf-pan Baseline:** Shorten the uncovered bake in the pan at 340°F from 30 minutes to 15 minutes, and lengthen the out-of-pan rack finish at 340°F from 30 minutes to 45 minutes. Formula, liner, 45-minute covered bake at 440°F from cold, and 105-minute total timed bake are unchanged.
+**Change from the loaf-pan Baseline:** Remove the 30-minute uncovered-in-pan phase (`pan-uncovered-bake`) and bake all 60 uncovered minutes directly on the oven rack at 340°F immediately after the 45-minute covered bake at 440°F from cold. Formula, silicone liner, covered bake, and 105-minute total timed bake are unchanged.
 
-**Assessment:** Compare measured baking/cooling weight loss (using the December 5 145 g total loss as a reference), cooled crumb gumminess and knife residue, crust color and firmness on the sides and base, and optionally end-of-bake center temperature. Greater moisture loss is a hypothesis, not an assured outcome.
+**Assessment:** Compare measured baking/cooling weight loss (using the December 5 145 g total loss as a reference), loaf handling and side stability when lifting out immediately after the covered bake, cooled crumb gumminess and knife residue, crust color and firmness on the sides and base, and optionally end-of-bake center temperature. Greater moisture loss is a hypothesis, not an assured outcome.
 
 ## Experiment overview
 

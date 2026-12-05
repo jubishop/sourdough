@@ -71,7 +71,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 ## Latest loaf-pan outcome and next trial — December 5, 2026
 
 - **LP-5 result:** With 450 g water (90.9% hydration), the silicone liner, 45 minutes covered at 440°F from cold, and 60 minutes uncovered at 340°F (30 in pan, 30 on rack), the loaf had acceptable crust color and good lift, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling.
-- **Next trial (LP-6):** Keep the formula, liner, 45-minute covered phase at 440°F, and 60 uncovered minutes at 340°F (105 minutes total) unchanged, shifting 15 minutes from the pan to the rack (15 minutes uncovered in the pan, 45 minutes on the rack) to try to drive off more moisture while repeating weight-loss measurements. On December 5, the user promoted LP-5 to the site's loaf-pan Baseline and put LP-6 on the Experiment. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
+- **Next trial (LP-6):** Keep the formula, liner, 45-minute covered phase at 440°F, and 60 uncovered minutes at 340°F (105 minutes total) unchanged, moving all 60 uncovered minutes directly onto the oven rack immediately after the covered bake (superseding the earlier same-day 15/45 split) to try to drive off more moisture while repeating weight-loss measurements. On December 5, the user promoted LP-5 to the site's loaf-pan Baseline and put LP-6 on the Experiment. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
 
 ## Documentation rules
 

@@ -193,11 +193,15 @@ promoted them to the baseline on 2026-12-05; their loaf had acceptable crust
 color and good lift, though the crumb remained gummy. See the
 [December 5 bake record](sourdough/bakes/2026-12-05.md).
 
-Later on 2026-12-05, the user started a loaf pan experiment (LP-6) that
-rearranges the 60 uncovered minutes at 340°F from 30 minutes in the pan and 30
-minutes on the rack to 15 minutes in the pan and 45 minutes on the rack,
-keeping the 45-minute covered bake at 440°F and the 105-minute total unchanged,
-to try to drive off more moisture.
+Later on 2026-12-05, the user started a loaf pan experiment (LP-6) that first
+rearranged the 60 uncovered minutes at 340°F from 30 minutes in the pan and 30
+minutes on the rack to 15 minutes in the pan and 45 minutes on the rack, then
+revised it the same day to do all 60 uncovered minutes at 340°F directly on the
+oven rack, removing the loaf from the pan immediately after the 45-minute
+covered bake at 440°F. In the loaf pan experiment, the separate
+`pan-uncovered-bake` step is removed and `pan-rack-bake` holds the lid removal,
+oven-temperature drop, lift-out, and full 60-minute uncovered rack bake; total
+bake time stays 105 minutes, to try to drive off more moisture.
 
 ## Autolyse water
 
