@@ -4,7 +4,7 @@ Justin's whole-wheat sourdough recipe and baking tools. The public site includes
 a one-loaf formula, starter-care guidance, and a bake checklist
 saved in the browser. It has no login, starter-log form, or database.
 
-[Open the sourdough site](https://sourdough-eosin.vercel.app).
+[Open the sourdough site](https://sourdough.jubishop.com).
 
 The app uses Next.js and deploys to Vercel. See the
 [site and hosting guide](docs/site-and-hosting.md) for the source revision,

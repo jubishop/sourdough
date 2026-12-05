@@ -116,8 +116,17 @@ instructions to deploy or stop before delivery steps.
 
 ### Production project
 
-The production site is [sourdough-eosin.vercel.app](https://sourdough-eosin.vercel.app).
+The production site is [sourdough.jubishop.com](https://sourdough.jubishop.com)
+(also reachable at Vercel's generated hostname
+[sourdough-eosin.vercel.app](https://sourdough-eosin.vercel.app)).
 The Vercel project is `artisanal-software/sourdough`.
+
+The custom domain is assigned to the Vercel project and routed from the
+`jubishop.com` Cloudflare DNS zone with a DNS-only (`proxied: false`) `CNAME`
+record (`sourdough` -> `a5f678ba4aed26a4.vercel-dns-017.com`), letting Vercel
+issue and renew the TLS certificate directly. Production sets
+`SITE_URL=https://sourdough.jubishop.com` in Vercel environment variables so
+sharing metadata uses the custom domain.
 
 The project ID is `prj_kLYoyycFstxYJVjvXD2Y3JpDTLOa`; the team ID is
 `team_G6Ne98tjomMFr4bTlq6RwnOy`. These identifiers were checked through the
