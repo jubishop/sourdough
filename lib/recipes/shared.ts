@@ -30,7 +30,7 @@ export const mixDough: RecipeStep = {
   time: 'Mix until uniform',
   icon: Scale,
   title: 'Mix the dough',
-  body: 'In your stand mixer bowl, mix all 450 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.',
+  body: 'Add all 450 g water, 100 g active starter (levain), 12 g salt, and 500 g King Arthur Golden Whole Wheat Flour to your stand mixer bowl. Then mix everything together with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.',
   cue: 'The dough is at about 90.9% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
 };
 

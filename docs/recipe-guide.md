@@ -348,6 +348,12 @@ spun on the attachment; see the
 1-hour autolyse until 2026-11-17, when the user promoted the experiment to the
 baseline, so both recipes now mix this way with no autolyse and have 11 steps.
 
+On 2026-12-07, the user dropped that order in every path and recipe: add all
+450 g water, 100 g active starter, 12 g salt, and 500 g flour to the stand
+mixer bowl first, then mix everything together with the paddle until uniform,
+instead of dispersing the starter and dissolving the salt before adding the
+flour. The shared `mix` step holds the change. The reason was not stated.
+
 ## Mixing starter and salt
 
 On 2026-09-07, the user requested a targeted video for Step 3 if a good
