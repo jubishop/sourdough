@@ -73,6 +73,12 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **LP-5 result:** With 450 g water (90.9% hydration), the silicone liner, 45 minutes covered at 440°F from cold, and 60 minutes uncovered at 340°F (30 in pan, 30 on rack), the loaf had acceptable crust color and good lift, with 145 g total measured weight loss (128 g baking, 17 g cooling; ~13.7% of nominal dough mass), but the crumb remained gummy after about three hours of cooling.
 - **Next trial (LP-6):** Keep the formula, liner, 45-minute covered phase at 440°F, and 60 uncovered minutes at 340°F (105 minutes total) unchanged, moving all 60 uncovered minutes directly onto the oven rack immediately after the covered bake (superseding the earlier same-day 15/45 split) to try to drive off more moisture while repeating weight-loss measurements. On December 5, the user promoted LP-5 to the site's loaf-pan Baseline and put LP-6 on the Experiment. See [December 5 bake record](bakes/2026-12-05.md), which includes the exterior and crumb photos.
 
+## Latest loaf-pan outcome and next trial — December 8, 2026
+
+- **LP-6 result:** At 90.9% hydration, 45 minutes covered at 440°F from cold and all 60 minutes uncovered directly on the rack at 340°F, the loaf retained its structure, had excellent side browning, and the baker reported definitely reduced gumminess after cooling. The baker adopts the full rack finish as the working method.
+- **Weight-loss protocol:** Use the calculated 1,062 g dough mass and hot loaf weight before oiling; no oil or cooled-loaf weights. December 8: 945.1 g hot, 116.9 g loss (11.01%); December 5 direct retrospective reading: 951.8 g hot, 110.2 g nominal loss (10.38%), with earlier weighing conditions not fully established. These direct readings are distinct from the earlier pan-inclusive December 5 estimates.
+- **Next trial (LP-7):** Raise only the 60-minute uncovered rack phase from 340°F to 365°F, preserving 450 g main water (90.9% hydration) and 45 minutes covered at 440°F. Evaluate hot pre-oil weight loss, fully cooled gumminess, and excessive crust browning. Retained moisture is the leading hypothesis, not proven. See [December 8 bake record](bakes/2026-12-08.md). No deployed recipe change is implied.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -102,6 +108,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [December 1 — higher hydration, improved lift and openness, more gumminess; out-of-pan finish planned](bakes/2026-12-01.md)
 - [December 3 — 450 g water, liner, and rack finish; gummy center persists; 340°F uncovered and 440°F covered planned](bakes/2026-12-03.md)
 - [December 5 — 440°F covered and 340°F uncovered with measured weight loss; gummy crumb persists; earlier rack transfer planned](bakes/2026-12-05.md)
+- [December 8 — full rack finish, improved crumb and reduced gumminess; 365°F uncovered planned](bakes/2026-12-08.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
