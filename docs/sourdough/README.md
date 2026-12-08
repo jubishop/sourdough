@@ -77,7 +77,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - **LP-6 result:** At 90.9% hydration, 45 minutes covered at 440°F from cold and all 60 minutes uncovered directly on the rack at 340°F, the loaf retained its structure, had excellent side browning, and the baker reported definitely reduced gumminess after cooling. The baker adopts the full rack finish as the working method.
 - **Weight-loss protocol:** Use the calculated 1,062 g dough mass and hot loaf weight before oiling; no oil or cooled-loaf weights. December 8: 945.1 g hot, 116.9 g loss (11.01%); December 5 direct retrospective reading: 951.8 g hot, 110.2 g nominal loss (10.38%), with earlier weighing conditions not fully established. These direct readings are distinct from the earlier pan-inclusive December 5 estimates.
-- **Next trial (LP-7):** Raise only the 60-minute uncovered rack phase from 340°F to 365°F, preserving 450 g main water (90.9% hydration) and 45 minutes covered at 440°F. Evaluate hot pre-oil weight loss, fully cooled gumminess, and excessive crust browning. Retained moisture is the leading hypothesis, not proven. See [December 8 bake record](bakes/2026-12-08.md). No deployed recipe change is implied.
+- **Next trial (LP-7):** Raise only the 60-minute uncovered rack phase from 340°F to 365°F, preserving 450 g main water (90.9% hydration) and 45 minutes covered at 440°F. Evaluate hot pre-oil weight loss, fully cooled gumminess, and excessive crust browning. Retained moisture is the leading hypothesis, not proven. See [December 8 bake record](bakes/2026-12-08.md), which includes the crumb photo. No deployed recipe change is implied.
 
 ## Documentation rules
 
@@ -118,4 +118,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, and December 5 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, and December 8 photos. The October 29 photos remain unconfirmed.
