@@ -17,7 +17,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-3 | Silicone liner under the parchment | Tested Dec 3 alongside LP-4 and higher hydration; crust color promising, gumminess persists |
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
-| LP-6 | All 60 uncovered minutes on the rack at 340°F | On the loaf-pan Experiment Dec 5; untested |
+| LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
+| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Selected Dec 8 as next trial; untested; retain 90.9% hydration |
 
 ### LP-1 — No scoring
 
@@ -89,11 +90,21 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-6 — All 60 uncovered minutes on the rack at 340°F
 
-**Status:** Put on the site's loaf-pan Experiment December 5, after promoting LP-5 to the loaf-pan Baseline; untested. The December 5 bake record had first proposed extending the rack finish to 50 minutes (125 minutes total), then the user shifted 15 minutes from the pan to the rack (15 min in pan, 45 min on rack), and later the same day revised the Experiment to move all 60 uncovered minutes directly onto the oven rack (removing the loaf from the pan immediately after the covered bake) while keeping 105 minutes total to try to drive off more moisture. See the [December 5 bake](bakes/2026-12-05.md).
+**Status:** Put on the site's loaf-pan Experiment December 5, after promoting LP-5 to the loaf-pan Baseline; tested December 8 and full rack finish accepted as the working method. The December 5 bake record had first proposed extending the rack finish to 50 minutes (125 minutes total), then the user shifted 15 minutes from the pan to the rack (15 min in pan, 45 min on rack), and later the same day revised the Experiment to move all 60 uncovered minutes directly onto the oven rack (removing the loaf from the pan immediately after the covered bake) while keeping 105 minutes total to try to drive off more moisture. See the [December 5 bake](bakes/2026-12-05.md).
 
 **Change from the loaf-pan Baseline:** Remove the 30-minute uncovered-in-pan phase (`pan-uncovered-bake`) and bake all 60 uncovered minutes directly on the oven rack at 340°F immediately after the 45-minute covered bake at 440°F from cold. Formula, silicone liner, covered bake, and 105-minute total timed bake are unchanged.
 
 **Assessment:** Compare measured baking/cooling weight loss (using the December 5 145 g total loss as a reference), loaf handling and side stability when lifting out immediately after the covered bake, cooled crumb gumminess and knife residue, crust color and firmness on the sides and base, and optionally end-of-bake center temperature. Greater moisture loss is a hypothesis, not an assured outcome.
+
+**Outcome (December 8):** The loaf retained its structure, side browning was excellent, and the cooled crumb had definitely reduced gumminess, though the baker wants it drier still. Hot pre-oil loaf weight was 945.1 g, a nominal 116.9 g (11.01%) mass loss against the 1,062 g recipe. The retrospective direct December 5 reading was 951.8 g, with weighing conditions not fully established; it is distinct from the earlier pan-inclusive estimates. The baker adopts the full rack finish. See [December 8 bake](bakes/2026-12-08.md).
+
+### LP-7 — Full rack finish at 365°F
+
+**Status:** Selected December 8 as the next trial; not yet tested. Journal plan only, not a change to published recipes.
+
+**Change:** Raise the 60-minute uncovered rack bake from 340°F to 365°F. Keep 45 minutes covered at 440°F from cold (including preheat), 105 minutes total, 450 g main water (90.9% nominal hydration), and all other preparation variables as constant as practical. Retained moisture is the leading working hypothesis; the baker explicitly wants to preserve hydration.
+
+**Assessment:** Weigh the hot loaf immediately out of the oven before oiling, using a consistent tare, and calculate nominal mass loss against 1,062 g. Do not weigh oil or the cooled loaf or track cooling loss. Assess gumminess after complete cooling, crumb openness, lift and crust browning. An exploratory 12–13% mass loss is equivalent to a hot weight of approximately 934.6–923.9 g, not a proven threshold. Watch for excessive crust browning, especially in the last 15 minutes; a longer 340°F bake is a possible subsequent alternative if necessary. See [December 8 bake](bakes/2026-12-08.md).
 
 ## Experiment overview
 
