@@ -18,7 +18,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
-| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Selected Dec 8 as next trial; untested; retain 90.9% hydration |
+| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Selected Dec 8 as next trial and put on the site's loaf-pan Experiment; untested; retain 90.9% hydration |
 
 ### LP-1 — No scoring
 
@@ -100,7 +100,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-7 — Full rack finish at 365°F
 
-**Status:** Selected December 8 as the next trial; not yet tested. Journal plan only, not a change to published recipes.
+**Status:** Selected December 8 as the next trial; not yet tested. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment.
 
 **Change:** Raise the 60-minute uncovered rack bake from 340°F to 365°F. Keep 45 minutes covered at 440°F from cold (including preheat), 105 minutes total, 450 g main water (90.9% nominal hydration), and all other preparation variables as constant as practical. Retained moisture is the leading working hypothesis; the baker explicitly wants to preserve hydration.
 

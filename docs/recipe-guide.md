@@ -201,7 +201,15 @@ oven rack, removing the loaf from the pan immediately after the 45-minute
 covered bake at 440°F. In the loaf pan experiment, the separate
 `pan-uncovered-bake` step is removed and `pan-rack-bake` holds the lid removal,
 oven-temperature drop, lift-out, and full 60-minute uncovered rack bake; total
-bake time stays 105 minutes, to try to drive off more moisture.
+bake time stays 105 minutes, to try to drive off more moisture. The user
+promoted LP-6 to the baseline on 2026-12-08; the loaf held its shape, the side
+crust pleased them, and the crumb was less gummy. See the
+[December 8 bake record](sourdough/bakes/2026-12-08.md).
+
+Later on 2026-12-08, the user started a loaf pan experiment (LP-7) that raises
+the 60-minute uncovered rack bake from 340°F to 365°F, keeping 45 minutes
+covered at 440°F and the 105-minute timed bake, to drive off more moisture
+while keeping 90.9% hydration.
 
 ## Autolyse water
 
