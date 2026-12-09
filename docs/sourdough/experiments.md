@@ -100,7 +100,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-7 — Full rack finish at 365°F
 
-**Status:** Selected December 8 as the next trial; not yet tested. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment.
+**Status:** Selected December 8 as the next trial; not yet tested. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment. On December 9, the user changed stretch and fold in both loaf-pan recipes, and the Dutch oven, to start with the Rubaud method and switch to squash and fold once the gluten develops, so the LP-7 loaf also differs from the LP-6 loaf in folding technique.
 
 **Change:** Raise the 60-minute uncovered rack bake from 340°F to 365°F. Keep 45 minutes covered at 440°F from cold (including preheat), 105 minutes total, 450 g main water (90.9% nominal hydration), and all other preparation variables as constant as practical. Retained moisture is the leading working hypothesis; the baker explicitly wants to preserve hydration.
 

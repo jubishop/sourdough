@@ -1920,6 +1920,15 @@ the end of the mix step. This supersedes plain stretch and fold and the
 30-minute rest above. Keep the covered rests in the glass bowl and each path's
 transfer after the last session. See [Loaf pan path](#loaf-pan-path).
 
+On 2026-12-09, the user changed stretch and fold, in every path and recipe,
+to start with the Rubaud method and switch to squash and fold once the gluten
+has started to develop, probably in the later sessions. This supersedes the
+Rubaud method in every session. No session count for the switch is set; the
+user's cue is gluten development. Keep four to six sessions, the Rubaud round
+at the end of mixing, the 20–30-minute rests, the covered rests in the glass
+bowl, and each path's transfer after the last session. The reason was not
+stated.
+
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
 Step 6, preheat is Step 7, and scoring/loading is Step 8. Covered bake,
