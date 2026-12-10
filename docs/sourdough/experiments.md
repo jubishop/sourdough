@@ -117,6 +117,20 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Assessment:** Use the established pre-oil hot weighing protocol against 1,062 g; compare to LP-7's 926.0 g and 12.81% nominal mass loss. The baker wants greater drying without lowering hydration. An exploratory 15–18% mass-loss range (902.7–870.8 g hot) is not a validated moisture threshold. Evaluate gumminess after full cooling, crust color and hardness, and crumb structure. If crust browns excessively, consider a longer lower-temperature finish. If increased loss does not improve texture, reconsider other mechanisms. See [December 10 bake](bakes/2026-12-10.md).
 
+### Conditional follow-up ideas — crust development versus drying
+
+**Status:** Unprioritized, discussed December 10; conditional on LP-8's outcome. Do not change LP-8 or either published recipe yet.
+
+**Observation and hypothesis:** The baker reports a substantially crunchier top than sides or bottom even after all 60 uncovered minutes directly on the rack. The covered phase may establish different crust properties because the top faces the humid headspace and radiant heat from the lid while the other surfaces contact the pan and its preparation. Later uncovered heat exposure and surface geometry may also contribute. The observation does not establish that most crust formation happens while covered. The goal is to increase interior moisture removal without excessive top crust hardening.
+
+**Separate candidate trials, only if needed after LP-8:**
+
+- Lower the covered setting from 440°F to 415°F, keeping the covered duration and chosen uncovered profile fixed.
+- Shorten the covered phase from 45 to 35 minutes at 440°F, keeping the uncovered profile fixed. Only remove the loaf from the pan if it can support itself; log actual time and any deformation. This also shortens total baking time.
+- Loosely shield the top with foil during the latter portion of the uncovered bake, keeping the temperatures and durations fixed. Avoid wrapping the loaf or trapping steam around its sides; record when the shield is added.
+
+Compare top, side and bottom crust crunchiness, color and thickness separately; measure hot pre-oil mass loss and assess cooled crumb gumminess, openness and loaf structure. Test each candidate independently against the preceding reference where practical. Shielding or lowering covered heat could also reduce drying, so evaluate the mass-loss/texture tradeoff rather than assuming the ideas will succeed. See [December 10 bake](bakes/2026-12-10.md).
+
 ## Experiment overview
 
 | ID | Experiment | Source status |
