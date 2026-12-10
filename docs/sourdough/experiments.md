@@ -18,7 +18,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
-| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Selected Dec 8 as next trial and put on the site's loaf-pan Experiment; untested; retain 90.9% hydration |
+| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists |
+| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Selected Dec 10; untested; retain 90.9% hydration and 60-minute rack finish |
 
 ### LP-1 — No scoring
 
@@ -100,11 +101,21 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-7 — Full rack finish at 365°F
 
-**Status:** Selected December 8 as the next trial; not yet tested. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment. On December 9, the user changed stretch and fold in both loaf-pan recipes, and the Dutch oven, to use the Rubaud method until the gluten has started to develop, rather than in every session, so the LP-7 loaf also differs from the LP-6 loaf in folding technique.
+**Status:** Selected December 8 and tested December 10; see outcome below. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment. On December 9, the user changed stretch and fold in both loaf-pan recipes, and the Dutch oven, to use the Rubaud method until the gluten has started to develop, rather than in every session, so the LP-7 loaf also differs from the LP-6 loaf in folding technique.
 
 **Change:** Raise the 60-minute uncovered rack bake from 340°F to 365°F. Keep 45 minutes covered at 440°F from cold (including preheat), 105 minutes total, 450 g main water (90.9% nominal hydration), and all other preparation variables as constant as practical. Retained moisture is the leading working hypothesis; the baker explicitly wants to preserve hydration.
 
 **Assessment:** Weigh the hot loaf immediately out of the oven before oiling, using a consistent tare, and calculate nominal mass loss against 1,062 g. Do not weigh oil or the cooled loaf or track cooling loss. Assess gumminess after complete cooling, crumb openness, lift and crust browning. An exploratory 12–13% mass loss is equivalent to a hot weight of approximately 934.6–923.9 g, not a proven threshold. Watch for excessive crust browning, especially in the last 15 minutes; a longer 340°F bake is a possible subsequent alternative if necessary. See [December 8 bake](bakes/2026-12-08.md).
+
+**Outcome (December 10):** Hot loaf weighed 926.0 g, a nominal 136.0 g (12.81%) loss against 1,062 g, versus 116.9 g (11.01%) on December 8. Structure and crust color appear acceptable, but the cooled crumb is still gummy; relative severity versus LP-6 was not quantified. The baker suspects irregular holes reflect gluten-development technique. Actual oven settings were not separately reconfirmed. See [December 10 bake](bakes/2026-12-10.md).
+
+### LP-8 — Full rack finish at 390°F
+
+**Status:** Selected December 10; untested. No website recipe changes requested.
+
+**Change:** Raise the uncovered rack bake from 365°F to 390°F for the same 60 minutes. Retain 45 minutes covered at 440°F from cold, 105 minutes total, and 450 g main water (90.9% nominal hydration). Keep preparation consistent as practical; improving gluten-development technique may introduce a handling confounder. A longer 75-minute uncovered phase at 365°F was discussed but deferred in favor of the higher-temperature test.
+
+**Assessment:** Use the established pre-oil hot weighing protocol against 1,062 g; compare to LP-7's 926.0 g and 12.81% nominal mass loss. The baker wants greater drying without lowering hydration. An exploratory 15–18% mass-loss range (902.7–870.8 g hot) is not a validated moisture threshold. Evaluate gumminess after full cooling, crust color and hardness, and crumb structure. If crust browns excessively, consider a longer lower-temperature finish. If increased loss does not improve texture, reconsider other mechanisms. See [December 10 bake](bakes/2026-12-10.md).
 
 ## Experiment overview
 
