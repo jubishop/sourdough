@@ -1933,6 +1933,12 @@ Later on 2026-12-09, the user renamed the later technique from squash and fold
 to stretch and fold: start with the Rubaud method, then switch to stretch and
 fold once the gluten has started to develop.
 
+Later still on 2026-12-09, the user cut the sentence to "Start with the Rubaud
+method until the gluten has started to develop." The step no longer names the
+technique that follows the Rubaud sessions or says "probably in the later
+sessions". The step's title and its first sentence, "Stretch and fold for four
+to six sessions", still describe the sessions.
+
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
 Step 6, preheat is Step 7, and scoring/loading is Step 8. Covered bake,
