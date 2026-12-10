@@ -1929,6 +1929,10 @@ at the end of mixing, the 20–30-minute rests, the covered rests in the glass
 bowl, and each path's transfer after the last session. The reason was not
 stated.
 
+Later on 2026-12-09, the user renamed the later technique from squash and fold
+to stretch and fold: start with the Rubaud method, then switch to stretch and
+fold once the gluten has started to develop.
+
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
 Step 6, preheat is Step 7, and scoring/loading is Step 8. Covered bake,
