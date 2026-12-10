@@ -82,7 +82,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 ## Latest loaf-pan outcome and next trial — December 10, 2026
 
 - **LP-7 result:** Intended 45 minutes covered at 440°F and 60 minutes uncovered on the rack at 365°F, with 90.9% hydration. Hot weight 926.0 g; nominal loss 136.0 g (12.81%), 19.1 g more than December 8. Crust and structure look acceptable, but the cooled crumb is still gummy. The baker suspects uneven holes reflect gluten-development technique and wants to improve it. Actual settings were not separately reconfirmed.
-- **Next trial (LP-8):** Raise the 60-minute rack finish to 390°F, keeping the formula and covered phase unchanged. Retained moisture remains the leading hypothesis, not a proven cause; 15–18% nominal mass loss is an exploratory target. Continue hot pre-oil weighing and cooled texture assessment. See [December 10 bake record](bakes/2026-12-10.md), which includes the exterior and crumb photos, and [experiment register](experiments.md#lp-8--full-rack-finish-at-390f). No published recipe change requested.
+- **Next trial (LP-8):** Raise the 60-minute rack finish to 390°F, keeping the formula and covered phase unchanged. Retained moisture remains the leading hypothesis, not a proven cause; 15–18% nominal mass loss is an exploratory target. Continue hot pre-oil weighing and cooled texture assessment. See [December 10 bake record](bakes/2026-12-10.md), which includes the exterior and crumb photos, and [experiment register](experiments.md#lp-8--full-rack-finish-at-390f). On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment.
 
 ## Documentation rules
 

@@ -52,8 +52,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '60 min on the rack',
     icon: Flame,
-    title: 'Bake uncovered on the oven rack at 340°F',
-    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 340°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 340°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
+    title: 'Bake uncovered on the oven rack at 365°F',
+    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 365°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 365°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
   },
   {

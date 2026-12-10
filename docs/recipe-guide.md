@@ -208,7 +208,15 @@ crust pleased them, and the crumb was less gummy. See the
 Later on 2026-12-08, the user started a loaf pan experiment (LP-7) that raises
 the 60-minute uncovered rack bake from 340°F to 365°F, keeping 45 minutes
 covered at 440°F and the 105-minute timed bake, to drive off more moisture
-while keeping 90.9% hydration.
+while keeping 90.9% hydration. The user promoted LP-7 to the baseline on
+2026-12-10; the loaf lost more mass and kept its structure and crust color,
+though the crumb was still gummy. See the
+[December 10 bake record](sourdough/bakes/2026-12-10.md).
+
+Later on 2026-12-10, the user started a loaf pan experiment (LP-8) that raises
+the 60-minute uncovered rack bake from 365°F to 390°F, keeping 45 minutes
+covered at 440°F and the 105-minute timed bake, to drive off still more
+moisture while keeping 90.9% hydration.
 
 ## Autolyse water
 

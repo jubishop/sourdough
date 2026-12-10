@@ -18,8 +18,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-4 | Out-of-pan finish at unchanged temperature and duration | Tested Dec 3 alongside LP-3 and higher hydration; gummy center persists |
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
-| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists |
-| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Selected Dec 10; untested; retain 90.9% hydration and 60-minute rack finish |
+| LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
+| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Selected Dec 10 and put on the site's loaf-pan Experiment; untested; retain 90.9% hydration and 60-minute rack finish |
 
 ### LP-1 — No scoring
 
@@ -101,7 +101,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-7 — Full rack finish at 365°F
 
-**Status:** Selected December 8 and tested December 10; see outcome below. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment. On December 9, the user changed stretch and fold in both loaf-pan recipes, and the Dutch oven, to use the Rubaud method until the gluten has started to develop, rather than in every session, so the LP-7 loaf also differs from the LP-6 loaf in folding technique.
+**Status:** Selected December 8 and tested December 10; see outcome below. On December 8, the user promoted LP-6 to the site's loaf-pan Baseline and put LP-7 on the Experiment. On December 9, the user changed stretch and fold in both loaf-pan recipes, and the Dutch oven, to use the Rubaud method until the gluten has started to develop, rather than in every session, so the LP-7 loaf also differs from the LP-6 loaf in folding technique. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline.
 
 **Change:** Raise the 60-minute uncovered rack bake from 340°F to 365°F. Keep 45 minutes covered at 440°F from cold (including preheat), 105 minutes total, 450 g main water (90.9% nominal hydration), and all other preparation variables as constant as practical. Retained moisture is the leading working hypothesis; the baker explicitly wants to preserve hydration.
 
@@ -111,7 +111,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-8 — Full rack finish at 390°F
 
-**Status:** Selected December 10; untested. No website recipe changes requested.
+**Status:** Selected December 10; untested. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment.
 
 **Change:** Raise the uncovered rack bake from 365°F to 390°F for the same 60 minutes. Retain 45 minutes covered at 440°F from cold, 105 minutes total, and 450 g main water (90.9% nominal hydration). Keep preparation consistent as practical; improving gluten-development technique may introduce a handling confounder. A longer 75-minute uncovered phase at 365°F was discussed but deferred in favor of the higher-temperature test.
 
