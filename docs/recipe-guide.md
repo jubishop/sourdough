@@ -54,13 +54,12 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   2026-12-02, the user dropped the large Ziploc bag the pan was first sealed
   in; there is no bag on this path.
 - **Load:** take the pan from the refrigerator and take off the plastic wrap.
-  Score three diagonal cuts spaced evenly along the loaf, each about
-  two-thirds of the loaf's width long, with the blade at 90° to the dough
-  surface, ¼ inch deep; the user chose a shallower cut than the Dutch oven's
-  ½ inch. On 2026-12-02, the user replaced the single lengthwise cut down the
-  middle with these cuts; the reason was not stated. Turn a second matching
-  loaf pan upside down on top as a lid and place the covered pan in a cold
-  oven.
+  Score one long cut lengthwise down the middle, starting and ending about
+  1 inch from the ends of the dough, blade straight down, ¼ inch deep; the
+  user chose a shallower cut than the Dutch oven's ½ inch. On 2026-12-02, the
+  user tried three diagonal cuts instead, and on 2026-12-10 went back to the
+  single lengthwise cut in both loaf pan recipes. Turn a second matching loaf
+  pan upside down on top as a lid and place the covered pan in a cold oven.
 - **Bake:** turn the oven on to 465°F and start timing at once, so the
   warm-up counts, for 45 minutes covered. The user first said 30 minutes,
   then chose 45 the same day. Then lift off the top pan, lower the oven to
