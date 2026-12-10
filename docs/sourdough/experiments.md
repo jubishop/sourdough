@@ -119,17 +119,19 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### Conditional follow-up ideas — crust development versus drying
 
-**Status:** Unprioritized, discussed December 10; conditional on LP-8's outcome. Do not change LP-8 or either published recipe yet.
+**Status:** Discussed December 10; priority revised after the baker clarified the top-crust constraint and concern about foil. Conditional on LP-8's outcome. Do not change LP-8 or either published recipe yet.
 
-**Observation and hypothesis:** The baker reports a substantially crunchier top than sides or bottom even after all 60 uncovered minutes directly on the rack. The covered phase may establish different crust properties because the top faces the humid headspace and radiant heat from the lid while the other surfaces contact the pan and its preparation. Later uncovered heat exposure and surface geometry may also contribute. The observation does not establish that most crust formation happens while covered. The goal is to increase interior moisture removal without excessive top crust hardening.
+**Observation and hypothesis:** The baker reports a substantially crunchier top than sides or bottom even after all 60 uncovered minutes directly on the rack. The covered phase may establish different crust properties because the top faces the humid headspace and radiant heat from the lid while the other surfaces contact the pan and its preparation. Later uncovered heat exposure and surface geometry may also contribute. The observation does not establish that most crust formation happens while covered.
 
-**Separate candidate trials, only if needed after LP-8:**
+**Goal and constraint:** A thin, moderately crispy crust and a drier, less gummy interior at unchanged 90.9% hydration. The top is the crust surface at risk of becoming too thick or crispy; the side and bottom crusts are currently desirable. Preserve the unrestricted full rack finish and its moisture-removal benefits. Do not reduce uncovered heat or duration solely to address excessive top crunchiness.
 
-- Lower the covered setting from 440°F to 415°F, keeping the covered duration and chosen uncovered profile fixed.
-- Shorten the covered phase from 45 to 35 minutes at 440°F, keeping the uncovered profile fixed. Only remove the loaf from the pan if it can support itself; log actual time and any deformation. This also shortens total baking time.
-- Loosely shield the top with foil during the latter portion of the uncovered bake, keeping the temperatures and durations fixed. Avoid wrapping the loaf or trapping steam around its sides; record when the shield is added.
+**Prioritized separate candidate trials, only if needed after LP-8:**
 
-Compare top, side and bottom crust crunchiness, color and thickness separately; measure hot pre-oil mass loss and assess cooled crumb gumminess, openness and loaf structure. Test each candidate independently against the preceding reference where practical. Shielding or lowering covered heat could also reduce drying, so evaluate the mass-loss/texture tradeoff rather than assuming the ideas will succeed. See [December 10 bake](bakes/2026-12-10.md).
+1. Lower the covered setting from 440°F to 415°F, keeping the covered duration and chosen uncovered profile fixed. This might moderate initial top-crust development, but may also affect spring and total drying.
+2. Shorten the covered phase from 45 to 35 minutes at 440°F, initially keeping the uncovered profile fixed. Only remove the loaf from the pan if it can support itself; log actual time and any deformation. This first variant shortens total baking time. A subsequent variant could redistribute the 10 minutes to the uncovered phase (35 minutes covered + 70 minutes on the rack, 105 minutes total) to preserve total time while allowing more unrestricted evaporation. Treat earlier exposure and less initial top-crust development as hypotheses, not guaranteed outcomes.
+3. Reserve loose foil shielding over the top during the latter uncovered phase as a fallback. The baker is concerned that reduced radiant heat and restricted evaporation at the top could undermine the main objective of greater moisture loss. The magnitude of any effect is unmeasured. If eventually tested, keep temperatures and durations fixed, avoid wrapping the loaf or blocking side airflow, and record when the shield is added.
+
+Compare top, side and bottom crust crunchiness, color and thickness separately; measure hot pre-oil mass loss and assess cooled crumb gumminess, openness and loaf structure. Test each candidate independently against the preceding reference where practical. Evaluate the mass-loss/texture tradeoff rather than assuming any intervention will succeed. See [December 10 bake](bakes/2026-12-10.md).
 
 ## Experiment overview
 
