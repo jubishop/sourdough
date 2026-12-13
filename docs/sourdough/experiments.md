@@ -19,8 +19,10 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
-| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 12 |
-| LP-9 | Shorter covered phase and longer, cooler rack finish | Selected Dec 12 and put on the site's loaf-pan Experiment; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
+| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists and loaf too dark; promoted to the loaf-pan Baseline Dec 12 |
+| LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and put on the site's loaf-pan Experiment; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
+| LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; not scheduled |
+| LP-11 | Substantially shorter warm bulk fermentation | Proposed next priority Dec 12; exact endpoint pending |
 
 ### LP-1 — No scoring
 
@@ -118,15 +120,33 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Assessment:** Use the established pre-oil hot weighing protocol against 1,062 g; compare to LP-7's 926.0 g and 12.81% nominal mass loss. The baker wants greater drying without lowering hydration. An exploratory 15–18% mass-loss range (902.7–870.8 g hot) is not a validated moisture threshold. Evaluate gumminess after full cooling, crust color and hardness, and crumb structure. If crust browns excessively, consider a longer lower-temperature finish. If increased loss does not improve texture, reconsider other mechanisms. See [December 10 bake](bakes/2026-12-10.md).
 
-**Outcome (December 12):** 908.6 g hot before oil, nominal mass loss 153.4 g (14.44%); 17.4 g more loss than LP-7. The cooled crumb is still gummy. Actual bake settings were not separately reconfirmed, and relative gumminess and crust softness were not quantified. See [December 12 bake](bakes/2026-12-12.md).
+**Outcome (December 12):** 908.6 g hot before oil, nominal mass loss 153.4 g (14.44%); 17.4 g more loss than LP-7. The cooled crumb is still gummy. Actual bake settings were not separately reconfirmed, and relative gumminess and crust softness were not quantified. See [December 12 bake](bakes/2026-12-12.md). The baker later reported excessive darkness at 390°F; reject that uncovered setting for future trials.
 
 ### LP-9 — Shorter covered phase, longer cooler rack finish
 
-**Status:** Selected December 12; untested. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline and put LP-9 on the Experiment.
+**Status:** Initially selected December 12; untested, now deferred in favor of investigating shorter fermentation. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline and put LP-9 on the Experiment. This research update does not alter published recipes.
 
 **Change:** 30 minutes covered at 440°F from cold, including preheat, followed by 90 minutes uncovered directly on the rack at 365°F (120 minutes total). Retain 450 g main water (90.9% hydration). This supersedes the briefly selected 45 minutes covered plus 75 minutes uncovered at 365°F plan. The new schedule reduces covered time and uncovered temperature while extending the rack finish relative to LP-8.
 
 **Rationale and assessment:** The baker's two concurrent goals are greater water loss and less gummy crumb while retaining a soft outer crust, potentially softening the top further. Earlier pan removal may increase exposed area and reduce the hypothesized contribution of the high-temperature covered phase to top crunchiness; a longer rack bake may nevertheless harden crust. Check stability at pan removal, and record any deformation. Compare hot pre-oil mass loss against 908.6 g / 14.44%, cooled gumminess, and top, side and bottom crust softness separately. The combined schedule cannot isolate the effect of each change. See [December 12 bake](bakes/2026-12-12.md).
+
+### LP-10 — Residual-heat drying with oven switched off
+
+**Status:** Future idea requested December 12; not selected for the next bake.
+
+**Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
+
+**Candidate profile:** 30 minutes covered at 440°F from cold, 60 minutes uncovered on the rack at 365°F, then 60 minutes on the rack with the oven switched off and door initially closed. Adjust the active profile to match an appropriate reference when the trial is scheduled. The declining heat may permit continued drying with less browning, although prolonged drying may harden the crust and a closed oven may retain humidity. Door position can be tested separately. Weigh at final removal before oiling, counting the residual-heat phase as part of the controlled baking process, not ordinary cooling. Compare nominal mass loss, cooled gumminess and top/side/bottom crust softness and color.
+
+### LP-11 — Substantially shorter warm bulk fermentation
+
+**Status:** December 12: baker proposed going directly to shorter fermentation rather than another drying trial. Recommended next experiment; exact endpoint and bake profile not yet confirmed by the baker. Defer LP-9 and LP-10 for now.
+
+**Rationale:** LP-8 lost 14.44% nominal mass but remained gummy and was too dark at 390°F. The baker reports typical fermentation of 6–8 hours at 78°F followed by overnight cold proof (whether warm duration includes mixing and folds is unclear). Excessive fermentation or enzymatic breakdown is plausible, not proven; underfermentation can also cause gummy crumb. The December 5 cooling measurement of another 17 g loss illustrates why hot mass loss is not total cooled loss, but no cooled LP-8 measurement exists.
+
+**Proposed protocol:** Compare against LP-7 (December 10, 45 minutes covered at 440°F from cold and 60 minutes uncovered on the rack at 365°F), rather than combine shorter fermentation with the untested LP-9 profile. Keep 450 g main water (90.9% hydration), 78°F warm setting, overnight cold proof and other preparation unchanged as practical. Target roughly 4–5 hours total warm bulk from levain incorporation as an initial proposal, or an appreciably earlier rise endpoint calibrated from actual starting volume; record both actual duration and rise, dough temperature and handling. Exact target requires baker selection. Do not use 390°F uncovered, which produced excessive color. LP-7's actual settings were not separately reconfirmed, and prior fermentation timing is typical rather than a measured LP-7 value.
+
+**Assessment:** Hot pre-oil mass against nominal 1,062 g, cooled crumb gumminess, crumb openness, spring, and crust softness/color by surface. Compare with LP-7 (926.0 g; 12.81% nominal mass loss) and LP-8 (908.6 g; 14.44%). Mass loss includes fermentation/handling and other losses, not only water; shorter fermentation may alter porosity and moisture transport. A less gummy loaf at similar or lower mass loss would support investigating fermentation rather than drying alone.
 
 ### Conditional follow-up ideas — crust development versus drying
 
