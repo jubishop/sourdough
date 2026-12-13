@@ -44,18 +44,18 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-covered-bake',
     phase: 'Bake',
-    time: '45 min covered',
+    time: '30 min covered',
     icon: CookingPot,
     title: 'Bake covered at 440°F from a cold oven',
-    body: 'Turn the oven on to 440°F and start timing right away; the warm-up counts toward the 45 minutes. Bake with the top pan on for 45 minutes. The covered bake traps steam so the loaf can expand.',
+    body: 'Turn the oven on to 440°F and start timing right away; the warm-up counts toward the 30 minutes. Bake with the top pan on for 30 minutes. The covered bake traps steam so the loaf can expand.',
   },
   {
     id: 'pan-rack-bake',
     phase: 'Bake',
-    time: '60 min on the rack',
+    time: '90 min on the rack',
     icon: Flame,
-    title: 'Bake uncovered on the oven rack at 390°F',
-    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 390°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 390°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
+    title: 'Bake uncovered on the oven rack at 365°F',
+    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 365°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 90 minutes at 365°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
   },
   {
