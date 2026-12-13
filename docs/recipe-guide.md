@@ -220,12 +220,11 @@ moisture while keeping 90.9% hydration. The user promoted LP-8 to the baseline
 on 2026-12-12; the loaf lost more mass, though the crumb was still gummy. See
 the [December 12 bake record](sourdough/bakes/2026-12-12.md).
 
-Later on 2026-12-12, the user started a loaf pan experiment (LP-9) that
-shortens the covered bake at 440°F from 45 to 30 minutes and changes the
-uncovered rack bake from 60 minutes at 390°F to 90 minutes at 365°F, so the
-timed bake grows from 105 to 120 minutes. The bake record gives the two goals:
-more drying for a less gummy crumb at unchanged hydration, and a soft outer
-crust, especially on top.
+Later on 2026-12-12, the user lowered the 60-minute uncovered rack bake from
+390°F back to 365°F, keeping 45 minutes covered at 440°F and the 105-minute
+timed bake, which returns the loaf pan bake to LP-7's profile. The baker found
+the 390°F loaf too dark. See the
+[December 12 bake record](sourdough/bakes/2026-12-12.md).
 
 ## Autolyse water
 

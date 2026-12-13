@@ -19,8 +19,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
-| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists and loaf too dark; promoted to the loaf-pan Baseline Dec 12 |
-| LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and put on the site's loaf-pan Experiment; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
+| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists and loaf too dark; promoted to the loaf-pan Baseline Dec 12, then the Baseline rack phase returned to 365°F the same day |
+| LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
 | LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; not scheduled |
 | LP-11 | Substantially shorter warm bulk fermentation | Proposed next priority Dec 12; exact endpoint pending |
 
@@ -114,7 +114,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-8 — Full rack finish at 390°F
 
-**Status:** Selected December 10 and tested December 12. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline.
+**Status:** Selected December 10 and tested December 12. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline, then later that day returned the Baseline's rack phase to 365°F, LP-7's profile, after finding 390°F too dark.
 
 **Change:** Raise the uncovered rack bake from 365°F to 390°F for the same 60 minutes. Retain 45 minutes covered at 440°F from cold, 105 minutes total, and 450 g main water (90.9% nominal hydration). Keep preparation consistent as practical; improving gluten-development technique may introduce a handling confounder. A longer 75-minute uncovered phase at 365°F was discussed but deferred in favor of the higher-temperature test.
 
@@ -124,7 +124,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-9 — Shorter covered phase, longer cooler rack finish
 
-**Status:** Initially selected December 12; untested, now deferred in favor of investigating shorter fermentation. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline and put LP-9 on the Experiment. This research update does not alter published recipes.
+**Status:** Initially selected December 12; untested, now deferred in favor of investigating shorter fermentation. On December 12, the user promoted LP-8 to the site's loaf-pan Baseline and put LP-9 on the Experiment, then later that day dropped LP-9 from the site and returned the Baseline's rack phase to 365°F for 60 minutes, LP-7's profile.
 
 **Change:** 30 minutes covered at 440°F from cold, including preheat, followed by 90 minutes uncovered directly on the rack at 365°F (120 minutes total). Retain 450 g main water (90.9% hydration). This supersedes the briefly selected 45 minutes covered plus 75 minutes uncovered at 365°F plan. The new schedule reduces covered time and uncovered temperature while extending the rack finish relative to LP-8.
 
@@ -150,7 +150,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### Conditional follow-up ideas — crust development versus drying
 
-**Status:** Discussed December 10; priority revised after the baker clarified the top-crust constraint and concern about foil. Historical candidates discussed before LP-8. The December 12 LP-9 selection above takes priority and is on the site's loaf-pan Experiment.
+**Status:** Discussed December 10; priority revised after the baker clarified the top-crust constraint and concern about foil. Historical candidates discussed before LP-8. The December 12 LP-9 selection above took priority; the user dropped it from the site's loaf-pan Experiment the same day.
 
 **Observation and hypothesis:** The baker reports a substantially crunchier top than sides or bottom even after all 60 uncovered minutes directly on the rack. The covered phase may establish different crust properties because the top faces the humid headspace and radiant heat from the lid while the other surfaces contact the pan and its preparation. Later uncovered heat exposure and surface geometry may also contribute. The observation does not establish that most crust formation happens while covered.
 
