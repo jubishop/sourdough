@@ -84,6 +84,12 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - **LP-7 result:** Intended 45 minutes covered at 440°F and 60 minutes uncovered on the rack at 365°F, with 90.9% hydration. Hot weight 926.0 g; nominal loss 136.0 g (12.81%), 19.1 g more than December 8. Crust and structure look acceptable, but the cooled crumb is still gummy. The baker suspects uneven holes reflect gluten-development technique and wants to improve it. Actual settings were not separately reconfirmed.
 - **Next trial (LP-8):** Raise the 60-minute rack finish to 390°F, keeping the formula and covered phase unchanged. Retained moisture remains the leading hypothesis, not a proven cause; 15–18% nominal mass loss is an exploratory target. Continue hot pre-oil weighing and cooled texture assessment. See [December 10 bake record](bakes/2026-12-10.md), which includes the exterior and crumb photos, and [experiment register](experiments.md#lp-8--full-rack-finish-at-390f). On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment.
 
+## Latest loaf-pan outcome and next trial — December 12, 2026
+
+- **LP-8 result:** 908.6 g hot pre-oil against 1,062 g nominal dough, 153.4 g loss (14.44%); cooled crumb still gummy. The intended 45-minute covered / 60-minute rack profile at 440°F / 390°F was not separately reconfirmed.
+- **Current goals:** Greater drying at unchanged hydration and preservation of soft outer crust, potentially softening the top further. Evaluate these together; moisture remains a working hypothesis, not a proven sole cause.
+- **Selected LP-9:** 30 minutes covered at 440°F from cold, then 90 minutes uncovered directly on the rack at 365°F. Supersedes the 45/75-minute proposal. Keep 450 g main water and other preparation unchanged as practical. Check structural stability at earlier pan removal. Compare hot mass loss, cooled gumminess and crust softness by surface. See [December 12 bake](bakes/2026-12-12.md) and [experiment register](experiments.md#lp-9--shorter-covered-phase-longer-cooler-rack-finish). Published recipes unchanged; the baker will add photos separately.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -115,6 +121,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [December 5 — 440°F covered and 340°F uncovered with measured weight loss; gummy crumb persists; earlier rack transfer planned](bakes/2026-12-05.md)
 - [December 8 — full rack finish, improved crumb and reduced gumminess; 365°F uncovered planned](bakes/2026-12-08.md)
 - [December 10 — 365°F rack finish, 12.81% mass loss, persistent gumminess; 390°F planned](bakes/2026-12-10.md)
+- [December 12 — 390°F rack finish, 14.44% mass loss, persistent gumminess; shorter covered phase planned](bakes/2026-12-12.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 

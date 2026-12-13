@@ -19,7 +19,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-5 | Covered at 440°F, uncovered phases at 340°F | Tested Dec 5; acceptable crust color and lift, 145 g total weight loss, gumminess persists; promoted to the loaf-pan Baseline Dec 5 |
 | LP-6 | All 60 uncovered minutes on the rack at 340°F | Tested Dec 8; no deformation, excellent side browning, reduced gumminess; full rack finish adopted as working method |
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
-| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Selected Dec 10 and put on the site's loaf-pan Experiment; untested; retain 90.9% hydration and 60-minute rack finish |
+| LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; remains on the site's loaf-pan Experiment |
+| LP-9 | Shorter covered phase and longer, cooler rack finish | Selected Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
 
 ### LP-1 — No scoring
 
@@ -111,15 +112,25 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-8 — Full rack finish at 390°F
 
-**Status:** Selected December 10; untested. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment.
+**Status:** Selected December 10 and tested December 12. On December 10, the user promoted LP-7 to the site's loaf-pan Baseline and put LP-8 on the Experiment.
 
 **Change:** Raise the uncovered rack bake from 365°F to 390°F for the same 60 minutes. Retain 45 minutes covered at 440°F from cold, 105 minutes total, and 450 g main water (90.9% nominal hydration). Keep preparation consistent as practical; improving gluten-development technique may introduce a handling confounder. A longer 75-minute uncovered phase at 365°F was discussed but deferred in favor of the higher-temperature test.
 
 **Assessment:** Use the established pre-oil hot weighing protocol against 1,062 g; compare to LP-7's 926.0 g and 12.81% nominal mass loss. The baker wants greater drying without lowering hydration. An exploratory 15–18% mass-loss range (902.7–870.8 g hot) is not a validated moisture threshold. Evaluate gumminess after full cooling, crust color and hardness, and crumb structure. If crust browns excessively, consider a longer lower-temperature finish. If increased loss does not improve texture, reconsider other mechanisms. See [December 10 bake](bakes/2026-12-10.md).
 
+**Outcome (December 12):** 908.6 g hot before oil, nominal mass loss 153.4 g (14.44%); 17.4 g more loss than LP-7. The cooled crumb is still gummy. Actual bake settings were not separately reconfirmed, and relative gumminess and crust softness were not quantified. See [December 12 bake](bakes/2026-12-12.md).
+
+### LP-9 — Shorter covered phase, longer cooler rack finish
+
+**Status:** Selected December 12; untested. Research plan only; published recipes unchanged.
+
+**Change:** 30 minutes covered at 440°F from cold, including preheat, followed by 90 minutes uncovered directly on the rack at 365°F (120 minutes total). Retain 450 g main water (90.9% hydration). This supersedes the briefly selected 45 minutes covered plus 75 minutes uncovered at 365°F plan. The new schedule reduces covered time and uncovered temperature while extending the rack finish relative to LP-8.
+
+**Rationale and assessment:** The baker's two concurrent goals are greater water loss and less gummy crumb while retaining a soft outer crust, potentially softening the top further. Earlier pan removal may increase exposed area and reduce the hypothesized contribution of the high-temperature covered phase to top crunchiness; a longer rack bake may nevertheless harden crust. Check stability at pan removal, and record any deformation. Compare hot pre-oil mass loss against 908.6 g / 14.44%, cooled gumminess, and top, side and bottom crust softness separately. The combined schedule cannot isolate the effect of each change. See [December 12 bake](bakes/2026-12-12.md).
+
 ### Conditional follow-up ideas — crust development versus drying
 
-**Status:** Discussed December 10; priority revised after the baker clarified the top-crust constraint and concern about foil. Conditional on LP-8's outcome. Do not change LP-8 or either published recipe yet.
+**Status:** Discussed December 10; priority revised after the baker clarified the top-crust constraint and concern about foil. Historical candidates discussed before LP-8. The December 12 LP-9 selection above takes priority; neither published recipe has been changed.
 
 **Observation and hypothesis:** The baker reports a substantially crunchier top than sides or bottom even after all 60 uncovered minutes directly on the rack. The covered phase may establish different crust properties because the top faces the humid headspace and radiant heat from the lid while the other surfaces contact the pan and its preparation. Later uncovered heat exposure and surface geometry may also contribute. The observation does not establish that most crust formation happens while covered.
 
