@@ -23,6 +23,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
 | LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; not scheduled |
 | LP-11 | Substantially shorter warm bulk fermentation | Proposed next priority Dec 12; the user set the site's loaf-pan Baseline rise to 4 hr at 78°F the same day; untested |
+| LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 
 ### LP-1 — No scoring
 
@@ -147,6 +148,18 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 **Proposed protocol:** Compare against LP-7 (December 10, 45 minutes covered at 440°F from cold and 60 minutes uncovered on the rack at 365°F), rather than combine shorter fermentation with the untested LP-9 profile. Keep 450 g main water (90.9% hydration), 78°F warm setting, overnight cold proof and other preparation unchanged as practical. Target roughly 4–5 hours total warm bulk from levain incorporation as an initial proposal, or an appreciably earlier rise endpoint calibrated from actual starting volume; record both actual duration and rise, dough temperature and handling. Exact target requires baker selection. Do not use 390°F uncovered, which produced excessive color. LP-7's actual settings were not separately reconfirmed, and prior fermentation timing is typical rather than a measured LP-7 value.
 
 **Assessment:** Hot pre-oil mass against nominal 1,062 g, cooled crumb gumminess, crumb openness, spring, and crust softness/color by surface. Compare with LP-7 (926.0 g; 12.81% nominal mass loss) and LP-8 (908.6 g; 14.44%). Mass loss includes fermentation/handling and other losses, not only water; shorter fermentation may alter porosity and moisture transport. A less gummy loaf at similar or lower mass loss would support investigating fermentation rather than drying alone.
+
+### LP-12 — Preheated oven instead of cold start
+
+**Status:** Added December 13, 2026 at the baker's request. Backlog only; do not supersede LP-11 or modify either published recipe.
+
+**Question:** Does loading the refrigerator-cold covered Lodge seasoned cast-iron loaf-pan assembly directly into a fully preheated oven improve oven spring, crumb structure or drying compared with the current cold start?
+
+**Proposed protocol:** After establishing a comparable fermentation reference, preheat the empty oven to 440°F (dial setting), then transfer the scored refrigerated dough in its cold loaf pan with its cast-iron lid directly onto the oven rack. Do not preheat either pan. Keep the then-current covered and uncovered temperatures and timed durations, formula, hydration, mixing, fermentation, cold proof, liner, scoring and full out-of-pan rack finish unchanged. Start the covered timer at loading in both tests; the cold-start control includes oven preheat in its timed covered phase, so this comparison intentionally changes early heat exposure and total thermal input, not merely elapsed time. Record actual temperatures, timing and any departures. Do not combine with shorter fermentation or oven-off drying trials.
+
+**Assessment:** Compare lift and score opening at lid removal, final loaf height, crumb openness and gumminess after equivalent cooling, crust thickness/color/crispness separately by surface, and hot pre-oil mass and nominal loss against 1,062 g if the formula remains unchanged. A hotter start could improve spring or drying, or set the crust too early; the outcome is unknown. If needed, a separate follow-up can adjust covered duration.
+
+**Cookware risk:** Thermal shock can crack or, rarely, fracture cast iron; distortion is also possible. Heating in oven air is generally less abrupt than direct burner contact or quenching hot iron in water, but this specific refrigerator-to-440°F transition has not been verified as manufacturer-approved or risk-free. Inspect both pans for existing cracks or damage; avoid direct contact with a preheated stone/steel, broiler or heating element, and avoid cold water on hot cookware. If cookware damage is suspected, discontinue use. The baker understands this is an experimental method rather than a proven cookware-safe standard.
 
 ### Conditional follow-up ideas — crust development versus drying
 
