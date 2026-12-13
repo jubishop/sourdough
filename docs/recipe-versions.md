@@ -57,7 +57,7 @@ First choose the path:
   the owner's instruction does not name a path, ask: Dutch oven, loaf pan, or
   both. The owner set this rule on 2026-11-22.
 - **Steps only one path has:** such as the Dutch oven's preheat and shaping,
-  or the loaf pan's rise to 1 cm below the rim, change that path.
+  or the loaf pan's rise in the pan, change that path.
 
 Then choose the recipe within each chosen path:
 

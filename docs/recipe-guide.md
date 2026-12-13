@@ -47,8 +47,11 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   layer of avocado oil inside the pan first, so the parchment sticks to it.
   After the last session, transfer the dough straight into the lined pan and
   cover it with plastic wrap.
-- **Rise:** in the proofing box at 72–78°F, warmer finishing sooner, left
-  undisturbed until the dough at the sides of the pan is 1 cm below the rim.
+- **Rise:** in the proofing box at 78°F, left undisturbed for 4 hours. On
+  2026-12-12, the user set this fixed rise, superseding 72–78°F until the
+  dough at the sides of the pan was 1 cm below the rim. It follows the
+  baker's proposal to try shorter fermentation for the gummy crumb; see
+  [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
 - **Cold proof:** keep the plastic wrap on and move the covered pan straight
   from the proofing box to the refrigerator for 8–16 hours at about 38°F. On
   2026-12-02, the user dropped the large Ziploc bag the pan was first sealed

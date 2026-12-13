@@ -22,7 +22,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists and loaf too dark; promoted to the loaf-pan Baseline Dec 12, then the Baseline rack phase returned to 365°F the same day |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
 | LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; not scheduled |
-| LP-11 | Substantially shorter warm bulk fermentation | Proposed next priority Dec 12; exact endpoint pending |
+| LP-11 | Substantially shorter warm bulk fermentation | Proposed next priority Dec 12; the user set the site's loaf-pan Baseline rise to 4 hr at 78°F the same day; untested |
 
 ### LP-1 — No scoring
 
@@ -140,7 +140,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-11 — Substantially shorter warm bulk fermentation
 
-**Status:** December 12: baker proposed going directly to shorter fermentation rather than another drying trial. Recommended next experiment; exact endpoint and bake profile not yet confirmed by the baker. Defer LP-9 and LP-10 for now.
+**Status:** December 12: baker proposed going directly to shorter fermentation rather than another drying trial. Recommended next experiment; exact endpoint and bake profile not yet confirmed by the baker. Defer LP-9 and LP-10 for now. Later on December 12, the user set the site's loaf-pan Baseline rise to a fixed 4 hours in the proofing box at 78°F, replacing the rise to 1 cm below the rim, with LP-7's bake profile; the 4 hours start after the last stretch and fold session, which stays outside the proofing box, so bulk from levain incorporation runs longer than 4 hours.
 
 **Rationale:** LP-8 lost 14.44% nominal mass but remained gummy and was too dark at 390°F. The baker reports typical fermentation of 6–8 hours at 78°F followed by overnight cold proof (whether warm duration includes mixing and folds is unclear). Excessive fermentation or enzymatic breakdown is plausible, not proven; underfermentation can also cause gummy crumb. The December 5 cooling measurement of another 17 g loss illustrates why hot mass loss is not total cooled loss, but no cooled LP-8 measurement exists.
 
