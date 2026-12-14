@@ -229,6 +229,14 @@ timed bake, which returns the loaf pan bake to LP-7's profile. The baker found
 the 390°F loaf too dark. See the
 [December 12 bake record](sourdough/bakes/2026-12-12.md).
 
+On 2026-12-13, the baker reassessed the LP-8 loaf and no longer considered
+its crust too crispy. At the user's request, restore the 60-minute uncovered
+rack bake to 390°F in both loaf pan recipe sources. Keep 45 minutes covered
+at 440°F from cold, 450 g main water, and the previously selected 4-hour
+rise at 78°F after the last stretch and fold. The next bake (LP-11) isolates
+shorter fermentation relative to LP-8; no other recipe steps change. The
+Dutch oven path is unchanged. See [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
