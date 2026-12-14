@@ -97,8 +97,9 @@ checks need only Python 3.9 or later and ShellCheck. These follow the
 
 ## Deployment
 
-Publish to Vercel through the connected Vercel tool or the CLI, as described
-in [Vercel deployment](site-and-hosting.md#vercel-deployment). Deploy
+Publish to Vercel through the CLI, or through the connected Vercel tool where
+a session has one, as described in
+[Vercel deployment](site-and-hosting.md#vercel-deployment). Deploy
 functionally material changes; documentation, comments, formatting-only, and
 other functionally immaterial changes need no deployment, as recorded in
 [when deployment is required](site-and-hosting.md#when-deployment-is-required).

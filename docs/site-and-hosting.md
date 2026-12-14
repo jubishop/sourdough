@@ -185,6 +185,8 @@ creation date, and `engines.pnpm` stops the install with
 
 ### Publish through the connected Vercel tool
 
+Publish [through the CLI](#publish-through-the-cli) by default; this route is
+for a session that has Vercel's tools connected and no authenticated CLI.
 The connected `create_deployment` tool deploys files by reference to the
 team's Vercel file store, so an authenticated local CLI is not required. First
 commit and push the source, then run `bin/vercel-request`. It fetches
