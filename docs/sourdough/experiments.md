@@ -149,6 +149,8 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 **Assessment:** Hot pre-oil mass against nominal 1,062 g, cooled crumb gumminess, crumb openness, spring, and crust softness/color by surface. Compare with LP-7 (926.0 g; 12.81% nominal mass loss) and LP-8 (908.6 g; 14.44%). Mass loss includes fermentation/handling and other losses, not only water; shorter fermentation may alter porosity and moisture transport. A less gummy loaf at similar or lower mass loss would support investigating fermentation rather than drying alone.
 
+**December 13 decision — next bake December 14:** The baker reassessed the LP-8 crust and no longer considers the 390°F uncovered finish too crispy. Use LP-8, not LP-7, as the comparison: 45 minutes covered at 440°F from a cold start, then 60 minutes uncovered directly on the rack at 390°F (the documented intended LP-8 profile). Keep the existing fixed 4-hour rise at 78°F after the last stretch and fold, with the same formula, overnight cold proof, pan/liner, handling and cooling as practical. The shorter fermentation is the sole intended change relative to LP-8; record actual times and rise. This supersedes the earlier rejection of 390°F and the proposed LP-7 comparison above. Do not combine with LP-9, LP-10 or LP-12. Compare hot pre-oil mass and cooled crumb with LP-8 (908.6 g, 14.44% nominal loss); also reassess crust texture. Research plan only; no deployed recipe changes authorized here.
+
 ### LP-12 — Preheated oven instead of cold start
 
 **Status:** Added December 13, 2026 at the baker's request. Backlog only; do not supersede LP-11 or modify either published recipe.
