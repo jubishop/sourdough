@@ -248,7 +248,11 @@ user also lengthened the rise from 4 to 8 hours at 78°F, first choosing
 goes from the oven straight to the wire rack and olive oil. Both loaf pan
 recipes match, so the site shows no loaf pan experiment. Later the same day,
 the user removed the optional 208°F center check from both paths; see
-[fixed bake time](#fixed-bake-time).
+[fixed bake time](#fixed-bake-time). Later still that day, the user removed
+the oven-off step, so the loaf comes out of the oven at the end of the
+60 minutes at 365°F, and the 8-hour rise and 365°F rack bake stay. The same
+day, the shared dough water dropped to 420 g; see
+[autolyse water](#autolyse-water).
 
 ## Autolyse water
 
@@ -322,6 +326,11 @@ On 2026-12-02, every path and recipe moved to 450 g of dough water, for about
 hands. This supersedes the Dutch oven's 400 g and the loaf pan's 420 g, and
 both paths use the shared `mix` step again; see
 [Loaf pan path](#loaf-pan-path).
+
+On 2026-12-15, every path and recipe moved to 420 g of dough water, for about
+85.5% total hydration (470 g water, 550 g flour), before any water from wet
+hands. This supersedes 450 g. The shared `mix` step holds the change. The
+reason was not stated.
 
 On 2026-09-09, the user requested removal of all Step 2 substeps. Keep the
 main mixing instruction, the rest, and the starter-overlap cue.

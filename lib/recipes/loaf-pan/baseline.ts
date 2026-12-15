@@ -1,5 +1,5 @@
 // The loaf pan baseline: the tested loaf pan recipe the owner has confirmed as their best so far.
-import { CookingPot, Flame, FlaskConical, Hourglass, Snowflake, Sparkles } from 'lucide-react';
+import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
@@ -53,16 +53,8 @@ const steps: RecipeStep[] = [
     time: '60 min on the rack',
     icon: Flame,
     title: 'Bake uncovered on the oven rack at 365°F',
-    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 365°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 365°F. With its sides exposed, the loaf dries out more.',
+    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 365°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 365°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
-  },
-  {
-    id: 'pan-oven-dry',
-    phase: 'Bake',
-    time: '60 min, oven off',
-    icon: Hourglass,
-    title: 'Dry in the turned-off oven for 60 minutes',
-    body: 'Turn the oven off and leave the loaf on its parchment on the rack, with the door closed, for 60 minutes. The falling heat keeps drying the loaf as it slowly cools. Then, with dry oven mitts, lift the loaf out of the oven by the parchment.',
   },
   {
     id: 'pan-cool',
