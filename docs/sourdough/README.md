@@ -97,7 +97,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 ## Latest recipe change — December 15, 2026
 
-- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 6 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F check moves to the end of the 365°F phase. No December 14 (LP-11) bake result is recorded. This changes three variables at once and is not a bake result.
+- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 6 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F check moves to the end of the 365°F phase. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The revised recipe is for the next loaf. This changes three variables at once and is not a bake result.
 
 ## Documentation rules
 
@@ -131,6 +131,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [December 8 — full rack finish, improved crumb and reduced gumminess; 365°F uncovered planned](bakes/2026-12-08.md)
 - [December 10 — 365°F rack finish, 12.81% mass loss, persistent gumminess; 390°F planned](bakes/2026-12-10.md)
 - [December 12 — 390°F rack finish, 14.44% mass loss, persistent gumminess; shorter covered phase planned](bakes/2026-12-12.md)
+- [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -140,4 +141,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, and December 12 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, and December 15 photos. The October 29 photos remain unconfirmed.
