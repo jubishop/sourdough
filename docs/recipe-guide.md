@@ -47,12 +47,13 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   layer of avocado oil inside the pan first, so the parchment sticks to it.
   After the last session, transfer the dough straight into the lined pan and
   cover it with plastic wrap.
-- **Rise:** in the proofing box at 78°F, left undisturbed for 6 hours. On
+- **Rise:** in the proofing box at 78°F, left undisturbed for 8 hours. On
   2026-12-12, the user set a fixed 4-hour rise, superseding 72–78°F until the
   dough at the sides of the pan was 1 cm below the rim. It followed the
   baker's proposal to try shorter fermentation for the gummy crumb; see
   [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
-  On 2026-12-15, the user lengthened it to 6 hours.
+  On 2026-12-15, the user lengthened it to 6 hours, then to 8 hours the
+  same day.
 - **Cold proof:** keep the plastic wrap on and move the covered pan straight
   from the proofing box to the refrigerator for 8–16 hours at about 38°F. On
   2026-12-02, the user dropped the large Ziploc bag the pan was first sealed
@@ -70,10 +71,9 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   315°F, and bake 45 minutes uncovered. A cue warns that both pans are
   extremely hot.
 - **Cool:** lift the loaf out by the parchment, peel it away, and set the
-  loaf on a wire rack. The 208°F center check is optional, as in the Dutch
-  oven path: a low reading adjusts the next bake, and the loaf does not go
-  back in. Then brush the crust with olive oil and cool uncovered for at
-  least 3 hours.
+  loaf on a wire rack. Then brush the crust with olive oil and cool uncovered
+  for at least 3 hours. An optional 208°F center check started here, as in
+  the Dutch oven path; the user removed it from both paths on 2026-12-15.
 
 The user approved the full step text the same day, including the parchment
 peel and the hot-pan cue, which they had not specified. Both loaf pan
@@ -243,12 +243,12 @@ to 365°F and added 60 minutes with the oven turned off and the loaf left on
 the rack, for a slow cool-down that keeps drying it, as in
 [LP-10](sourdough/experiments.md#lp-10--residual-heat-drying-with-oven-switched-off).
 The door stays closed, as LP-10 proposed; the user did not specify it. The
-user also lengthened the rise from 4 to 6 hours at 78°F. Keep 45 minutes
-covered at 440°F from cold. The optional 208°F center check moved to the end
-of the 365°F bake, before the oven goes off, because the loaf cools during
-the oven-off hour; the loaf then goes straight to the wire rack and olive
-oil. Both loaf pan recipes match, so the site shows no loaf pan experiment.
-The Dutch oven path is unchanged.
+user also lengthened the rise from 4 to 8 hours at 78°F, first choosing
+6 hours the same day. Keep 45 minutes covered at 440°F from cold. The loaf
+goes from the oven straight to the wire rack and olive oil. Both loaf pan
+recipes match, so the site shows no loaf pan experiment. Later the same day,
+the user removed the optional 208°F center check from both paths; see
+[fixed bake time](#fixed-bake-time).
 
 ## Autolyse water
 
@@ -1339,9 +1339,10 @@ cue to lower the oven after 20 minutes. The reason was not stated.
 Bake for 30 minutes covered at a 465°F oven setting. Then remove the lid and
 bake uncovered for 60 minutes at a 315°F setting. These settings include the
 [oven temperature adjustment](#oven-temperature-adjustment).
-Then remove the Dutch oven from the oven. Optionally, probe the center of the
-loaf with a thermometer right away; a reading below 208°F adjusts the next
-bake, not this one. Follow the minimum three-hour
+On 2026-12-15, the user removed the optional 208°F center check from both
+paths' recipes. The reason was not stated.
+
+Then remove the Dutch oven from the oven. Follow the minimum three-hour
 [cooling rest](#cooling-rest). Keep the step label and instructions consistent
 with this fixed bake time.
 

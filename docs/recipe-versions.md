@@ -53,7 +53,7 @@ First choose the path:
 - **Shared steps:** the starter build, mixing, stretch and fold except its
   closing transfer, and the mother-starter refresh change both paths at once.
 - **Steps with a counterpart in both paths:** such as the cold proof,
-  the bakes, the temperature check, the olive-oil brush, and the cooling rest. If
+  the bakes, the olive-oil brush, and the cooling rest. If
   the owner's instruction does not name a path, ask: Dutch oven, loaf pan, or
   both. The owner set this rule on 2026-11-22.
 - **Steps only one path has:** such as the Dutch oven's preheat and shaping,

@@ -97,7 +97,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 ## Latest recipe change — December 15, 2026
 
-- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 6 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F check moves to the end of the 365°F phase. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The revised recipe is for the next loaf. This changes three variables at once and is not a bake result.
+- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 8 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F center check is removed from both paths. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The revised recipe is for the next loaf. This changes three variables at once and is not a bake result.
 
 ## Documentation rules
 

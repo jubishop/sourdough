@@ -13,10 +13,10 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',
-    time: '6 hr at 78°F',
+    time: '8 hr at 78°F',
     icon: FlaskConical,
-    title: 'Rise for 6 hours at 78°F',
-    body: 'Place the covered loaf pan inside the proofing box set to 78°F. Leave the dough undisturbed for 6 hours.',
+    title: 'Rise for 8 hours at 78°F',
+    body: 'Place the covered loaf pan inside the proofing box set to 78°F. Leave the dough undisturbed for 8 hours.',
   },
   {
     id: 'pan-cold-proof',
@@ -62,7 +62,7 @@ const steps: RecipeStep[] = [
     time: '60 min, oven off',
     icon: Hourglass,
     title: 'Dry in the turned-off oven for 60 minutes',
-    body: 'Optionally, first probe the center of the loaf with a thermometer. If it reads below 208°F, adjust the next bake; do not bake this loaf longer. Then turn the oven off and leave the loaf on its parchment on the rack, with the door closed, for 60 minutes. The falling heat keeps drying the loaf as it slowly cools. Then, with dry oven mitts, lift the loaf out of the oven by the parchment.',
+    body: 'Turn the oven off and leave the loaf on its parchment on the rack, with the door closed, for 60 minutes. The falling heat keeps drying the loaf as it slowly cools. Then, with dry oven mitts, lift the loaf out of the oven by the parchment.',
   },
   {
     id: 'pan-cool',
