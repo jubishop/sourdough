@@ -21,12 +21,12 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; initially judged too dark, then crust reassessed as acceptably crisp Dec 13; 390°F restored for LP-11 |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
-| LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; on both site loaf-pan recipe sources Dec 15: 60 min oven off after 60 min on the rack at 365°F, with an 8-hour rise; untested |
+| LP-10 | Residual-heat drying, oven switched off | Deferred Dec 15. Skip the hold on the next loaf. |
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
-| LP-13 | Olive oil in the dough | Proposed after LP-10 to soften the chew |
-| LP-14 | Return to 420 g main water | Proposed hydration comparison |
-| LP-15 | Extend warm rise beyond six hours | Conditional on density after LP-10 |
+| LP-13 | Olive oil in the dough | Future trial to soften the chew |
+| LP-14 | Return to 420 g main water | Next bake together with LP-15 |
+| LP-15 | Extend warm rise beyond six hours | Next bake with LP-14 at 8 hours after folds |
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 
@@ -138,15 +138,15 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Status:** Future idea requested December 12. On December 15, the user put it on both site loaf-pan recipe sources: 45 minutes covered at 440°F from cold, 60 minutes uncovered on the rack at 365°F, then 60 minutes on the rack with the oven turned off and the door closed. The same day, the user lengthened the rise to 8 hours at 78°F, so the next loaf differs from LP-11 in rise, rack temperature and oven-off drying, and removed the optional center-temperature check from both paths. Untested.
+**Status:** Deferred December 15. The next loaf comes out immediately after the 365°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
-**Evaluation:** If the crust hardens or the crumb improves, compare against a repeat of the six-hour rise and 45/60-minute active bake above with no oven-off hold to isolate its effect. The declining heat may permit continued drying with less browning, although prolonged drying may harden the crust and a closed oven may retain humidity. Door position can be tested separately. Weigh at final removal before oiling, counting the residual-heat phase as part of the controlled baking process, not ordinary cooling. Compare nominal mass loss, cooled gumminess and top/side/bottom crust softness and color.
+**Evaluation:** Compare with the same formula, rise and bake without the hold. The declining heat may permit continued drying with less browning, although prolonged drying may harden the crust and a closed oven may retain humidity. Door position can be tested separately. Weigh at final removal before oiling, counting the residual-heat phase as part of the controlled baking process, not ordinary cooling. Compare nominal mass loss, cooled gumminess and top/side/bottom crust softness and color.
 
 ### LP-11 — Substantially shorter warm bulk fermentation
 
-**Result — [December 15](bakes/2026-12-15.md).** Four hours after folds gave 899.6 g hot before oil, down 9.0 g from LP-8. Gumminess may have worsened and the crust was too hard. Underfermentation is possible. Proceed to LP-10 with six hours after folds.
+**Result — [December 15](bakes/2026-12-15.md).** Four hours after folds gave 899.6 g hot before oil, down 9.0 g from LP-8. Gumminess may have worsened and the crust was too hard. Underfermentation is possible. Next, combine LP-14 and LP-15.
 
 **Planning history:** December 12: baker proposed going directly to shorter fermentation rather than another drying trial. Recommended next experiment; exact endpoint and bake profile not yet confirmed by the baker. Defer LP-9 and LP-10 for now. Later on December 12, the user set the site's loaf-pan Baseline rise to a fixed 4 hours in the proofing box at 78°F, replacing the rise to 1 cm below the rim, with LP-7's bake profile; the 4 hours start after the last stretch and fold session, which stays outside the proofing box, so bulk from levain incorporation runs longer than 4 hours.
 
@@ -160,19 +160,19 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### Follow-up ideas from December 15
 
-Only LP-10 is scheduled. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
+For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), combine LP-14 and LP-15 with the December 10 baking schedule. Remove immediately after 60 minutes at 365°F. Defer LP-10. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
 
 | Trial | Single change | What to look for |
 | --- | --- | --- |
 | LP-13 | Mix 20 g olive oil into the dough after initial gluten development. Keep 450 g main water and the usual exterior oil after weighing. | Does the crumb feel more tender at the same hydration? Use 1,082 g starting mass. |
-| LP-14 | Independently test 420 g main water without added dough oil. This gives 470 g water per 550 g flour (85.5%) and 1,032 g starting mass. | Compare chew, handling and openness. The [December 1 bake](bakes/2026-12-01.md) also changed the bake schedule. |
-| LP-15 | If the six-hour crumb remains tight, try seven hours after folds at 78°F. Consider eight only if still warranted. Record rise and dough temperature. | Do the lower pores open up and the chew improve without loss of height? |
+| LP-14 | Use 420 g main water without added dough oil. This gives 470 g water per 550 g flour (85.5%) and 1,032 g starting mass. | Compare chew, handling and openness. The [December 1 bake](bakes/2026-12-01.md) also changed the bake schedule. |
+| LP-15 | Allow 8 hours at 78°F after the last fold. Record rise and sourness given the recollection of a roughly ten-hour loaf that Danielle found too sour. | Do the lower pores open up and the chew improve without loss of height? |
 | LP-16 | After considering LP-12, try another lot of the same whole wheat, then a different whole wheat separately if warranted. | Prioritize this if the crumb smears. [Excess amylase](https://www.sciencedirect.com/science/article/pii/S0733521017309475) is one possible explanation for stickiness. There is no evidence of a defective flour lot here. |
 | LP-17 | Leave a matched loaf uncut overnight before the first slice. Keep the usual hot weigh-in. | Does extra time before slicing help without extra baking? Compare with the usual fully cooled first slice. |
 
 ### LP-12 — Preheated oven instead of cold start
 
-**Status:** Added December 13, 2026 at the baker's request. Backlog only. Revisit after LP-10 and the fermentation comparison.
+**Status:** Added December 13, 2026 at the baker's request. Backlog only. Revisit after the fermentation comparison.
 
 **Question:** Does loading the refrigerator-cold covered Lodge seasoned cast-iron loaf-pan assembly directly into a fully preheated oven improve oven spring, crumb structure or drying compared with the current cold start?
 

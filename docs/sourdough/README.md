@@ -97,7 +97,11 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 ## Latest recipe change — December 15, 2026
 
-- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 8 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F center check is removed from both paths. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The revised recipe is for the next loaf. This changes three variables at once and is not a bake result.
+- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 8 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F center check is removed from both paths. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The later bake plan below supersedes the oven-off step for this trial.
+
+## Next loaf-pan bake — December 15 decision
+
+Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using 420 g main water and 8 hours at 78°F after folds. Keep the overnight cold proof, 45 minutes covered at 440°F from cold and 60 minutes uncovered on the rack at 365°F. Remove immediately and weigh before oiling against 1,032 g. Defer LP-10. See the [bake notes](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together).
 
 ## Documentation rules
 
