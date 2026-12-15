@@ -47,11 +47,12 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   layer of avocado oil inside the pan first, so the parchment sticks to it.
   After the last session, transfer the dough straight into the lined pan and
   cover it with plastic wrap.
-- **Rise:** in the proofing box at 78°F, left undisturbed for 4 hours. On
-  2026-12-12, the user set this fixed rise, superseding 72–78°F until the
-  dough at the sides of the pan was 1 cm below the rim. It follows the
+- **Rise:** in the proofing box at 78°F, left undisturbed for 6 hours. On
+  2026-12-12, the user set a fixed 4-hour rise, superseding 72–78°F until the
+  dough at the sides of the pan was 1 cm below the rim. It followed the
   baker's proposal to try shorter fermentation for the gummy crumb; see
   [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
+  On 2026-12-15, the user lengthened it to 6 hours.
 - **Cold proof:** keep the plastic wrap on and move the covered pan straight
   from the proofing box to the refrigerator for 8–16 hours at about 38°F. On
   2026-12-02, the user dropped the large Ziploc bag the pan was first sealed
@@ -236,6 +237,18 @@ at 440°F from cold, 450 g main water, and the previously selected 4-hour
 rise at 78°F after the last stretch and fold. The next bake (LP-11) isolates
 shorter fermentation relative to LP-8; no other recipe steps change. The
 Dutch oven path is unchanged. See [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
+
+On 2026-12-15, the user lowered the 60-minute uncovered rack bake from 390°F
+to 365°F and added 60 minutes with the oven turned off and the loaf left on
+the rack, for a slow cool-down that keeps drying it, as in
+[LP-10](sourdough/experiments.md#lp-10--residual-heat-drying-with-oven-switched-off).
+The door stays closed, as LP-10 proposed; the user did not specify it. The
+user also lengthened the rise from 4 to 6 hours at 78°F. Keep 45 minutes
+covered at 440°F from cold. The optional 208°F center check moved to the end
+of the 365°F bake, before the oven goes off, because the loaf cools during
+the oven-off hour; the loaf then goes straight to the wire rack and olive
+oil. Both loaf pan recipes match, so the site shows no loaf pan experiment.
+The Dutch oven path is unchanged.
 
 ## Autolyse water
 

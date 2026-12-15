@@ -95,6 +95,10 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - **Next bake (December 14, LP-11):** The baker reassessed the 390°F loaf and found its crust acceptably crisp. Restore LP-8's intended bake profile: 45 minutes covered at 440°F from cold, then 60 minutes uncovered directly on the rack at 390°F. Keep the already-selected 4 hours at 78°F after the last stretch and fold, overnight cold proof, 450 g main water, and remaining preparation unchanged. Shorter fermentation is the sole intended change relative to LP-8; compare with its 908.6 g hot pre-oil weight and 14.44% nominal mass loss, plus cooled gumminess and crust. Both loaf-pan site recipe sources use this same plan at the user's request; this is not a completed bake or a validated fermentation improvement. LP-9, LP-10 and LP-12 remain deferred. See [LP-11](experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
 
+## Latest recipe change — December 15, 2026
+
+- **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 6 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F check moves to the end of the 365°F phase. No December 14 (LP-11) bake result is recorded. This changes three variables at once and is not a bake result.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.

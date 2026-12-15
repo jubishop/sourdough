@@ -21,7 +21,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; initially judged too dark, then crust reassessed as acceptably crisp Dec 13; 390°F restored for LP-11 |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
-| LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; not scheduled |
+| LP-10 | Residual-heat drying, oven switched off | Future idea Dec 12; on both site loaf-pan recipe sources Dec 15: 60 min oven off after 60 min on the rack at 365°F, with a 6-hour rise; untested |
 | LP-11 | Substantially shorter warm bulk fermentation | Selected for Dec 14; 4 hr at 78°F after folds, with LP-8's 390°F rack finish; both site recipe sources updated Dec 13; untested |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 
@@ -133,7 +133,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Status:** Future idea requested December 12; not selected for the next bake.
+**Status:** Future idea requested December 12. On December 15, the user put it on both site loaf-pan recipe sources: 45 minutes covered at 440°F from cold, 60 minutes uncovered on the rack at 365°F, then 60 minutes on the rack with the oven turned off and the door closed. The same change lengthened the rise to 6 hours at 78°F, so the next loaf differs from LP-11 in rise, rack temperature and oven-off drying. The optional center-temperature check now comes at the end of the 365°F phase, before the oven goes off. Untested.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
