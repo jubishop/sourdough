@@ -410,6 +410,12 @@ mixer bowl first, then mix everything together with the paddle until uniform,
 instead of dispersing the starter and dissolving the salt before adding the
 flour. The shared `mix` step holds the change. The reason was not stated.
 
+On 2026-12-15, the user restored that order in every path and recipe: with the
+paddle, mix all 420 g water, 100 g active starter, and 12 g salt until the
+starter is dispersed and the salt dissolves, then immediately add the 500 g
+flour and mix until uniform. The user said the 420 g dough will be firmer.
+This supersedes adding everything to the bowl at once.
+
 ## Mixing starter and salt
 
 On 2026-09-07, the user requested a targeted video for Step 3 if a good
