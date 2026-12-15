@@ -138,7 +138,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Status:** Deferred December 15. The next loaf comes out immediately after the 390°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
+**Status:** Deferred December 15. The next loaf comes out immediately after the 365°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
@@ -160,7 +160,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### Follow-up ideas from December 15
 
-For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), combine LP-14 and LP-15 with the December 15 baking schedule. Remove immediately after 60 minutes on the rack at 390°F. Defer LP-10. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
+For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), combine LP-14 and LP-15 with the December 10 baking schedule. Remove immediately after 60 minutes on the rack at 365°F. Defer LP-10. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
 
 | Trial | Single change | What to look for |
 | --- | --- | --- |
