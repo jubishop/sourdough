@@ -138,7 +138,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Status:** Deferred December 15. The next loaf comes out immediately after the 365°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
+**Status:** Deferred December 15. The next loaf comes out immediately after the 390°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
@@ -146,7 +146,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-11 — Substantially shorter warm bulk fermentation
 
-**Result — [December 15](bakes/2026-12-15.md).** Four hours after folds gave 899.6 g hot before oil, down 9.0 g from LP-8. Gumminess may have worsened and the crust was too hard. Underfermentation is possible. Next, combine LP-14 and LP-15.
+**Result — [December 15](bakes/2026-12-15.md).** Four hours after folds gave 899.6 g hot before oil, down 9.0 g from LP-8. Gumminess may have worsened. Justin initially found the crust too hard, but the family found the crispness acceptable. Underfermentation is possible. Next, combine LP-14 and LP-15.
 
 **Planning history:** December 12: baker proposed going directly to shorter fermentation rather than another drying trial. Recommended next experiment; exact endpoint and bake profile not yet confirmed by the baker. Defer LP-9 and LP-10 for now. Later on December 12, the user set the site's loaf-pan Baseline rise to a fixed 4 hours in the proofing box at 78°F, replacing the rise to 1 cm below the rim, with LP-7's bake profile; the 4 hours start after the last stretch and fold session, which stays outside the proofing box, so bulk from levain incorporation runs longer than 4 hours.
 
@@ -160,7 +160,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### Follow-up ideas from December 15
 
-For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), combine LP-14 and LP-15 with the December 10 baking schedule. Remove immediately after 60 minutes at 365°F. Defer LP-10. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
+For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), combine LP-14 and LP-15 with the December 15 baking schedule. Remove immediately after 60 minutes on the rack at 390°F. Defer LP-10. If the crumb is still gummy, test one change per bake against a consistent reference. Compare plain center slices at the same cooling time except for LP-17. Record rubbery chew, sticky residue on the knife, lower-third density and crust hardness separately. Keep weighing hot before brushing with oil. [Research on water distribution](https://pubmed.ncbi.nlm.nih.gov/30482042/) helps explain why a lighter loaf can still have a moist center.
 
 | Trial | Single change | What to look for |
 | --- | --- | --- |
