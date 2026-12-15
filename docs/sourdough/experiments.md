@@ -26,7 +26,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
 | LP-14 | Return to 420 g main water | Next bake together with LP-15 |
-| LP-15 | Extend warm rise beyond six hours | Next bake with LP-14 at 8 hours after folds |
+| LP-15 | Extend warm rise from four to six hours | Next bake with LP-14 at 6 hours after folds |
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 
@@ -166,7 +166,7 @@ For the [next bake](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together), co
 | --- | --- | --- |
 | LP-13 | Mix 20 g olive oil into the dough after initial gluten development. Keep 450 g main water and the usual exterior oil after weighing. | Does the crumb feel more tender at the same hydration? Use 1,082 g starting mass. |
 | LP-14 | Use 420 g main water without added dough oil. This gives 470 g water per 550 g flour (85.5%) and 1,032 g starting mass. | Compare chew, handling and openness. The [December 1 bake](bakes/2026-12-01.md) also changed the bake schedule. |
-| LP-15 | Allow 8 hours at 78°F after the last fold. Record rise and sourness given the recollection of a roughly ten-hour loaf that Danielle found too sour. | Do the lower pores open up and the chew improve without loss of height? |
+| LP-15 | Allow 6 hours at 78°F after the last fold. Record rise and sourness given the recollection of a roughly ten-hour loaf that Danielle found too sour. | Do the lower pores open up and the chew improve without loss of height? |
 | LP-16 | After considering LP-12, try another lot of the same whole wheat, then a different whole wheat separately if warranted. | Prioritize this if the crumb smears. [Excess amylase](https://www.sciencedirect.com/science/article/pii/S0733521017309475) is one possible explanation for stickiness. There is no evidence of a defective flour lot here. |
 | LP-17 | Leave a matched loaf uncut overnight before the first slice. Keep the usual hot weigh-in. | Does extra time before slicing help without extra baking? Compare with the usual fully cooled first slice. |
 
