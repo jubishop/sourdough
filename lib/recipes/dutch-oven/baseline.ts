@@ -6,7 +6,7 @@ import type { Recipe, RecipeStep } from '../types';
 
 const steps: RecipeStep[] = [
   wakeStarter,
-  mixDough,
+  mixDough(420),
   stretchAndFold('Before transferring the dough, spread a thin, even film of olive oil over the entire bottom and sides of your 2-quart proofing container. Leave no bare spots or pools of oil. After the last session, gently transfer the dough to the oiled container and cover it.'),
   {
     id: 'bulk',

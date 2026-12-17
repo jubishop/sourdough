@@ -10,7 +10,7 @@ import type { Recipe, RecipeStep } from '../types';
 // carries over from a Dutch oven step.
 const steps: RecipeStep[] = [
   wakeStarter,
-  mixDough,
+  mixDough(400),
   stretchAndFold('Before transferring the dough, set a silicone liner inside your loaf pan. Then line it with parchment paper that sticks out above the rim, enough to lift the baked loaf out by it. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
   {
     id: 'pan-rise',

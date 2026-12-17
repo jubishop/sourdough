@@ -1,7 +1,7 @@
 // Steps 1–3 and the mother-starter refresh, written once. A change here reaches
-// every recipe file that imports the step. A recipe that changes one for its
-// path alone replaces the import with its own edited copy, keeping the step's
-// ID.
+// every recipe file that imports the step. Mixing takes each path's dough water
+// as an argument. A recipe that changes a step for its path alone replaces the
+// import with its own edited copy, keeping the step's ID.
 import { RotateCcw, Scale, Sprout } from 'lucide-react';
 
 import type { Recipe, RecipeStep } from './types';
@@ -24,14 +24,19 @@ export const wakeStarter: RecipeStep = {
   ],
 };
 
-export const mixDough: RecipeStep = {
-  id: 'mix',
-  phase: 'Day 1',
-  time: 'Mix until uniform',
-  icon: Scale,
-  title: 'Mix the dough',
-  body: 'In your stand mixer bowl, mix all 420 g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.',
-  cue: 'The dough is at about 85.5% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.',
+// The dough holds 500 g flour plus 100 g levain of equal parts water and flour,
+// so total hydration counts 50 g of each from the levain.
+export const mixDough = (waterGrams: number): RecipeStep => {
+  const hydration = (((waterGrams + 50) / 550) * 100).toFixed(1);
+  return {
+    id: 'mix',
+    phase: 'Day 1',
+    time: 'Mix until uniform',
+    icon: Scale,
+    title: 'Mix the dough',
+    body: `In your stand mixer bowl, mix all ${waterGrams} g water, 100 g active starter (levain), and 12 g salt with the paddle until the starter is dispersed and the salt dissolves. Then immediately add 500 g King Arthur Golden Whole Wheat Flour and mix with the paddle until reasonably uniform, with no dry pockets. Then move the dough into a large glass bowl, which is easier to work with during stretch and fold, and immediately do a round of Rubaud mixing in it.`,
+    cue: `The dough is at about ${hydration}% total hydration. Wet your hands lightly; do not add flour to make it easier to handle.`,
+  };
 };
 
 // Each path ends stretch and fold with its own transfer, which closes the cue.
