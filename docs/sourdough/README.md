@@ -100,13 +100,13 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 - **Both loaf-pan site recipe sources:** at the user's request, the rack bake drops from 390°F to 365°F for the same 60 minutes, then the loaf stays on the rack for 60 minutes with the oven turned off and the door closed ([LP-10](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off)), and the rise lengthens from 4 to 8 hours at 78°F. Keep 45 minutes covered at 440°F from cold. The optional 208°F center check is removed from both paths. The [December 15 LP-11 bake](bakes/2026-12-15.md) used the preceding four-hour plan and lost 15.29% of nominal mass. Gumminess persisted and the crust was too hard. The later bake plan below supersedes the oven-off step for this trial.
 
-## Next loaf-pan bake — December 15 decision
+## Loaf-pan plan from December 15
 
 Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using 420 g main water and 6–8 hours at 78°F after folds, a range the user set instead of a fixed 6 hours on December 15. Keep the overnight cold proof, 45 minutes covered at 440°F from cold and 60 minutes uncovered on the rack at 365°F. Remove immediately and weigh before oiling against 1,032 g. Defer LP-10. See the [bake notes](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together).
 
 ## Latest recipe change — December 17, 2026
 
-- **Both loaf-pan site recipe sources:** at the user's request, main water drops from 420 g to 400 g (450 g water per 550 g flour, 81.8% hydration; 1,012 g starting mass) for the loaf after the December 17 bake. The December 17 loaf used the planned 420 g. The Dutch oven keeps 420 g. The reason was not stated.
+[December 17, with both photos](bakes/2026-12-17.md) showed no appreciable improvement in gumminess at 420 g water. The crumb formed clumps and stuck heavily to the knife during slicing. Justin confirmed 45 minutes covered including warm-up. [The December 17 recipe change](https://github.com/jubishop/sourdough/commit/e7c07bdd4a7ff827c49eb1cb7d06882e983f9ee6) sets both loaf-pan recipes to 400 g (81.8% hydration, 1,012 g starting mass) for the loaf after December 17. The Dutch oven keeps 420 g. For [LP-18](experiments.md#lp-18--400-g-water-with-the-full-rack-finish), test whether the lower water reduces knife residue without sacrificing lift. Keep the roughly seven-hour rise at 78°F, overnight cold proof, 45 minutes covered at 440°F from cold, 60 minutes directly on the rack at 365°F and normal cooling.
 
 ## Documentation rules
 
@@ -141,6 +141,7 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 - [December 10 — 365°F rack finish, 12.81% mass loss, persistent gumminess; 390°F planned](bakes/2026-12-10.md)
 - [December 12 — 390°F rack finish, 14.44% mass loss, persistent gumminess; shorter covered phase planned](bakes/2026-12-12.md)
 - [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
+- [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -150,4 +151,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, and December 15 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, and December 17 photos. The October 29 photos remain unconfirmed.
