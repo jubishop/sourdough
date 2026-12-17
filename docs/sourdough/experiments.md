@@ -29,7 +29,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-15 | Extend warm rise from four to 6–8 hours | [Tested Dec 17](bakes/2026-12-17.md) at about 7 hours with LP-14 |
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
-| LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | Next bake. Change only water from Dec 17. |
+| LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | Next bake. Changes water and, at about 8 hours, the rise from Dec 17. |
 
 ### LP-1 — No scoring
 
@@ -176,7 +176,7 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 **Next bake, selected December 17.** Does reducing water by 20 g improve the cooled crumb while keeping the lift and crust of the [420 g loaf](bakes/2026-12-17.md)? The earlier 400 g reference used an in-pan finish. The full hour out of the pan came later.
 
 1. Use 500 g whole-wheat flour, **400 g main water**, 100 g levain at 100% hydration and 12 g salt. That gives 450 g total water and 550 g total flour (**81.8% hydration**, **1,012 g** starting mass).
-2. Repeat the same mixing, folds, shaping and scoring. Keep about 7 hours at 78°F after the final fold and the usual overnight cold proof. Record height relative to the pan rim before chilling.
+2. Repeat the same mixing, folds, shaping and scoring. Allow around 8 hours at 78°F after the final fold, about an hour more than December 17, as the user set later that day, and the usual overnight cold proof. Record height relative to the pan rim before chilling.
 3. Start cold and bake covered for **45 minutes at 440°F**, including preheat. Bake uncovered directly on the rack for **60 minutes at 365°F**. Remove immediately, weigh hot before oiling and cool normally on a rack.
 4. Calculate nominal mass loss as `100 × (1012 − hot grams) / 1012`. At the same cooling time, use the same clean knife to cut a center slice. Compare the clumps that form during slicing and the residue on the blade with December 17. Assess chew, pore distribution and loaf height separately. Note crust hardness separately.
 

@@ -15,10 +15,10 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',
-    time: '6–8 hr at 78°F',
+    time: '~8 hr at 78°F',
     icon: FlaskConical,
-    title: 'Rise for 6–8 hours at 78°F',
-    body: 'Place the covered loaf pan inside the proofing box set to 78°F. Leave the dough undisturbed for 6–8 hours.',
+    title: 'Rise for around 8 hours at 78°F',
+    body: 'Place the covered loaf pan inside the proofing box set to 78°F. Leave the dough undisturbed for around 8 hours.',
   },
   {
     id: 'pan-cold-proof',

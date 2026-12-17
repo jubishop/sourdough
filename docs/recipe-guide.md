@@ -47,13 +47,14 @@ loaf pan path has no bulk container, shaping, banneton, or preheat:
   layer of avocado oil inside the pan first, so the parchment sticks to it.
   After the last session, transfer the dough straight into the lined pan and
   cover it with plastic wrap.
-- **Rise:** in the proofing box at 78°F, left undisturbed for 6–8 hours. On
+- **Rise:** in the proofing box at 78°F, left undisturbed for around 8 hours. On
   2026-12-12, the user set a fixed 4-hour rise, superseding 72–78°F until the
   dough at the sides of the pan was 1 cm below the rim. It followed the
   baker's proposal to try shorter fermentation for the gummy crumb; see
   [LP-11](sourdough/experiments.md#lp-11--substantially-shorter-warm-bulk-fermentation).
   On 2026-12-15, the user lengthened it to 6 hours, then to 8 hours, then
-  returned it to 6 hours the same day, and then made it 6–8 hours.
+  returned it to 6 hours the same day, and then made it 6–8 hours. On
+  2026-12-17, the user changed it to around 8 hours.
 - **Cold proof:** keep the plastic wrap on and move the covered pan straight
   from the proofing box to the refrigerator for 8–16 hours at about 38°F. On
   2026-12-02, the user dropped the large Ziploc bag the pan was first sealed
@@ -255,6 +256,10 @@ day, the shared dough water dropped to 420 g; see
 [autolyse water](#autolyse-water). Finally that day, the user returned the rise
 to 6 hours at 78°F, then widened it to 6–8 hours instead of a fixed 6. The
 user gave no cue for choosing within the range.
+
+On 2026-12-17, the user changed the loaf pan rise to around 8 hours at 78°F,
+superseding 6–8 hours, from the loaf after the December 17 bake. The reason
+was not stated.
 
 ## Autolyse water
 
