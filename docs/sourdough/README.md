@@ -7,6 +7,7 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 - [Experiments — unified register](experiments.md): all 14 numbered experiment ideas, six preserved detailed historical plans, two active independent hydration protocols, and the scalding proposal. This is the single place to add or update experiment plans.
 - [Goals and historical priorities](goals-and-experiment-priorities.md): goal hierarchy and November 9 ranking. Its old next-bake ordering is superseded by decisions below.
 - [Dated bake records](bakes/): one Markdown file per dated bake or documented planning/handling event. Full original detailed notes for November 3, 5, and 7 are included in their respective records.
+- [Bake history context and template](bakes/README.md): undated background, historical recipe snapshots, and the reusable template for new bake records.
 
 ## Latest working decisions — November 14, 2026
 
