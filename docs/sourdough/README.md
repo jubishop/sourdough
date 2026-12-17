@@ -104,6 +104,10 @@ This is the shared research archive for the 100% whole-wheat sourdough project. 
 
 Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using 420 g main water and 6–8 hours at 78°F after folds, a range the user set instead of a fixed 6 hours on December 15. Keep the overnight cold proof, 45 minutes covered at 440°F from cold and 60 minutes uncovered on the rack at 365°F. Remove immediately and weigh before oiling against 1,032 g. Defer LP-10. See the [bake notes](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together).
 
+## Latest recipe change — December 17, 2026
+
+- **Both loaf-pan site recipe sources:** at the user's request, main water drops from 420 g to 400 g (450 g water per 550 g flour, 81.8% hydration; 1,012 g starting mass) for the loaf after the December 17 bake. The December 17 loaf used the planned 420 g. The Dutch oven keeps 420 g. The reason was not stated.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
