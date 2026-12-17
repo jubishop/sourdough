@@ -173,14 +173,14 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-18 — 400 g water with the full rack finish
 
-**Next bake, selected December 17.** Does reducing water by 20 g improve the cooled crumb while keeping the lift and crust of the [420 g loaf](bakes/2026-12-17.md)? The earlier 400 g reference used an in-pan finish. The full hour out of the pan came later.
+**Next bake, selected December 17.** Do 20 g less water and about an hour more rise improve the cooled crumb while keeping the lift and crust of the [420 g loaf](bakes/2026-12-17.md)? The two changes make their individual effects hard to separate. The earlier 400 g reference used an in-pan finish. The full hour out of the pan came later.
 
 1. Use 500 g whole-wheat flour, **400 g main water**, 100 g levain at 100% hydration and 12 g salt. That gives 450 g total water and 550 g total flour (**81.8% hydration**, **1,012 g** starting mass).
 2. Repeat the same mixing, folds, shaping and scoring. Allow around 8 hours at 78°F after the final fold, about an hour more than December 17, as the user set later that day, and the usual overnight cold proof. Record height relative to the pan rim before chilling.
 3. Start cold and bake covered for **45 minutes at 440°F**, including preheat. Bake uncovered directly on the rack for **60 minutes at 365°F**. Remove immediately, weigh hot before oiling and cool normally on a rack.
 4. Calculate nominal mass loss as `100 × (1012 − hot grams) / 1012`. At the same cooling time, use the same clean knife to cut a center slice. Compare the clumps that form during slicing and the residue on the blade with December 17. Assess chew, pore distribution and loaf height separately. Note crust hardness separately.
 
-**Deferred.** If the texture is unchanged, reassess fermentation using the recorded rise. Persistent clumping and knife residue would also make the separate flour-lot comparison (LP-16) worth revisiting. Keep a longer rise, a 75- or 90-minute rack finish at 365°F and oven-off drying (LP-10) as separate options. The original LP-9 schedule with 30 minutes covered and 90 minutes uncovered remains untested. A hotter, shorter finish was discussed but not selected given the goal of limiting browning.
+**Deferred.** If the texture is unchanged, reassess fermentation using the recorded rise. Keep LP-16 low priority. Justin already switched from Bob’s Red Mill to King Arthur Golden [on November 14](bakes/2026-11-14.md) with partial improvement in chew. A different lot of Golden would test a narrower question if knife buildup persists. Keep a longer rise, a 75- or 90-minute rack finish at 365°F and oven-off drying (LP-10) as separate options. The original LP-9 schedule with 30 minutes covered and 90 minutes uncovered remains untested. A hotter, shorter finish was discussed but not selected given the goal of limiting browning.
 
 ### LP-12 — Preheated oven instead of cold start
 
