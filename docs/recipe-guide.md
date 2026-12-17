@@ -338,8 +338,8 @@ On 2026-12-17, the user lowered the loaf pan dough water to 400 g in both loaf
 pan recipes, for about 81.8% total hydration (450 g water, 550 g flour),
 before any water from wet hands. The Dutch oven keeps 420 g. The shared `mix`
 step now takes each path's water as an argument, and the hydration in its cue
-follows from it. This supersedes 420 g for the loaf pan, including the 420 g
-planned for its next bake. The reason was not stated.
+follows from it. This supersedes 420 g for the loaf pan from the loaf after
+the December 17 bake, which used the planned 420 g. The reason was not stated.
 
 On 2026-09-09, the user requested removal of all Step 2 substeps. Keep the
 main mixing instruction, the rest, and the starter-overlap cue.

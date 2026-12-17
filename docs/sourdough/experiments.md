@@ -25,7 +25,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
-| LP-14 | Return to 420 g main water | Superseded Dec 17: the next bake uses 400 g main water with LP-15 |
+| LP-14 | Return to 420 g main water | Next bake together with LP-15 |
 | LP-15 | Extend warm rise from four to six hours | Next bake with LP-14 at 6–8 hours after folds |
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
