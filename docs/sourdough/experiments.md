@@ -21,7 +21,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; initially judged too dark, then crust reassessed as acceptably crisp Dec 13; 390°F restored for LP-11 |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
-| LP-10 | Residual-heat drying, oven switched off | Revised Dec 19 for LP-19. Oven off, door ajar, 20 minutes. |
+| LP-10 | Residual-heat drying, oven switched off | Revised Dec 19 for LP-19. Oven off, door closed, 30 minutes. |
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
@@ -141,11 +141,11 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Selected December 19 with LP-19.** The previous idea of 60 minutes with the door closed was deferred on December 15. Use **20 minutes with the oven off and door ajar** for the next loaf. See [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying) for the paired weights. A matched bake without the hold could isolate its effect later.
+**Selected December 19 with LP-19.** The previous idea of 60 minutes with the door closed was deferred on December 15. Justin replaced the proposed 20-minute door-ajar hold with **30 minutes in the switched-off oven with the door closed** and dropped the weigh-ins. See [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying). A matched bake without the hold could isolate its effect later.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
-**Evaluation:** Compare with the same formula, rise and bake without the hold. The declining heat may permit continued drying with less browning, although prolonged drying may harden the crust and a closed oven may retain humidity. Door position can be tested separately. Weigh at final removal before oiling, counting the residual-heat phase as part of the controlled baking process, not ordinary cooling. Compare nominal mass loss, cooled gumminess and top/side/bottom crust softness and color.
+**Evaluation:** Compare with the same formula, rise and bake without the hold. The declining heat may permit continued drying with less browning, although prolonged drying may harden the crust and a closed oven may retain humidity. Door position can be tested separately. Compare gumminess after cooling and the softness and color of the top, sides and base.
 
 ### LP-11 — Substantially shorter warm bulk fermentation
 
@@ -192,16 +192,16 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **45 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **75 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
-3. Turn off the oven. Immediately record the hot weight in grams. Return the loaf to the rack for **20 minutes with the door slightly open**, then weigh again before oiling. Use the same tared heatproof tray and parchment both times. The first reading minus the second gives grams lost during the hold. For total loss, subtract the parchment weight from the final reading and use `100 × (1012 − final loaf grams) / 1012`. Exclude cooling loss.
-4. Brush with olive oil and cool on a rack for at least 3 hours, until fully cool. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base. Photograph the exterior and crumb.
+3. Switch the oven off without opening the door. Leave the loaf on the oven rack for **30 minutes with the door closed**.
+4. Remove the loaf and parchment, then immediately brush the warm crust, including the sides, with olive oil. Cool on a wire rack for at least 3 hours, until fully cool. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base. Photograph the exterior and crumb.
 
-The cooler setting may limit browning, but extra drying may make the crust harder. The two weights measure loss during the hold. The combined changes in timing, temperature and drying prevent attributing a texture change to the hold alone. The earlier suggestion to keep 60 minutes at 365°F and just add the hold is superseded. **380 g main water (78.2% hydration)** remains a possible later test if needed.
+The cooler setting may limit browning, but extra drying may make the crust harder. The combined changes in timing, temperature and drying prevent attributing a texture change to the hold alone. The earlier suggestion to keep 60 minutes at 365°F and just add the hold is superseded. **380 g main water (78.2% hydration)** remains a possible later test if needed.
 
 ### LP-20 — Compare whole-wheat flours
 
 **Later trial.** Justin ordered [Cairnspring Organic Whole Grain Expresso](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour), the unsifted hard red spring flour. He also wants to try [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) hard red wheat flour if available as 100% whole grain. This compares different flours, separate from the same-flour lot check in LP-16.
 
-Finish the current Golden Wheat experiments first. Repeat the chosen Golden Wheat schedule with each flour separately. Hold water, levain, handling, fermentation and baking constant for the first comparison. Record the levain flour, dough feel, height, crumb, tackiness, knife residue, hot weight, side crust and flavor. Note any water adjustments as separate trials.
+Finish the current Golden Wheat experiments first. Repeat the chosen Golden Wheat schedule with each flour separately. Hold water, levain, handling, fermentation and baking constant for the first comparison. Record the levain flour, dough feel, height, crumb, tackiness, knife residue, side crust and flavor. Note any water adjustments as separate trials.
 
 ### LP-12 — Preheated oven instead of cold start
 

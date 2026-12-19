@@ -110,7 +110,7 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 ## Latest loaf-pan result and next bake — December 19, 2026
 
-[December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness. The [next trial](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) sets the rise at **8 hours at 78°F**, keeps 45 minutes covered at 440°F, and tries 75 minutes on the rack at 340°F followed by 20 minutes with the oven off and door ajar. Weigh before and after the hold. Compare side color and crispness as well as crumb and flavor.
+[December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness. The [next trial](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) sets the rise at **8 hours at 78°F**, keeps 45 minutes covered at 440°F, and tries 75 minutes on the rack at 340°F followed by 30 minutes with the oven off and door closed. Brush the warm crust with olive oil immediately after removal. Compare side color and crispness as well as crumb and flavor.
 
 ## Documentation rules
 

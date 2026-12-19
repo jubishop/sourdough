@@ -1,7 +1,7 @@
 // The loaf pan experiment: what the owner is trying on the next loaf pan bake.
 // The site highlights every difference from the loaf pan baseline, so edit only
 // what the experiment changes.
-import { CookingPot, Flame, FlaskConical, Scale, Snowflake, Sparkles } from 'lucide-react';
+import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles, Timer } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
@@ -61,15 +61,10 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-oven-off',
     phase: 'Dry',
-    time: '20 min · oven off',
-    icon: Scale,
-    title: 'Weigh, dry with the door ajar, then weigh again',
-    body: 'Tare a heatproof tray on the scale. Turn off the oven, lift the loaf out by the parchment and weigh it on the tray. Record the weight in grams.',
-    details: [
-      'Return the loaf to the oven rack, still on its parchment. Leave the oven off with the door slightly open for 20 minutes.',
-      'Weigh the hot loaf again before brushing it with oil. Use the same tared tray and parchment for both readings.',
-    ],
-    cue: 'Subtract the second weight from the first to see how many grams the loaf lost during the hold.',
+    time: '30 min · oven off',
+    icon: Timer,
+    title: 'Leave the loaf in the closed oven',
+    body: 'Turn the oven off without opening the door. Leave the loaf on the rack with the door closed for 30 minutes.',
   },
   {
     id: 'pan-cool',
@@ -77,7 +72,7 @@ const steps: RecipeStep[] = [
     time: 'At least 3 hr',
     icon: Sparkles,
     title: 'Let the crumb set',
-    body: 'After the second weigh-in, peel the parchment off its base, set the loaf on a wire rack, and immediately brush the crust with olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
+    body: 'After 30 minutes, lift the loaf out by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
     cue: 'Cutting early can make a properly baked loaf seem gummy.',
   },
 ];
