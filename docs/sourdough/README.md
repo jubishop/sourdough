@@ -108,6 +108,10 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 17, with both photos](bakes/2026-12-17.md) showed no appreciable improvement in gumminess at 420 g water. The crumb formed clumps and stuck heavily to the knife during slicing. Justin confirmed 45 minutes covered including warm-up. [The December 17 recipe change](https://github.com/jubishop/sourdough/commit/e7c07bdd4a7ff827c49eb1cb7d06882e983f9ee6) sets both loaf-pan recipes to 400 g (81.8% hydration, 1,012 g starting mass) for the loaf after December 17. The Dutch oven keeps 420 g. For [LP-18](experiments.md#lp-18--400-g-water-with-the-full-rack-finish), test whether the lower water reduces knife residue without sacrificing lift. The user also set the rise to around 8 hours at 78°F, up from roughly seven, so LP-18 changes two variables. Keep the overnight cold proof, 45 minutes covered at 440°F from cold, 60 minutes directly on the rack at 365°F and normal cooling.
 
+## Latest loaf-pan result and next bake — December 19, 2026
+
+[December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness. The [next trial](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) sets the rise at **8 hours at 78°F**, keeps 45 minutes covered at 440°F, and tries 75 minutes on the rack at 340°F followed by 20 minutes with the oven off and door ajar. Weigh before and after the hold. Compare side color and crispness as well as crumb and flavor.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.
@@ -142,6 +146,7 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 - [December 12 — 390°F rack finish, 14.44% mass loss, persistent gumminess; shorter covered phase planned](bakes/2026-12-12.md)
 - [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
 - [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
+- [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -151,4 +156,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, and December 17 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, December 17, and December 19 photos. The October 29 photos remain unconfirmed.

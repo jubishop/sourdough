@@ -21,7 +21,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; initially judged too dark, then crust reassessed as acceptably crisp Dec 13; 390°F restored for LP-11 |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
-| LP-10 | Residual-heat drying, oven switched off | Deferred Dec 15. Skip the hold on the next loaf. |
+| LP-10 | Residual-heat drying, oven switched off | Revised Dec 19 for LP-19. Oven off, door ajar, 20 minutes. |
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
@@ -29,7 +29,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-15 | Extend warm rise from four to 6–8 hours | [Tested Dec 17](bakes/2026-12-17.md) at about 7 hours with LP-14 |
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
-| LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | Next bake. Changes water and, at about 8 hours, the rise from Dec 17. |
+| LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | Next bake with revised LP-10 and an exact 8-hour rise. |
+| LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Later, after finishing the current Golden Wheat. |
 
 ### LP-1 — No scoring
 
@@ -139,7 +141,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Status:** Deferred December 15. The next loaf comes out immediately after the 365°F rack phase. For a later test, add 60 minutes on the rack with the oven off and door closed to an otherwise identical bake.
+**Selected December 19 with LP-19.** The previous idea of 60 minutes with the door closed was deferred on December 15. Use **20 minutes with the oven off and door ajar** for the next loaf. See [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying) for the paired weights. A matched bake without the hold could isolate its effect later.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
@@ -173,14 +175,33 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-18 — 400 g water with the full rack finish
 
-**Next bake, selected December 17.** Do 20 g less water and about an hour more rise improve the cooled crumb while keeping the lift and crust of the [420 g loaf](bakes/2026-12-17.md)? The two changes make their individual effects hard to separate. The earlier 400 g reference used an in-pan finish. The full hour out of the pan came later.
+**[Tested December 19](bakes/2026-12-19.md).** After 7–8 hours, the crumb was better but still a little gummy and tacky. Very little sourness. No hot weight or knife-residue comparison was recorded.
+
+**Original plan, December 17.** Do 20 g less water and about an hour more rise improve the cooled crumb while keeping the lift and crust of the [420 g loaf](bakes/2026-12-17.md)? The two changes make their individual effects hard to separate. The earlier 400 g reference used an in-pan finish. The full hour out of the pan came later.
 
 1. Use 500 g whole-wheat flour, **400 g main water**, 100 g levain at 100% hydration and 12 g salt. That gives 450 g total water and 550 g total flour (**81.8% hydration**, **1,012 g** starting mass).
 2. Repeat the same mixing, folds, shaping and scoring. Allow around 8 hours at 78°F after the final fold, about an hour more than December 17, as the user set later that day, and the usual overnight cold proof. Record height relative to the pan rim before chilling.
 3. Start cold and bake covered for **45 minutes at 440°F**, including preheat. Bake uncovered directly on the rack for **60 minutes at 365°F**. Remove immediately, weigh hot before oiling and cool normally on a rack.
 4. Calculate nominal mass loss as `100 × (1012 − hot grams) / 1012`. At the same cooling time, use the same clean knife to cut a center slice. Compare the clumps that form during slicing and the residue on the blade with December 17. Assess chew, pore distribution and loaf height separately. Note crust hardness separately.
 
-**Deferred.** If the texture is unchanged, reassess fermentation using the recorded rise. Keep LP-16 low priority. Justin already switched from Bob’s Red Mill to King Arthur Golden [on November 14](bakes/2026-11-14.md) with partial improvement in chew. A different lot of Golden would test a narrower question if knife buildup persists. Keep a longer rise, a 75- or 90-minute rack finish at 365°F and oven-off drying (LP-10) as separate options. The original LP-9 schedule with 30 minutes covered and 90 minutes uncovered remains untested. A hotter, shorter finish was discussed but not selected given the goal of limiting browning.
+**Options discussed December 17.** If the texture is unchanged, reassess fermentation using the recorded rise. Keep LP-16 low priority. Justin already switched from Bob’s Red Mill to King Arthur Golden [on November 14](bakes/2026-11-14.md) with partial improvement in chew. A different lot of Golden would test a narrower question if knife buildup persists. Keep a longer rise, a 75- or 90-minute rack finish at 365°F and oven-off drying (LP-10) as separate options. The original LP-9 schedule with 30 minutes covered and 90 minutes uncovered remains untested. A hotter, shorter finish was discussed but not selected given the goal of limiting browning.
+
+### LP-19 — Cooler rack bake and oven-off drying
+
+**Next loaf, selected December 19.** Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
+
+1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
+2. Start cold. Bake **45 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **75 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
+3. Turn off the oven. Immediately record the hot weight in grams. Return the loaf to the rack for **20 minutes with the door slightly open**, then weigh again before oiling. Use the same tared heatproof tray and parchment both times. The first reading minus the second gives grams lost during the hold. For total loss, subtract the parchment weight from the final reading and use `100 × (1012 − final loaf grams) / 1012`. Exclude cooling loss.
+4. Brush with olive oil and cool on a rack for at least 3 hours, until fully cool. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base. Photograph the exterior and crumb.
+
+The cooler setting may limit browning, but extra drying may make the crust harder. The two weights measure loss during the hold. The combined changes in timing, temperature and drying prevent attributing a texture change to the hold alone. The earlier suggestion to keep 60 minutes at 365°F and just add the hold is superseded. **380 g main water (78.2% hydration)** remains a possible later test if needed.
+
+### LP-20 — Compare whole-wheat flours
+
+**Later trial.** Justin ordered [Cairnspring Organic Whole Grain Expresso](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour), the unsifted hard red spring flour. He also wants to try [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) hard red wheat flour if available as 100% whole grain. This compares different flours, separate from the same-flour lot check in LP-16.
+
+Finish the current Golden Wheat experiments first. Repeat the chosen Golden Wheat schedule with each flour separately. Hold water, levain, handling, fermentation and baking constant for the first comparison. Record the levain flour, dough feel, height, crumb, tackiness, knife residue, hot weight, side crust and flavor. Note any water adjustments as separate trials.
 
 ### LP-12 — Preheated oven instead of cold start
 

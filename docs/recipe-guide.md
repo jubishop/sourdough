@@ -261,6 +261,20 @@ On 2026-12-17, the user changed the loaf pan rise to around 8 hours at 78°F,
 superseding 6–8 hours, from the loaf after the December 17 bake. The reason
 was not stated.
 
+### Loaf pan experiment — December 19, 2026
+
+The [December 19 loaf](sourdough/bakes/2026-12-19.md) had very little
+sourness after an estimated 7–8 hours. Set the next rise to **8 hours at
+78°F**, timed from placing the pan in the proofing box after the final fold.
+Keep 400 g dough water, the overnight cold proof and 45 minutes covered at
+440°F from cold. To try for a less tacky crumb and lighter, less crispy
+sides, bake out of the pan on the rack for 75 minutes at 340°F. Switch off
+the oven and weigh the loaf, then return it to the rack for 20 minutes
+with the door ajar. Weigh again before oiling and cooling. See
+[LP-19](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
+for how to assess the tradeoff. The loaf pan baseline and Dutch oven
+recipes are unchanged.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
