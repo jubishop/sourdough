@@ -1,5 +1,5 @@
-// The loaf pan baseline: the tested loaf pan recipe the owner has confirmed as their best so far.
-import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
+// The main loaf pan recipe. See the bake journal for tested results.
+import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles, Timer } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
@@ -13,10 +13,10 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-rise',
     phase: 'Bulk fermentation',
-    time: '~8 hr at 78°F',
+    time: '8 hr at 78°F',
     icon: FlaskConical,
-    title: 'Rise for around 8 hours at 78°F',
-    body: 'Place the covered loaf pan inside the proofing box set to 78°F. Leave the dough undisturbed for around 8 hours.',
+    title: 'Rise for 8 hours at 78°F',
+    body: 'After the last fold, put the covered loaf pan in the proofing box at 78°F. Start an 8-hour timer when the pan goes in. Leave the dough undisturbed until the timer ends, then refrigerate.',
   },
   {
     id: 'pan-cold-proof',
@@ -50,11 +50,19 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-rack-bake',
     phase: 'Bake',
-    time: '60 min on the rack',
+    time: '75 min on the rack',
     icon: Flame,
-    title: 'Bake uncovered on the oven rack at 365°F',
-    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 365°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 60 minutes at 365°F. With its sides exposed, the loaf dries out more. Then lift the loaf out of the oven by the parchment.',
+    title: 'Bake uncovered on the oven rack at 340°F',
+    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 340°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 75 minutes at 340°F.',
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
+  },
+  {
+    id: 'pan-oven-off',
+    phase: 'Dry',
+    time: '30 min · oven off',
+    icon: Timer,
+    title: 'Leave the loaf in the closed oven',
+    body: 'Turn the oven off without opening the door. Leave the loaf on the rack with the door closed for 30 minutes.',
   },
   {
     id: 'pan-cool',
@@ -62,7 +70,7 @@ const steps: RecipeStep[] = [
     time: 'At least 3 hr',
     icon: Sparkles,
     title: 'Let the crumb set',
-    body: 'As soon as the loaf is out of the oven, peel the parchment off its base, set the loaf on a wire rack, and immediately brush the crust with olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
+    body: 'After 30 minutes, lift the loaf out by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
     cue: 'Cutting early can make a properly baked loaf seem gummy.',
   },
 ];

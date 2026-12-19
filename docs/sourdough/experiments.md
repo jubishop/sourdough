@@ -188,7 +188,7 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-19 — Cooler rack bake and oven-off drying
 
-**Next loaf, selected December 19.** Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
+**Next loaf, selected December 19.** Justin put this schedule on the main loaf-pan recipe before baking it. The result is still pending. Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **45 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **75 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.

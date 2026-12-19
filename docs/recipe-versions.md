@@ -51,6 +51,13 @@ On 2026-12-17, the owner lowered the loaf pan dough water to 400 g while the
 Dutch oven keeps 420 g. The shared mix step now takes each path's water, so
 the rest of mixing stays shared.
 
+On 2026-12-19, Justin said he is currently using the main loaf pan recipe
+for his next bakes. He promoted the [cooler rack bake and closed-oven
+rest](recipe-guide.md#loaf-pan-recipe--december-19-2026) before trying
+it. Keep the two loaf pan files in sync for routine next-bake changes
+unless he asks to use the separate Experiment view. The dated bake
+records distinguish planned settings from results.
+
 ## Choose which recipe to change
 
 First choose the path:

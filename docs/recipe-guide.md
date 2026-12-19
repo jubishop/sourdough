@@ -261,7 +261,7 @@ On 2026-12-17, the user changed the loaf pan rise to around 8 hours at 78°F,
 superseding 6–8 hours, from the loaf after the December 17 bake. The reason
 was not stated.
 
-### Loaf pan experiment — December 19, 2026
+### Loaf pan recipe — December 19, 2026
 
 The [December 19 loaf](sourdough/bakes/2026-12-19.md) had very little
 sourness after an estimated 7–8 hours. Set the next rise to **8 hours at
@@ -273,8 +273,9 @@ the oven and leave the loaf on the rack for 30 minutes with the door closed.
 Brush the warm crust with olive oil immediately after removal. Justin chose
 this in place of the 20-minute door-ajar hold and dropped both weigh-ins. See
 [LP-19](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
-for how to assess the tradeoff. The loaf pan baseline and Dutch oven
-recipes are unchanged.
+for how to assess the tradeoff. Justin promoted this schedule to the main
+loaf pan recipe before testing it so he can follow it without switching
+tabs. Both loaf pan versions match. The Dutch oven recipes are unchanged.
 
 ## Autolyse water
 
