@@ -110,6 +110,7 @@ export function RecipePage() {
   const experimentChanges = views[method].experiment.changes.length;
   // With no differences there is no experiment, so the page shows only the path's baseline.
   const hasExperiment = experimentChanges > 0;
+  const nextLoaf = method === 'loaf-pan' && !hasExperiment;
   const version = hasExperiment ? storedVersion : 'baseline';
   const [completed, setCompleted] = useChecklist();
   const comparing = version === 'experiment';
@@ -151,7 +152,7 @@ export function RecipePage() {
       <section id="top" className="recipe-intro shell">
         <div className="recipe-intro-main">
           <div className="recipe-intro-copy">
-            <p className="eyebrow version-eyebrow"><span /> {comparing ? 'Experiment · the next loaf' : 'Baseline · tested best'}</p>
+            <p className="eyebrow version-eyebrow"><span /> {nextLoaf ? 'Next loaf' : comparing ? 'Experiment · the next loaf' : 'Baseline · tested best'}</p>
             <h1 className="font-display">Whole-wheat sourdough</h1>
             <fieldset className="version-switch method-switch" data-method={method}>
               <legend className="sr-only">Baking path</legend>
@@ -162,9 +163,11 @@ export function RecipePage() {
               ))}
             </fieldset>
             <p className="version-note">
-              {comparing
-                ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
-                : `The tested ${path.name} recipe: the best loaf so far.`}
+              {nextLoaf
+                ? 'Follow this checklist for your next loaf pan bake.'
+                : comparing
+                  ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
+                  : `The tested ${path.name} recipe: the best loaf so far.`}
             </p>
           </div>
           <a className="primary-link" href="#workflow">Open checklist <ChevronRight /></a>
@@ -173,7 +176,7 @@ export function RecipePage() {
 
       <section id="workflow" className="section workflow-section">
         <div className="shell">
-          <h2 className="sr-only">{path.label} {comparing ? 'experiment' : 'baseline'} bake checklist</h2>
+          <h2 className="sr-only">{path.label} {nextLoaf ? '' : comparing ? 'experiment' : 'baseline'} bake checklist</h2>
           <div className="workflow-toolbar">
             {comparing && <ComparisonSummary changes={view.changes} />}
             <div className="progress-copy" aria-live="polite"><strong>{completedSteps} of {steps.length}</strong><span>steps complete</span><div className="progress-track"><i style={{ width: `${progress}%` }} /></div></div>
