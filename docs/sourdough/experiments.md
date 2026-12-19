@@ -21,7 +21,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-7 | Raise full uncovered rack phase from 340°F to 365°F | Tested Dec 10; 12.81% nominal mass loss, gumminess persists; promoted to the loaf-pan Baseline Dec 10 |
 | LP-8 | Raise full uncovered rack phase from 365°F to 390°F | Tested Dec 12; 14.44% nominal mass loss, gumminess persists; initially judged too dark, then crust reassessed as acceptably crisp Dec 13; 390°F restored for LP-11 |
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
-| LP-10 | Residual-heat drying, oven switched off | Revised Dec 19 for LP-19. Oven off, door closed, 30 minutes. |
+| LP-10 | Residual-heat drying, oven switched off | Following bake, after LP-19. Add 30 minutes with the oven off and door closed. |
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
 | LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
@@ -30,7 +30,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
-| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | Next bake with revised LP-10 and an exact 8-hour rise. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | First bake. Try 75 minutes at 340°F and remove immediately. |
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Later, after finishing the current Golden Wheat. |
 
 ### LP-1 — No scoring
@@ -141,7 +141,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Selected December 19 with LP-19.** The previous idea of 60 minutes with the door closed was deferred on December 15. Justin replaced the proposed 20-minute door-ajar hold with **30 minutes in the switched-off oven with the door closed** and dropped the weigh-ins. See [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying). A matched bake without the hold could isolate its effect later.
+**Following bake, after [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying).** Repeat the same flour, formula, 8-hour rise, cold proof, covered bake and 75 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as LP-19. No weigh-ins.
+
+**December 19 decision.** Justin chose 30 minutes closed over the earlier ideas of 60 minutes closed or 20 minutes with the door ajar. He then separated the hold from the cooler rack bake to isolate what the extra half hour changes. Leave the loaf undisturbed until it comes out for good. Apply the oil only then.
 
 **Reference:** [King Arthur Baking, High-Hydration Whole Wheat Sourdough Bread](https://www.kingarthurbaking.com/recipes/high-hydration-whole-wheat-sourdough-bread-recipe) describes leaving the loaves in the switched-off oven for an additional 30–60 minutes after active baking. Their temperatures and baking setup differ.
 
@@ -188,14 +190,14 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-19 — Cooler rack bake and oven-off drying
 
-**Next loaf, selected December 19.** Justin put this schedule on the main loaf-pan recipe before baking it. The result is still pending. Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
+**First bake, revised December 19.** Change the uncovered bake from 60 minutes at 365°F to 75 minutes at 340°F. Skip the oven-off hold. Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **45 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **75 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
-3. Switch the oven off without opening the door. Leave the loaf on the oven rack for **30 minutes with the door closed**.
-4. Remove the loaf and parchment, then immediately brush the warm crust, including the sides, with olive oil. Cool on a wire rack for at least 3 hours, until fully cool. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base. Photograph the exterior and crumb.
+3. **Remove immediately** when the 75 minutes are up. Peel off the parchment and transfer the loaf to a wire rack. Brush the warm crust, including the sides, with olive oil. Let it cool completely for at least 3 hours. Skip the weigh-ins.
+4. Photograph the exterior and crumb. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base.
 
-The cooler setting may limit browning, but extra drying may make the crust harder. The combined changes in timing, temperature and drying prevent attributing a texture change to the hold alone. The earlier suggestion to keep 60 minutes at 365°F and just add the hold is superseded. **380 g main water (78.2% hydration)** remains a possible later test if needed.
+**How to compare the two bakes.** Time and temperature change together here, so assess the rack schedule as a whole. The [following bake, LP-10](#lp-10--residual-heat-drying-with-oven-switched-off), adds only the 30-minute closed-oven hold. Compare at the same time after removal. Does the crumb feel less tacky without making the sides darker or crisper? Keep the flour comparison and a possible **380 g main water (78.2% hydration)** trial separate from this pair.
 
 ### LP-20 — Compare whole-wheat flours
 

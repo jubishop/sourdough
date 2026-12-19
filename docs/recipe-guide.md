@@ -268,14 +268,16 @@ sourness after an estimated 7–8 hours. Set the next rise to **8 hours at
 78°F**, timed from placing the pan in the proofing box after the final fold.
 Keep 400 g dough water, the overnight cold proof and 45 minutes covered at
 440°F from cold. To try for a less tacky crumb and lighter, less crispy
-sides, bake out of the pan on the rack for 75 minutes at 340°F. Turn off
-the oven and leave the loaf on the rack for 30 minutes with the door closed.
-Brush the warm crust with olive oil immediately after removal. Justin chose
-this in place of the 20-minute door-ajar hold and dropped both weigh-ins. See
-[LP-19](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
-for how to assess the tradeoff. Justin promoted this schedule to the main
-loaf pan recipe before testing it so he can follow it without switching
-tabs. Both loaf pan versions match. The Dutch oven recipes are unchanged.
+sides, bake out of the pan on the rack for 75 minutes at 340°F. Remove
+the loaf immediately, brush the warm crust with olive oil and cool on a
+wire rack for at least 3 hours.
+
+Justin split the proposed [rack bake and oven-off drying trial](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
+into two bakes to see what the cooler, longer rack bake does on its own.
+For the following loaf, repeat the schedule and add 30 minutes with the
+oven off and the door closed before removing and oiling the loaf. No
+weigh-ins for either bake. Both loaf pan versions show the first bake.
+The Dutch oven recipes are unchanged.
 
 ## Autolyse water
 

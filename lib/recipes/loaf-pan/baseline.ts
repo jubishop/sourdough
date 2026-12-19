@@ -1,5 +1,5 @@
 // The main loaf pan recipe. See the bake journal for tested results.
-import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles, Timer } from 'lucide-react';
+import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
@@ -57,20 +57,12 @@ const steps: RecipeStep[] = [
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
   },
   {
-    id: 'pan-oven-off',
-    phase: 'Dry',
-    time: '30 min · oven off',
-    icon: Timer,
-    title: 'Leave the loaf in the closed oven',
-    body: 'Turn the oven off without opening the door. Leave the loaf on the rack with the door closed for 30 minutes.',
-  },
-  {
     id: 'pan-cool',
     phase: 'Finish',
     time: 'At least 3 hr',
     icon: Sparkles,
     title: 'Let the crumb set',
-    body: 'After 30 minutes, lift the loaf out by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
+    body: 'As soon as the 75 minutes are up, lift the loaf out of the oven by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
     cue: 'Cutting early can make a properly baked loaf seem gummy.',
   },
 ];
