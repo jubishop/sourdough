@@ -6,7 +6,11 @@ status: current
 
 **First-pass ranking:** November 9, 2026. **Status:** Proposed experimental order; user can reorder at any time. Existing experiment IDs are unchanged. No published recipe or next-bake instruction was changed by creating this plan.
 
-## User's goal hierarchy (most important first)
+## Current priority — December 22, 2026
+
+Justin is happy with the bread overall. The [December 22 slice](bakes/2026-12-22.md#after-slicing) clarifies what he means by gummy. The crumb feels tacky to the touch and small pieces peel away and stick to the blade as he slices. Judge improvement by how the cooled slice feels and how cleanly it cuts. An airier interior with more holes would be welcome, but the present crumb structure is acceptable.
+
+## November 9 goal hierarchy (most important first)
 
 1. **Drier-feeling, less gummy finished crumb.** Reduce residual tackiness / damp or gummy mouthfeel after full cooling, while avoiding a harsh, hard crust. Extensive previous baking trials show that merely extending oven drying does *not* solve this issue; do **not** prioritise more oven drying as a remedy. This goal concerns the inside of the bread, not making the raw dough stiffer for its own sake.
 2. **Lighter, airier crumb with larger, well-distributed air pockets.** Prefer a more open, even interior over isolated large voids caused by shaping defects; maintain a pleasantly tender crumb in a 100%-whole-wheat loaf.

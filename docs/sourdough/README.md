@@ -112,7 +112,7 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-On [December 22](bakes/2026-12-22.md), the loaf went slack and spread when removed from the pan at 30 minutes. The [next loaf](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) keeps **8 hours at 78°F** and moves 10 minutes back into the pan. Bake **40 minutes covered at 440°F** from cold, then **80 minutes on the rack at 340°F** with immediate removal, olive oil and rack cooling. On the [following bake](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off), add only the 30-minute closed-oven rest before removing and oiling the loaf. Compare side color and crispness as well as crumb and flavor. No weigh-ins.
+The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. For the [next loaf](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying), focus on shape. Keep Golden Wheat, 400 g water and 8 hours at 78°F. Bake **40 minutes covered at 440°F** from cold and **80 minutes out of the pan at 340°F**, then oil and cool as usual. After that, wait for [Cairnspring Expresso](experiments.md#lp-20--compare-whole-wheat-flours) to compare flours. Save other baking changes for separate trials.
 
 ## Documentation rules
 
@@ -149,7 +149,7 @@ On [December 22](bakes/2026-12-22.md), the loaf went slack and spread when remov
 - [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
 - [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
 - [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
-- [December 22 — LP-19, spread at 30 minutes, three exterior photos, 40 minutes in the pan next](bakes/2026-12-22.md)
+- [December 22 — LP-19, spread at 30 minutes, very gummy crumb, three exterior photos and a slice](bakes/2026-12-22.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
