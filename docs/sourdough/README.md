@@ -149,7 +149,7 @@ On [December 22](bakes/2026-12-22.md), the loaf went slack and spread when remov
 - [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
 - [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
 - [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
-- [December 22 — LP-19, spread at 30 minutes, 40 minutes in the pan next](bakes/2026-12-22.md)
+- [December 22 — LP-19, spread at 30 minutes, three exterior photos, 40 minutes in the pan next](bakes/2026-12-22.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -159,4 +159,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, December 17, and December 19 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, December 17, December 19, and December 22 photos. The October 29 photos remain unconfirmed.
