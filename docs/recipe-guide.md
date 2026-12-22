@@ -288,6 +288,14 @@ The [revised plan](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off
 tests whether the loaf holds its shape at the earlier transfer and whether
 the extra rack time helps with tackiness. Keep the other steps unchanged.
 
+### Loaf pan timing — December 22, 2026
+
+The [December 22 loaf](sourdough/bakes/2026-12-22.md) went slack and spread
+when it came out of the pan at 30 minutes. For the next loaf, keep it
+covered in the pan for **40 minutes at 440°F** including warm-up, then
+bake it out of the pan for **80 minutes at 340°F**. Keep the two-hour
+total and brush with oil immediately after removal.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the

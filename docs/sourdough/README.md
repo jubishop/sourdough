@@ -108,11 +108,11 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 17, with both photos](bakes/2026-12-17.md) showed no appreciable improvement in gumminess at 420 g water. The crumb formed clumps and stuck heavily to the knife during slicing. Justin confirmed 45 minutes covered including warm-up. [The December 17 recipe change](https://github.com/jubishop/sourdough/commit/e7c07bdd4a7ff827c49eb1cb7d06882e983f9ee6) sets both loaf-pan recipes to 400 g (81.8% hydration, 1,012 g starting mass) for the loaf after December 17. The Dutch oven keeps 420 g. For [LP-18](experiments.md#lp-18--400-g-water-with-the-full-rack-finish), test whether the lower water reduces knife residue without sacrificing lift. The user also set the rise to around 8 hours at 78°F, up from roughly seven, so LP-18 changes two variables. Keep the overnight cold proof, 45 minutes covered at 440°F from cold, 60 minutes directly on the rack at 365°F and normal cooling.
 
-## Latest loaf-pan result and next bake — December 21, 2026
+## Latest loaf-pan result and next bake — December 22, 2026
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-For December 22, the [revised loaf-pan plan](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) keeps **8 hours at 78°F** and shifts 15 minutes to the rack. Bake **30 minutes covered at 440°F** from cold, then **90 minutes on the rack at 340°F** with immediate removal, olive oil and rack cooling. On the [following bake](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off), add only the 30-minute closed-oven rest before removing and oiling the loaf. Compare side color and crispness as well as crumb and flavor. No weigh-ins.
+On [December 22](bakes/2026-12-22.md), the loaf went slack and spread when removed from the pan at 30 minutes. The [next loaf](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) keeps **8 hours at 78°F** and moves 10 minutes back into the pan. Bake **40 minutes covered at 440°F** from cold, then **80 minutes on the rack at 340°F** with immediate removal, olive oil and rack cooling. On the [following bake](experiments.md#lp-10--residual-heat-drying-with-oven-switched-off), add only the 30-minute closed-oven rest before removing and oiling the loaf. Compare side color and crispness as well as crumb and flavor. No weigh-ins.
 
 ## Documentation rules
 
@@ -149,6 +149,7 @@ For December 22, the [revised loaf-pan plan](experiments.md#lp-19--cooler-rack-b
 - [December 15 — LP-11 four-hour rise, 15.29% mass loss, possibly gummiest yet](bakes/2026-12-15.md)
 - [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
 - [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
+- [December 22 — LP-19, spread at 30 minutes, 40 minutes in the pan next](bakes/2026-12-22.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
