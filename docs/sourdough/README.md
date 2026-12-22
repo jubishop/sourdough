@@ -112,7 +112,7 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin moved the [preheated oven trial](experiments.md#lp-21--hotter-shorter-bake) ahead of the 40/80 loaf and [Cairnspring comparison](experiments.md#lp-20--compare-whole-wheat-flours). Keep Golden Wheat and check the center after 30 minutes covered. See the trial for the liner rating and parchment limits. The published recipe still shows the earlier 40/80 schedule.
+The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin moved the [preheated oven trial](experiments.md#lp-21--hotter-shorter-bake) ahead of the 40/80 loaf and [Cairnspring comparison](experiments.md#lp-20--compare-whole-wheat-flours). Keep Golden Wheat. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), check the center and bake 30 minutes uncovered on the rack at 375°F (390°F dial). See the trial for the liner limits and how to handle a loaf that still needs support.
 
 ## Documentation rules
 
