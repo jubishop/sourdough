@@ -6,10 +6,10 @@ type: reference
 
 # Bottom crust protection
 
-The aluminum foil base is a saved option if the bottom of the loaf becomes
-too dark. It is no longer part of the active recipe: the foil was replaced on
-2026-09-29, and the bottom is now protected by the King Arthur lifter, silicone
-liners, and parchment. Follow the current
+The aluminum foil base is a saved option if the bottom of a Dutch oven loaf
+becomes too dark. It is no longer part of the active recipe: the foil was
+replaced on 2026-09-29, and the Dutch oven path now protects the bottom with
+the King Arthur lifter, silicone liners, and parchment. Follow the current
 [recipe guide decision](../docs/recipe-guide.md#dutch-oven-base-and-preheat)
 for the baking setup; the foil method below is historical.
 
@@ -34,7 +34,6 @@ foil if a future bake shows excessive bottom darkening.
 - Leave the pad in place during preheating and baking. Use the silicone
   sling to lower the scored loaf onto the pad.
 
-If the user chooses to restore it, update the preheat step, schedule
-reminder, and loading instruction together. Keep the baking settings
-aligned with the
+If the user chooses to restore it, update the Dutch oven preheat and loading
+steps together. Keep the baking settings aligned with the
 [recipe guide](../docs/recipe-guide.md#dutch-oven-base-and-preheat).
