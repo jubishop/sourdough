@@ -23,7 +23,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-9 | Shorter covered phase and longer, cooler rack finish | Initially selected Dec 12; now deferred and dropped from the site's loaf-pan Experiment Dec 12; 30 min covered at 440°F + 90 min on rack at 365°F; untested |
 | LP-10 | Residual-heat drying, oven switched off | Deferred. Compare a 30-minute closed-oven rest separately. |
 | LP-11 | Substantially shorter warm bulk fermentation | [Tested Dec 15](bakes/2026-12-15.md). 15.29% loss, possibly the gummiest yet, crust too hard |
-| LP-12 | Refrigerated covered loaf pan into preheated oven | Future idea Dec 13; not scheduled |
+| LP-12 | Refrigerated covered loaf pan into preheated oven | Deferred. Use the counter rest in LP-21 first. |
 | LP-13 | Olive oil in the dough | Future trial to soften the chew |
 | LP-14 | Return to 420 g main water | [Tested Dec 17](bakes/2026-12-17.md) with LP-15. Gumminess unchanged, marked clumping and sticking to the knife. |
 | LP-15 | Extend warm rise from four to 6–8 hours | [Tested Dec 17](bakes/2026-12-17.md) at about 7 hours with LP-14 |
@@ -32,7 +32,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
 | LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Next, bake 40 minutes covered at 440°F, then 80 minutes on the rack at 340°F. Remove immediately. |
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | After the 40/80 Golden Wheat loaf, try Cairnspring Expresso when it arrives. |
-| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Proposed only. Keep separate from the flour change. |
+| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Planned after LP-20. Preheat the oven and leave the pans out. |
 
 ### LP-1 — No scoring
 
@@ -210,13 +210,17 @@ Start with Cairnspring on the same 40/80 schedule. At the same cooling time, com
 
 ### LP-21 — Hotter, shorter bake
 
-**Proposed December 22.** Justin suggested 475°F covered and 450°F uncovered for a much shorter bake. This remains an idea for a separate test. The silicone liner is rated to 465°F, so avoid the proposed 475°F setting with this liner. Check the parchment rating too.
+**Planned December 22, 2026.** First bake Golden Wheat on the 40/80 schedule, then compare Cairnspring Expresso on that same schedule (LP-20). For the following trial, use the same flour, formula, bulk fermentation and overnight proof as the comparison loaf. Keep the dough in its lined Lodge pan throughout the proof and loading.
 
-A narrower test would keep the covered stage that holds the loaf’s shape and shorten only the rack finish at a higher temperature. Use the same flour and formula as the comparison loaf. Check the center and crust before deciding when to pull it. Compare gumminess, knife residue and side crust after equal cooling.
+**Method.** Fully preheat the empty oven. Leave both cast-iron pans out of the oven. Let the filled pan stand covered on the counter during preheating, aiming for 30–45 minutes. Record the wait and any further rise. This avoids transferring the dough or loading the iron straight from the fridge. The wait does not guarantee against thermal shock. Score, cover and load onto the oven rack. Start timing at loading. Use a shorter overall bake with a hotter rack finish. Check that the loaf holds its shape before removing it from the pan and watch for darkening sides. Keep the usual oiling and cooling routine.
+
+**Settings still open.** The earlier 475°F suggestion exceeds the silicone liner’s 465°F rating. Stay within the limits of the liner and any parchment. Decide on temperatures and times after LP-20.
+
+**What to compare.** After equal cooling, compare tackiness to the touch and bits left on the same clean knife after one slice. Also record side color and oven spring. If using a probe, time the center’s rise from roughly 140°F to 185°F. The hypothesis is that faster heating through this range might limit [starch breakdown by amylase](https://doi.org/10.1111/1541-4337.13147). The test changes several baking conditions together, so a better crumb alone would not establish the cause.
 
 ### LP-12 — Preheated oven instead of cold start
 
-**Status:** Added December 13, 2026 at the baker's request. Backlog only. Revisit after the fermentation comparison.
+**Status:** Added December 13, 2026 at the baker's request. Deferred December 22. The planned LP-21 trial includes a counter rest instead of this direct refrigerator-to-oven transfer.
 
 **Question:** Does loading the refrigerator-cold covered Lodge seasoned cast-iron loaf-pan assembly directly into a fully preheated oven improve oven spring, crumb structure or drying compared with the current cold start?
 
