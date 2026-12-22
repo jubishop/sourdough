@@ -30,7 +30,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
-| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | First bake. Try 75 minutes at 340°F and remove immediately. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | December 22 plan. Bake 30 minutes covered at 440°F, then 90 minutes on the rack at 340°F. Remove immediately. |
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Later, after finishing the current Golden Wheat. |
 
 ### LP-1 — No scoring
@@ -141,7 +141,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Following bake, after [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying).** Repeat the same flour, formula, 8-hour rise, cold proof, covered bake and 75 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as LP-19. No weigh-ins.
+**Following bake, after [LP-19](#lp-19--cooler-rack-bake-and-oven-off-drying).** Repeat the same flour, formula, 8-hour rise, cold proof, 30 minutes covered at 440°F and 90 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as LP-19. No weigh-ins.
 
 **December 19 decision.** Justin chose 30 minutes closed over the earlier ideas of 60 minutes closed or 20 minutes with the door ajar. He then separated the hold from the cooler rack bake to isolate what the extra half hour changes. Leave the loaf undisturbed until it comes out for good. Apply the oil only then.
 
@@ -190,11 +190,11 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-19 — Cooler rack bake and oven-off drying
 
-**First bake, revised December 19.** Change the uncovered bake from 60 minutes at 365°F to 75 minutes at 340°F. Skip the oven-off hold. Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
+**December 22 bake, revised December 21.** Shift 15 minutes from the covered stage to the rack, keeping the planned two hours. Justin expects the dough with 400 g water to hold its shape sooner. Earlier exposure may help moisture escape, though less time at the higher setting could offset that benefit. Check whether the sides hold up at transfer. Skip the oven-off hold. Aim for a less tacky crumb and lighter, less crispy sides than [LP-18](bakes/2026-12-19.md). Keep the 400 g formula and the remaining King Arthur Golden Wheat. Justin found the last loaf barely sour, so use a fixed rise and record the resulting flavor.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
-2. Start cold. Bake **45 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **75 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
-3. **Remove immediately** when the 75 minutes are up. Peel off the parchment and transfer the loaf to a wire rack. Brush the warm crust, including the sides, with olive oil. Let it cool completely for at least 3 hours. Skip the weigh-ins.
+2. Start cold. Bake **30 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **90 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
+3. **Remove immediately** when the 90 minutes are up. Peel off the parchment and transfer the loaf to a wire rack. Brush the warm crust, including the sides, with olive oil. Let it cool completely for at least 3 hours. Skip the weigh-ins.
 4. Photograph the exterior and crumb. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base.
 
 **How to compare the two bakes.** Time and temperature change together here, so assess the rack schedule as a whole. The [following bake, LP-10](#lp-10--residual-heat-drying-with-oven-switched-off), adds only the 30-minute closed-oven hold. Compare at the same time after removal. Does the crumb feel less tacky without making the sides darker or crisper? Keep the flour comparison and a possible **380 g main water (78.2% hydration)** trial separate from this pair.

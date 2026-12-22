@@ -42,18 +42,18 @@ const steps: RecipeStep[] = [
   {
     id: 'pan-covered-bake',
     phase: 'Bake',
-    time: '45 min covered',
+    time: '30 min covered',
     icon: CookingPot,
     title: 'Bake covered at 440°F from a cold oven',
-    body: 'Turn the oven on to 440°F and start timing right away; the warm-up counts toward the 45 minutes. Bake with the top pan on for 45 minutes. The covered bake traps steam so the loaf can expand.',
+    body: 'Turn the oven on to 440°F and start timing right away. Leave the top pan on for 30 minutes, including warm-up. The covered bake traps steam so the loaf can expand.',
   },
   {
     id: 'pan-rack-bake',
     phase: 'Bake',
-    time: '75 min on the rack',
+    time: '90 min on the rack',
     icon: Flame,
     title: 'Bake uncovered on the oven rack at 340°F',
-    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 340°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 75 minutes at 340°F.',
+    body: 'Lift off the top pan, take the loaf pan out of the oven, close the oven door to hold the heat, and lower the oven to 340°F. Lift the loaf out of the pan by the parchment and peel the parchment away from its sides, leaving it underneath the loaf to keep the oven rack clean. Set the loaf on its parchment directly on the oven rack and bake uncovered for 90 minutes at 340°F.',
     cue: 'Both pans and the loaf are extremely hot. Use dry oven mitts.',
   },
   {
@@ -62,7 +62,7 @@ const steps: RecipeStep[] = [
     time: 'At least 3 hr',
     icon: Sparkles,
     title: 'Let the crumb set',
-    body: 'As soon as the 75 minutes are up, lift the loaf out of the oven by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
+    body: 'As soon as the 90 minutes are up, lift the loaf out of the oven by the parchment. Peel the parchment off the base and set the loaf on a wire rack. Immediately brush the warm crust, including the sides, with a thin coat of olive oil. Cool uncovered for at least 3 hours before slicing. Let it cool longer if it is still warm.',
     cue: 'Cutting early can make a properly baked loaf seem gummy.',
   },
 ];

@@ -279,6 +279,15 @@ oven off and the door closed before removing and oiling the loaf. No
 weigh-ins for either bake. Both loaf pan versions show the first bake.
 The Dutch oven recipes are unchanged.
 
+### Loaf pan timing — December 21, 2026
+
+For the December 22 loaf, Justin moved 15 minutes of the planned two hours
+from the covered bake to the rack. Bake covered for **30 minutes at 440°F**
+including warm-up, then out of the pan for **90 minutes at 340°F**.
+The [revised plan](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
+tests whether the loaf holds its shape at the earlier transfer and whether
+the extra rack time helps with tackiness. Keep the other steps unchanged.
+
 ## Autolyse water
 
 On 2026-09-14, the user restored 450 g of dough water, superseding the
