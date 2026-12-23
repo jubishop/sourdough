@@ -108,11 +108,13 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 17, with both photos](bakes/2026-12-17.md) showed no appreciable improvement in gumminess at 420 g water. The crumb formed clumps and stuck heavily to the knife during slicing. Justin confirmed 45 minutes covered including warm-up. [The December 17 recipe change](https://github.com/jubishop/sourdough/commit/e7c07bdd4a7ff827c49eb1cb7d06882e983f9ee6) sets both loaf-pan recipes to 400 g (81.8% hydration, 1,012 g starting mass) for the loaf after December 17. The Dutch oven keeps 420 g. For [LP-18](experiments.md#lp-18--400-g-water-with-the-full-rack-finish), test whether the lower water reduces knife residue without sacrificing lift. The user also set the rise to around 8 hours at 78°F, up from roughly seven, so LP-18 changes two variables. Keep the overnight cold proof, 45 minutes covered at 440°F from cold, 60 minutes directly on the rack at 365°F and normal cooling.
 
-## Latest loaf-pan result and next bake — December 22, 2026
+## Latest loaf-pan result and next bake — December 23, 2026
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin moved the [preheated oven trial](experiments.md#lp-21--hotter-shorter-bake) ahead of the 40/80 loaf and [Cairnspring comparison](experiments.md#lp-20--compare-whole-wheat-flours). Keep Golden Wheat. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), check the center and bake 30 minutes uncovered on the rack at 375°F (390°F dial). See the trial for the liner limits and how to handle a loaf that still needs support.
+The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin confirmed the 30/90 split on December 23. If returning to a cold start, use [40/80](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) first to give the loaf ten more minutes of support.
+
+**Next loaf, decided December 23.** Use Golden Wheat for the [preheated trial](experiments.md#lp-21--hotter-shorter-bake) before the [Cairnspring comparison](experiments.md#lp-20--compare-whole-wheat-flours). Bake 30 minutes covered at 475°F (490°F dial), then 45 minutes uncovered at 325°F (340°F dial). Record the center temperature once at the switch (185°F target) and again on removal (208°F target). A low first reading informs the next loaf. Keep this bake on schedule.
 
 ## Documentation rules
 
