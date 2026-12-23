@@ -30,10 +30,10 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
-| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. 40/80 deferred in favor of LP-21. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Use 40/80 first if returning to a cold start. |
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Deferred until after LP-21. Compare matched bakes. |
-| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Next loaf. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), probe the center, then 30 minutes uncovered at 375°F (390°F dial). |
-| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/30 bake first. |
+| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Next loaf. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), record the center once, then bake 45 minutes uncovered at 325°F (340°F dial) regardless of the reading. |
+| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
 
 ### LP-1 — No scoring
@@ -193,12 +193,12 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-19 — Cooler rack bake and oven-off drying
 
-**[December 22 result](bakes/2026-12-22.md).** The loaf went slack and spread when removed from the pan after 30 minutes. Justin liked the crumb’s appearance but reported tackiness to the touch and small pieces peeling onto the knife.
+**[December 22 result](bakes/2026-12-22.md).** On December 23 Justin confirmed the 30/90 split. The loaf went slack and spread when removed from the pan after 30 minutes. Justin liked the crumb’s appearance but reported tackiness to the touch and small pieces peeling onto the knife.
 
-**Earlier 40/80 plan, deferred December 22 in favor of LP-21.** First restore the loaf’s shape. Move 10 minutes from the rack back into the pan. Keep the 400 g formula and King Arthur Golden Wheat. Check whether the sides hold at transfer. Skip the oven-off hold.
+**First bake if returning to a cold start, confirmed December 23.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Keep Golden Wheat and 400 g dough water. Skip the oven-off hold.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
-2. Start cold. Bake **40 minutes covered at 440°F**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **80 minutes uncovered at 340°F** on the oven rack. Temperatures are dial settings.
+2. Start cold. Bake **40 minutes covered at 425°F (440°F dial)**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **80 minutes uncovered at 325°F (340°F dial)** on the oven rack.
 3. **Remove immediately** when the 80 minutes are up. Peel off the parchment and transfer the loaf to a wire rack. Brush the warm crust, including the sides, with olive oil. Let it cool completely for at least 3 hours. Skip the weigh-ins.
 4. Photograph the exterior and crumb. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base.
 
@@ -212,16 +212,18 @@ Match the Cairnspring schedule to a completed Golden Wheat bake. At the same coo
 
 ### LP-21 — Hotter, shorter bake
 
-**Next loaf, revised December 22, 2026.** Justin moved this trial ahead of the cold-start 40/80 loaf and the Cairnspring comparison. Keep Golden Wheat, 400 g main water, the 8-hour rise at 78°F and the overnight proof for comparison. Save skipping the cold proof for a separate trial.
+**Next loaf, revised December 23, 2026.** Justin moved this trial ahead of the cold-start 40/80 loaf and the Cairnspring comparison. Keep Golden Wheat, 400 g main water, the 8-hour rise at 78°F and the overnight proof for comparison. Save skipping the cold proof for a separate trial.
 
 **Equipment.** Justin identified the liner as King Arthur. On December 22 the Specs tab for [King Arthur Loaf Pan Lifters #212416](https://shop.kingarthurbaking.com/items/loaf-pan-lifters-set-of-2) listed 500°F. This supersedes the earlier 465°F figure if that is the model in use. Justin wants to keep his Wrbin parchment over the silicone to avoid greasing and cleanup. He chose a 475°F oven temperature for the covered phase. That exceeds the [Wrbin liner’s listed 450°F maximum](https://www.wantitall.co.za/Wrbin-100-Pcs-Loaf-Pan-Liners-NonStick-Bread-Pan-Liners-ap-B0GX8G4VCZ.html) by 25°F. The rating remains 450°F. [King Arthur](https://www.kingarthurbaking.com/recipes/do-nothing-sourdough-bread-recipe) flags charring at exposed edges above 450°F. Keep paper clear of heating elements and use the silicone handles to support the hot loaf. Record any edge damage. The recipe calls for parchment rated to at least 475°F. The preferred Wrbin paper falls outside that rating.
 
-**Selected 30/30 schedule, December 22.** The targets below are actual temperatures. The [dial settings](../../memory/oven-dial-offset.md) account for this oven running about 15°F cool. Total timed bake is 60 minutes.
+**Fixed 30/45 schedule, December 23.** Allow 75 minutes of baking after preheating. Justin liked the side color at 325°F. The [dial settings](../../memory/oven-dial-offset.md) account for this oven running about 15°F cool.
 
 1. Fully preheat the empty oven to **475°F (490°F dial)**. Leave both Lodge pans out. Keep the filled pan covered on the counter during preheating, about 30–45 minutes. Record the wait and any added rise. This rest cannot guarantee against thermal shock.
-2. Remove plastic wrap, score lengthwise and cover with the inverted pan. Start **30 minutes covered** at loading, after the oven is fully hot. Lift off the lid and measure the center before reducing the heat or removing the loaf. Record temperature, spring and side stability.
-3. Turn the dial to **390°F (375°F target)**. Lift with the silicone handles. Leave only parchment beneath the loaf. Bake **30 minutes uncovered** directly on the rack, starting on return to the oven. If the sides bow as on December 22, keep the loaf supported in the uncovered pan until stable and count those minutes toward the same 30. Record any such time.
+2. Remove the wrap, score lengthwise and cover with the inverted pan. Bake **30 minutes covered** starting at loading. At the changeover, take **one center temperature reading** and record it along with spring and side stability. The 185°F benchmark guides the next loaf. Even if the center is cooler, proceed immediately to the uncovered stage. Avoid repeated checks and extra trips out of the oven.
+3. Turn the dial to **340°F (325°F target)**. Lift with the silicone handles and leave only parchment beneath the loaf. Bake **45 minutes uncovered** directly on the rack, starting on return to the oven. If the sides bow, support the loaf in the uncovered pan until stable and count that time toward the 45 minutes. Record any support time.
 4. Remove immediately, peel off the paper, brush the warm crust with olive oil and cool on a wire rack for at least three hours, until fully cool. No oven-off rest.
+
+**Next decision.** If the center was below 185°F at 30 minutes, try a longer covered stage on the next loaf. Keep this trial at 30/45 regardless of the reading.
 
 **Interpretation.** Justin suspects that lowering the heat too early slows the center’s passage through roughly 150–175°F, potentially allowing more [starch breakdown by wheat alpha-amylase](https://doi.org/10.1111/1541-4337.13147). A single reading locates the center at 30 minutes. Measuring time in that interval would require tracking both crossings. After the usual oiling and full cooling, compare tackiness, residue on the same clean knife after one center slice, oven spring and side browning. Improvement alone cannot identify the cause.
 
@@ -231,7 +233,7 @@ Match the Cairnspring schedule to a completed Golden Wheat bake. At the same coo
 
 If a comparison is worthwhile, try two matching lightweight, uncoated aluminum loaf pans rated for the covered bake. Aim for the Lodge’s interior dimensions and six-cup capacity. Invert the second pan as a lid. Check that the rigid, flat rims sit together without rocking and leave room for oven spring. Justin is concerned that disposable foil rims would flex and let too much steam escape.
 
-Repeat the Lodge 30/30 schedule with the same dough, proof, lining and cooling time. Compare center temperature at 30 minutes, loaf shape, side browning, cooled tackiness and knife residue. A lighter pan may warm up sooner. To tell whether the center actually passes through 150–175°F faster, time both crossings in both loaves.
+Repeat the Lodge 30/45 schedule with the same dough, proof, lining and cooling time. Compare center temperature at 30 minutes, loaf shape, side browning, cooled tackiness and knife residue. A lighter pan may warm up sooner. To tell whether the center actually passes through 150–175°F faster, time both crossings in both loaves.
 
 ### LP-23 — Transfer to a preheated Lodge pan
 
@@ -241,7 +243,7 @@ Repeat the Lodge 30/30 schedule with the same dough, proof, lining and cooling t
 
 **Possible bake.** Preheat the empty second pan with the oven. Keep the filled pan covered on the counter for the same interval as LP-21. Use liners rated for the bake and keep the outside of the lifter dry. Set the hot pan on a dry heatproof surface beside the filled pan. Remove the wrap. Grip the silicone tabs evenly and lift the dough and both liners together, just high enough to clear the rims. Lower straight down without reshaping. Score after the move. Use the emptied, dry, tempered pan as the inverted lid. Avoid putting refrigerator-cold iron on hot iron.
 
-Compare the loaf’s height and shape immediately before and after transfer, before scoring. Hold the formula, proof and 30/30 schedule steady. Compare the 30-minute center reading, oven spring, side and bottom browning, cooled tackiness and knife residue with LP-21. Record any deformation since the transfer itself can affect spring. [Lodge describes sling transfers](https://www.lodgecastiron.com/blogs/story/tips-for-making-bread-cast-iron), but this exact two-pan setup is untested.
+Compare the loaf’s height and shape immediately before and after transfer, before scoring. Hold the formula, proof and 30/45 schedule steady. Compare the 30-minute center reading, oven spring, side and bottom browning, cooled tackiness and knife residue with LP-21. Record any deformation since the transfer itself can affect spring. [Lodge describes sling transfers](https://www.lodgecastiron.com/blogs/story/tips-for-making-bread-cast-iron), but this exact two-pan setup is untested.
 
 ### LP-12 — Preheated oven instead of cold start
 
