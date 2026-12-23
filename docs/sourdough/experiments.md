@@ -30,9 +30,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
-| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Use 40/80 first if returning to a cold start. |
-| LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Deferred until after LP-21. Compare matched bakes. |
-| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Next loaf. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), record the center once, then bake 45 minutes uncovered at 325°F (340°F dial) regardless of the reading. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Next loaf. Use a cold start and 40/80 with the last King Arthur Golden Wheat. |
+| LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Second loaf. Repeat LP-19 exactly with Cairnspring Organic Whole Grain Expresso. |
+| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred until after the two flour bakes. If testing with Cairnspring, fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), record the center once, then bake 45 minutes uncovered at 325°F (340°F dial) regardless of the reading. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
 
@@ -144,7 +144,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Deferred December 22.** [LP-21](#lp-21--hotter-shorter-bake) takes priority. If testing the rest later, use a matched loaf for comparison. Repeat the same flour, formula, 8-hour rise, cold proof, 40 minutes covered at 440°F and 80 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as the comparison loaf. No weigh-ins.
+**Deferred.** Skip the oven-off rest for both flour bakes. If testing the rest later, use a matched loaf for comparison. Repeat the same flour, formula, 8-hour rise, cold proof, 40 minutes covered at 440°F and 80 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as the comparison loaf. No weigh-ins.
 
 **December 19 decision.** Justin chose 30 minutes closed over the earlier ideas of 60 minutes closed or 20 minutes with the door ajar. He then separated the hold from the cooler rack bake to isolate what the extra half hour changes. Leave the loaf undisturbed until it comes out for good. Apply the oil only then.
 
@@ -195,24 +195,24 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 **[December 22 result](bakes/2026-12-22.md).** On December 23 Justin confirmed the 30/90 split. The loaf went slack and spread when removed from the pan after 30 minutes. Justin liked the crumb’s appearance but reported tackiness to the touch and small pieces peeling onto the knife.
 
-**First bake if returning to a cold start, confirmed December 23.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Keep Golden Wheat and 400 g dough water. Skip the oven-off hold.
+**Next loaf, December 23 decision.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Keep Golden Wheat and 400 g dough water. Skip the oven-off hold.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **40 minutes covered at 425°F (440°F dial)**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **80 minutes uncovered at 325°F (340°F dial)** on the oven rack.
 3. **Remove immediately** when the 80 minutes are up. Peel off the parchment and transfer the loaf to a wire rack. Brush the warm crust, including the sides, with olive oil. Let it cool completely for at least 3 hours. Skip the weigh-ins.
 4. Photograph the exterior and crumb. Compare a plain center slice for tackiness, gummy chew, knife residue and sourness. Compare side color and crispness separately from the top and base.
 
-**Comparison.** Compare the loaf at transfer and from overhead with [December 22](bakes/2026-12-22.md). If using 40/80 for the flour comparison, bake the Golden Wheat reference first. Keep the oven-off rest and any reduction to 380 g water separate.
+**Comparison.** Compare the loaf at transfer and from overhead with [December 22](bakes/2026-12-22.md). Use this last Golden Wheat loaf as the reference for LP-20. Keep the oven-off rest and any reduction to 380 g water separate.
 
 ### LP-20 — Compare whole-wheat flours
 
-**Deferred December 22.** Run the preheated Golden Wheat trial first. Justin ordered [Cairnspring Organic Whole Grain Expresso](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour), the unsifted hard red spring flour. He also wants to try [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) hard red wheat flour if available as 100% whole grain. This compares different flours, separate from the same-flour lot check in LP-16.
+**Second loaf, December 23 decision.** Repeat LP-19 exactly with Cairnspring. Change only the flour. Use the same Lodge pans and match the overnight proof duration. Justin ordered [Cairnspring Organic Whole Grain Expresso](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour), the unsifted hard red spring flour. He also wants to try [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) hard red wheat flour if available as 100% whole grain. This compares different flours, separate from the same-flour lot check in LP-16.
 
 Match the Cairnspring schedule to a completed Golden Wheat bake. At the same cooling time, compare how tacky each cut face feels and how much crumb collects on the same clean knife after one slice. Hold water, levain, handling, fermentation and baking constant for the first comparison. Record the levain flour, dough feel, height, crumb, tackiness, knife residue, side crust and flavor. Note any water adjustments as separate trials.
 
 ### LP-21 — Hotter, shorter bake
 
-**Next loaf, revised December 23, 2026.** Justin moved this trial ahead of the cold-start 40/80 loaf and the Cairnspring comparison. Keep Golden Wheat, 400 g main water, the 8-hour rise at 78°F and the overnight proof for comparison. Save skipping the cold proof for a separate trial.
+**Deferred December 23, 2026.** Finish the matched 40/80 flour comparison before considering this trial. If selected, compare against the Cairnspring loaf from LP-20. Keep Cairnspring, 400 g main water, the 8-hour rise at 78°F and the overnight proof for comparison. Save skipping the cold proof for a separate trial.
 
 **Equipment.** Justin identified the liner as King Arthur. On December 22 the Specs tab for [King Arthur Loaf Pan Lifters #212416](https://shop.kingarthurbaking.com/items/loaf-pan-lifters-set-of-2) listed 500°F. This supersedes the earlier 465°F figure if that is the model in use. Justin wants to keep his Wrbin parchment over the silicone to avoid greasing and cleanup. He chose a 475°F oven temperature for the covered phase. That exceeds the [Wrbin liner’s listed 450°F maximum](https://www.wantitall.co.za/Wrbin-100-Pcs-Loaf-Pan-Liners-NonStick-Bread-Pan-Liners-ap-B0GX8G4VCZ.html) by 25°F. The rating remains 450°F. [King Arthur](https://www.kingarthurbaking.com/recipes/do-nothing-sourdough-bread-recipe) flags charring at exposed edges above 450°F. Keep paper clear of heating elements and use the silicone handles to support the hot loaf. Record any edge damage. The recipe calls for parchment rated to at least 475°F. The preferred Wrbin paper falls outside that rating.
 
