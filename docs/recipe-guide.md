@@ -291,10 +291,19 @@ the extra rack time helps with tackiness. Keep the other steps unchanged.
 ### Loaf pan timing — December 22, 2026
 
 The [December 22 loaf](sourdough/bakes/2026-12-22.md) went slack and spread
-when it came out of the pan at 30 minutes. For the next loaf, keep it
+when it came out of the pan at 30 minutes. The initial plan was to keep it
 covered in the pan for **40 minutes at 440°F** including warm-up, then
 bake it out of the pan for **80 minutes at 340°F**. Keep the two-hour
 total and brush with oil immediately after removal.
+
+### Loaf pan timing — December 24, 2026
+
+On December 23 Justin set aside the 40/80 plan. For the [next loaf](sourdough/experiments.md#lp-21--hotter-shorter-bake),
+fully preheat the empty oven to 475°F (490°F dial). Bake 30 minutes covered
+and check the center once, aiming for above 185°F. Proceed to 45 minutes
+uncovered at 325°F (340°F dial) regardless of that first reading. Check for
+208°F in the center at removal, then oil and cool. Use both temperatures
+and the result to adjust the next bake, even if the flour changes.
 
 ## Autolyse water
 

@@ -112,9 +112,9 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin confirmed the 30/90 split on December 23. Use [40/80](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) first to give the loaf ten more minutes of support.
+The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin confirmed the 30/90 split on December 23. If returning to a cold start, use [40/80](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) first to give the loaf ten more minutes of support.
 
-**Next two loaves, revised December 23.** Bake the last King Arthur Golden Wheat loaf first. Repeat with [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours), changing only the flour. For both, start cold and bake 40 minutes covered at a 440°F dial setting including warm-up, then 80 minutes out of the pan on the rack at a 340°F dial setting. Oil immediately. Compare shape at transfer, cooled crumb tackiness and knife residue. Save the [preheated 30/45 trial](experiments.md#lp-21--hotter-shorter-bake) for later with Cairnspring.
+**Next loaf, December 24.** Use Golden Wheat for the [preheated trial](experiments.md#lp-21--hotter-shorter-bake). Fully preheat the empty oven to 475°F (490°F dial). Bake 30 minutes covered, then 45 minutes uncovered on the rack at 325°F (340°F dial). Record the center temperature at the switch (above 185°F) and at removal (208°F). Keep the times fixed for this loaf. Use both readings, shape, crust and cooled crumb to adjust the next bake. Record the [Cairnspring switch](experiments.md#lp-20--compare-whole-wheat-flours) when it happens. No matched repeat is planned.
 
 ## Documentation rules
 
