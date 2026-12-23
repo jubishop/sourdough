@@ -33,6 +33,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. 40/80 deferred in favor of LP-21. |
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Deferred until after LP-21. Compare matched bakes. |
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Next loaf. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), probe the center, then 30 minutes uncovered at 375°F (390°F dial). |
+| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/30 bake first. |
 
 ### LP-1 — No scoring
 
@@ -221,9 +222,15 @@ Match the Cairnspring schedule to a completed Golden Wheat bake. At the same coo
 3. Turn the dial to **390°F (375°F target)**. Lift with the silicone handles. Leave only parchment beneath the loaf. Bake **30 minutes uncovered** directly on the rack, starting on return to the oven. If the sides bow as on December 22, keep the loaf supported in the uncovered pan until stable and count those minutes toward the same 30. Record any such time.
 4. Remove immediately, peel off the paper, brush the warm crust with olive oil and cool on a wire rack for at least three hours, until fully cool. No oven-off rest.
 
-**Possible follow-up.** Justin raised a thin aluminum pan to reduce the time spent heating the iron. Keep the Lodge for this trial. A separate pan comparison would need similar loaf dimensions and a suitable lightweight cover. Faster pan heating alone does not establish faster heating at the center.
-
 **Interpretation.** Justin suspects that lowering the heat too early slows the center’s passage through roughly 150–175°F, potentially allowing more [starch breakdown by wheat alpha-amylase](https://doi.org/10.1111/1541-4337.13147). A single reading locates the center at 30 minutes. Measuring time in that interval would require tracking both crossings. After the usual oiling and full cooling, compare tackiness, residue on the same clean knife after one center slice, oven spring and side browning. Improvement alone cannot identify the cause.
+
+### LP-22 — Matching aluminum loaf pans
+
+**Deferred December 22, 2026.** First evaluate the [Lodge bake in a fully preheated oven](#lp-21--hotter-shorter-bake). Revisit the pan choice after checking the cooled crumb and side crust. No purchase or bake date is planned.
+
+If a comparison is worthwhile, try two matching lightweight, uncoated aluminum loaf pans rated for the covered bake. Aim for the Lodge’s interior dimensions and six-cup capacity. Invert the second pan as a lid. Check that the rigid, flat rims sit together without rocking and leave room for oven spring. Justin is concerned that disposable foil rims would flex and let too much steam escape.
+
+Repeat the Lodge 30/30 schedule with the same dough, proof, lining and cooling time. Compare center temperature at 30 minutes, loaf shape, side browning, cooled tackiness and knife residue. A lighter pan may warm up sooner. To tell whether the center actually passes through 150–175°F faster, time both crossings in both loaves.
 
 ### LP-12 — Preheated oven instead of cold start
 
