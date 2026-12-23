@@ -31,7 +31,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
 | LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Use 40/80 first if returning to a cold start. |
-| LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Log the switch to Cairnspring as it happens. No matched flour trial is planned. |
+| LP-20 | [Flour choice](#lp-20--compare-whole-wheat-flours) | Cairnspring Organic Whole Grain Expresso becomes the regular flour after December 24. Kirsop Farm is a later option. |
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | December 24. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), then 45 minutes uncovered at 325°F (340°F dial). Check the center at the switch (above 185°F) and finish (208°F). |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
@@ -195,7 +195,7 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 **[December 22 result](bakes/2026-12-22.md).** On December 23 Justin confirmed the 30/90 split. The loaf went slack and spread when removed from the pan after 30 minutes. Justin liked the crumb’s appearance but reported tackiness to the touch and small pieces peeling onto the knife.
 
-**First bake if returning to a cold start, confirmed December 23.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Keep Golden Wheat and 400 g dough water. Skip the oven-off hold.
+**First bake if returning to a cold start, confirmed December 23.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Use the current flour and 400 g dough water. Skip the oven-off hold.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **40 minutes covered at 425°F (440°F dial)**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **80 minutes uncovered at 325°F (340°F dial)** on the oven rack.
@@ -206,9 +206,13 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-20 — Compare whole-wheat flours
 
-**December 23 decision.** Record which flour goes into each bake and adjust the schedule as needed, even when changing flour. The switch is incidental. Justin ordered [Cairnspring Organic Whole Grain Expresso](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour), the unsifted hard red spring flour. He also wants to try [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) hard red wheat flour if available as 100% whole grain. This compares different flours, separate from the same-flour lot check in LP-16.
+**Decision, December 23.** December 24 is the last King Arthur Golden Wheat loaf. After that, use [Cairnspring Mills Organic Whole Grain Expresso Bread Flour](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour) as the default. Justin wants to make this flour work even if the first loaf needs adjustment. Keep recording the flour and adjusting the bake from the two temperature readings and the cooled crumb. Skip the matched comparison and do not switch back to King Arthur. When both timing and flour change, the result cannot isolate the effect of flour.
 
-Record the flour, bake settings and results together. If both flour and timing change, the result cannot isolate the effect of flour.
+**Why this flour.** Justin values regional milling, organic grain and keeping the whole berry. Cairnspring describes its Organic Whole Grain Expresso as unsifted, stone-milled hard red spring wheat, grown primarily in the Columbia Basin. The bran, germ and endosperm all remain. Choose the bag labeled **Whole Grain**. Maurizio Leo used this exact flour in [The Perfect Loaf’s 100% whole wheat sourdough](https://www.theperfectloaf.com/100-whole-wheat-sourdough/). That example supports trying it without assuming the same crumb in a pan loaf.
+
+**Milling and health.** Unsifted describes what stays in the flour. It does not specify particle size. [Golden Wheat](https://www.kingarthurbaking.com/learn/guides/golden-whole-wheat-flour) is also whole grain. [Cairnspring’s FAQ](https://cairnspring.com/pages/faq) discusses slower digestion. A [small study in type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/31744812/) found a lower glucose response with larger grain pieces in bread. A [trial comparing coarse and fine wholegrain flours](https://pubmed.ncbi.nlm.nih.gov/34444739/) found no significant difference in glucose or insulin response. Neither establishes a health advantage for this bag over Golden Wheat.
+
+**Optional local flour.** [Kirsop Farm](https://www.kirsopfarm.com/whole-and-milled-grains) lists the [West Seattle Farmers Market](https://www.kirsopfarm.com/farmers-markets) on Sundays, 10 am to 2 pm year-round. Ask whether the hard red wheat flour is available that day and whether it is 100% whole grain before trying it.
 
 ### LP-21 — Hotter, shorter bake
 
