@@ -221,7 +221,7 @@ Match the Cairnspring schedule to a completed Golden Wheat bake. At the same coo
 1. Fully preheat the empty oven to **475°F (490°F dial)**. Leave both Lodge pans out. Keep the filled pan covered on the counter during preheating, about 30–45 minutes. Record the wait and any added rise. This rest cannot guarantee against thermal shock.
 2. Remove the wrap, score lengthwise and cover with the inverted pan. Bake **30 minutes covered** starting at loading. At the changeover, take **one center temperature reading** and record it along with spring and side stability. The 185°F benchmark guides the next loaf. Even if the center is cooler, proceed immediately to the uncovered stage. Avoid repeated checks and extra trips out of the oven.
 3. Turn the dial to **340°F (325°F target)**. Lift with the silicone handles and leave only parchment beneath the loaf. Bake **45 minutes uncovered** directly on the rack, starting on return to the oven. If the sides bow, support the loaf in the uncovered pan until stable and count that time toward the 45 minutes. Record any support time.
-4. Remove immediately, peel off the paper, brush the warm crust with olive oil and cool on a wire rack for at least three hours, until fully cool. No oven-off rest.
+4. After 45 minutes uncovered, remove the loaf and **check and record the center temperature again, aiming for 208°F**. Peel off the paper, brush the warm crust with olive oil immediately and cool on a wire rack for at least three hours, until fully cool. No oven-off rest.
 
 **Next decision.** If the center was below 185°F at 30 minutes, try a longer covered stage on the next loaf. Keep this trial at 30/45 regardless of the reading.
 
