@@ -31,7 +31,16 @@ This file preserves the undated background, historical recipe snapshots, and reu
 
 ## Future bake entry template
 
-### YYYY-MM-DD — Loaf N
+Start each dated file with this frontmatter and title, then the fields below:
+
+```markdown
+---
+status: current
+---
+
+# Month D, YYYY — Main result
+```
+
 - Goal / single changed variable:
 - Flour / water / levain / salt; any extra water from handling:
 - Bulk target and actual final volume at glass; time and proof-box temperature:
