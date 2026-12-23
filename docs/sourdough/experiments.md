@@ -34,6 +34,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-20 | [Compare whole-wheat flours](#lp-20--compare-whole-wheat-flours) | Deferred until after LP-21. Compare matched bakes. |
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Next loaf. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), probe the center, then 30 minutes uncovered at 375°F (390°F dial). |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/30 bake first. |
+| LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
 
 ### LP-1 — No scoring
 
@@ -231,6 +232,16 @@ Match the Cairnspring schedule to a completed Golden Wheat bake. At the same coo
 If a comparison is worthwhile, try two matching lightweight, uncoated aluminum loaf pans rated for the covered bake. Aim for the Lodge’s interior dimensions and six-cup capacity. Invert the second pan as a lid. Check that the rigid, flat rims sit together without rocking and leave room for oven spring. Justin is concerned that disposable foil rims would flex and let too much steam escape.
 
 Repeat the Lodge 30/30 schedule with the same dough, proof, lining and cooling time. Compare center temperature at 30 minutes, loaf shape, side browning, cooled tackiness and knife residue. A lighter pan may warm up sooner. To tell whether the center actually passes through 150–175°F faster, time both crossings in both loaves.
+
+### LP-23 — Transfer to a preheated Lodge pan
+
+**Proposed December 22, 2026.** Keep [LP-21](#lp-21--hotter-shorter-bake) first. Justin wants to see whether the cold-proofed dough can move intact into a hot pan. The two matching Lodge pans can swap roles. No extra pan is needed.
+
+**Check the lift first.** With both pans cool, rehearse the transfer with the silicone lifter, parchment and a flexible bag of about 1 kg of rice. Check grip with dry oven mitts and look for sagging or pinched sides. This tests the support only. The dough may behave differently.
+
+**Possible bake.** Preheat the empty second pan with the oven. Keep the filled pan covered on the counter for the same interval as LP-21. Use liners rated for the bake and keep the outside of the lifter dry. Set the hot pan on a dry heatproof surface beside the filled pan. Remove the wrap. Grip the silicone tabs evenly and lift the dough and both liners together, just high enough to clear the rims. Lower straight down without reshaping. Score after the move. Use the emptied, dry, tempered pan as the inverted lid. Avoid putting refrigerator-cold iron on hot iron.
+
+Compare the loaf’s height and shape immediately before and after transfer, before scoring. Hold the formula, proof and 30/30 schedule steady. Compare the 30-minute center reading, oven spring, side and bottom browning, cooled tackiness and knife residue with LP-21. Record any deformation since the transfer itself can affect spring. [Lodge describes sling transfers](https://www.lodgecastiron.com/blogs/story/tips-for-making-bread-cast-iron), but this exact two-pan setup is untested.
 
 ### LP-12 — Preheated oven instead of cold start
 
