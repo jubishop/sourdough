@@ -39,7 +39,7 @@ const steps: RecipeStep[] = [
     icon: Snowflake,
     title: 'Cold-proof overnight',
     body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
-    cue: 'Leave out the 450°F perforated liners and the usual 450°F parchment. Use only materials rated for at least 475°F.',
+    cue: 'Use parchment rated for at least 475°F. Leave out the usual 450°F paper and both perforated liners.',
   },
   {
     id: 'preheat',
@@ -58,10 +58,11 @@ const steps: RecipeStep[] = [
     title: 'Score and load the loaf',
     body: 'When the Dutch oven is fully preheated and the cold proof is complete, take the loaf from the refrigerator.',
     details: [
-      'Center one round King Arthur silicone liner on the King Arthur round loaf lifter. If using parchment, lay a sheet rated for at least 475°F on the liner.',
-      'Invert the banneton onto the center of the prepared liner. Gently lift off the banneton so the smooth side of the loaf faces up.',
+      'Center one round King Arthur silicone liner on the King Arthur round loaf lifter.',
+      'Lay a sheet of parchment paper rated for at least 475°F over the banneton. Hold it in place and invert the banneton onto the counter. Lift off the banneton so the smooth side of the loaf faces up.',
+      'Lift the loaf by the parchment and center it on the round silicone liner. Leave the parchment directly under the dough throughout the bake.',
       'Score a big X in the smooth top with two diagonal cuts that cross in the center. Start and end each cut about 1 inch from the edge of the dough. Hold the blade straight down and cut ½ inch deep.',
-      'Remove the hot Dutch oven. Use the lifter handles to lower the loaf onto the foil pad in the shallow half. Leave the lifter and round liner under the loaf. Cover with the deep half.',
+      'Remove the hot Dutch oven. Use the lifter handles to lower the loaf onto the foil pad in the shallow half. Keep the lifter, round liner and parchment under the loaf. Cover with the deep half.',
     ],
     cue: 'The Dutch oven and lid are extremely hot. Use dry oven mitts and keep your hands clear of the iron.',
   },
