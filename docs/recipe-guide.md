@@ -20,8 +20,7 @@ current best judgment of exactly what to do. State the selected quantities,
 temperatures, and durations directly. Avoid optional alternatives or loose
 "baseline" wording when a fixed instruction is practical.
 
-Retain condition-based decisions where needed, such as starter readiness
-and bulk fermentation. Give a specific cue and action for each exception.
+Retain condition-based decisions where needed, such as starter readiness. Give a specific cue and action for each exception.
 
 The starter-build amount is also intentionally flexible so the user can
 adjust its readiness to their schedule. See [Starter build timing](#starter-build-timing).
@@ -33,6 +32,21 @@ the instructions to follow.
 Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
+
+## Dutch oven preparation — December 23, 2026
+
+Use Cairnspring Organic Whole Grain Expresso for the starter build and
+the dough. Keep the loaf-pan quantities, including 400 g dough water, and
+the same mixing and folds. After the last fold, cover the glass bowl and
+give it eight hours at 78°F in the proofing box. This supersedes the separate
+oiled container, the variable rise and the one-liter measurement. Shape on
+the counter, put the loaf seam up in the banneton, seal it in a bag and
+refrigerate immediately for 8–16 hours at about 38°F.
+
+The checklist keeps the earlier baking steps for reference. Review the
+[proposed bake](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
+before choosing the lining, temperatures and times. The Christmas Eve
+loaf-pan recipe still uses Golden Wheat.
 
 ## Loaf pan path
 
@@ -304,8 +318,7 @@ cold oven is switched on at 440°F on the dial (425°F target). Remove both
 pans and the silicone. Bake uncovered on the rack for 80 minutes at 340°F
 on the dial (325°F target). Oil immediately and cool for at least three
 hours. Skip the oven-off rest. The [Dutch oven proposal](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
-is saved for review when Cairnspring arrives. The live Dutch oven recipe
-has not changed.
+keeps baking decisions separate from the updated dough preparation.
 
 ## Autolyse water
 

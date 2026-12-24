@@ -35,7 +35,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Proposed for the first Cairnspring loaf. Review before updating the live Dutch oven recipe. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Preparation is live through the cold proof. Lining, temperatures and bake times remain open. |
 
 ### LP-1 — No scoring
 
@@ -252,9 +252,9 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**Proposal for the first Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Revisit this plan before updating the outdated Dutch oven checklist. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
+**First Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. The live Dutch oven checklist now covers the dough through the overnight proof. Its older baking steps remain for reference until the lining, temperatures and times are decided. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
-**Day one.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). Follow the loaf-pan formula with 400 g dough water and the same mixing and folds. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
+**Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). Follow the loaf-pan formula with 400 g dough water and the same mixing and folds. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
 **Bottom protection to revisit.** The two King Arthur pieces alone previously left the base too dark. Justin reports that the lifter and solid round liner are rated to 500°F. The two perforated liners sandwiched between them are rated to 450°F. Leave those out at 475°F, even if added only at loading. Use parchment rated for at least 475°F in place of the usual 450°F paper.
 

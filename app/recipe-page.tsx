@@ -152,7 +152,7 @@ export function RecipePage() {
       <section id="top" className="recipe-intro shell">
         <div className="recipe-intro-main">
           <div className="recipe-intro-copy">
-            <p className="eyebrow version-eyebrow"><span /> {nextLoaf ? 'Next loaf' : comparing ? 'Experiment · the next loaf' : 'Baseline · tested best'}</p>
+            <p className="eyebrow version-eyebrow"><span /> {nextLoaf ? 'Next loaf' : comparing ? 'Experiment · the next loaf' : method === 'dutch-oven' ? 'Dutch oven' : 'Baseline · tested best'}</p>
             <h1 className="font-display">Whole-wheat sourdough</h1>
             <fieldset className="version-switch method-switch" data-method={method}>
               <legend className="sr-only">Baking path</legend>
@@ -167,7 +167,9 @@ export function RecipePage() {
                 ? 'Follow this checklist for your next loaf pan bake.'
                 : comparing
                   ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
-                  : `The tested ${path.name} recipe: the best loaf so far.`}
+                  : method === 'dutch-oven'
+                    ? 'Follow the Cairnspring dough steps through the cold proof. The baking steps still show the previous method.'
+                    : `The tested ${path.name} recipe: the best loaf so far.`}
             </p>
           </div>
           <a className="primary-link" href="#workflow">Open checklist <ChevronRight /></a>

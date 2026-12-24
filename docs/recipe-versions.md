@@ -5,7 +5,7 @@ status: current
 # Baking paths and recipe versions
 
 The site holds two baking paths, Dutch oven and loaf pan, which share the
-starter build, mixing apart from its dough water, stretch and fold, and the
+starter and mixing methods, stretch and fold, and the
 mother-starter refresh. Each path
 holds two complete recipes. The baseline is the tested recipe. The experiment
 is what the owner is trying on the next loaf, and the site highlights every
@@ -61,14 +61,20 @@ label the loaf pan checklist “Next loaf”. Justin changes the recipe with
 each bake and wants to save comparisons for when he has a reliable favorite.
 The dated bake records distinguish planned settings from results.
 
+On 2026-12-23 Justin updated Dutch oven preparation through the cold proof.
+Both paths use 400 g dough water. The starter build and mix use Cairnspring
+Organic Whole Grain Expresso for the Dutch oven and Golden Wheat for the
+Christmas Eve loaf pan. Keep the flour choice specific to each path. The
+Dutch oven baking steps remain from the previous method pending review.
+
 ## Choose which recipe to change
 
 First choose the path:
 
-- **Shared steps:** the starter build, mixing except its dough water,
+- **Shared steps:** the starter and mixing methods except flour and dough water,
   stretch and fold except its closing transfer, and the mother-starter
   refresh change both paths at once.
-- **Steps with a counterpart in both paths:** such as the dough water, the
+- **Steps with a counterpart in both paths:** such as flour, dough water, the
   cold proof,
   the bakes, the olive-oil brush, and the cooling rest. If
   the owner's instruction does not name a path, ask: Dutch oven, loaf pan, or

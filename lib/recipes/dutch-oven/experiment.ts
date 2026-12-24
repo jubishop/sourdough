@@ -3,29 +3,31 @@
 // experiment changes.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
+import { buildStarter, mixDough, motherRefresh, stretchAndFold } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
+const flour = 'Cairnspring Organic Whole Grain Expresso Bread Flour';
+
 const steps: RecipeStep[] = [
-  wakeStarter,
-  mixDough(420),
-  stretchAndFold('Before transferring the dough, spread a thin, even film of olive oil over the entire bottom and sides of your 2-quart proofing container. Leave no bare spots or pools of oil. After the last session, gently transfer the dough to the oiled container and cover it.'),
+  buildStarter(flour),
+  mixDough(400, flour),
+  stretchAndFold('After the last fold, leave the dough in the same glass bowl and cover it.'),
   {
     id: 'bulk',
     phase: 'Bulk fermentation',
-    time: '~4–8 hr total',
+    time: '8 hr at 78°F',
     icon: FlaskConical,
-    title: 'Aim for exactly 1 L at the glass edge',
-    body: 'Place the covered proofing container inside the proofing box set anywhere from 72°F to 78°F, depending on how soon you want bulk fermentation to finish; warmer finishes sooner. Leave the dough undisturbed. Aim for exactly 1 L where the dough meets the glass. Fermentation will make the center noticeably higher.',
+    title: 'Rise for 8 hours at 78°F',
+    body: 'Put the covered glass bowl in the proofing box at 78°F. Start an 8-hour timer when the bowl goes in. Leave the dough undisturbed until the timer ends, then shape it.',
   },
   {
     id: 'shape',
     phase: 'Day 1',
-    time: 'After bulk',
+    time: 'After 8 hours',
     icon: Circle,
     title: 'Shape and place in the banneton',
     details: [
-      'Gently tilt the proofing container and let gravity ease the dough onto a clean, dry counter. Use a bench scraper to release any sticking dough, disturbing it as little as possible.',
+      'Take the bowl out of the proofing box. Tilt it gently and ease the dough onto a clean, dry counter. Use a bowl scraper to release any dough clinging to the glass.',
       'Shape the dough. Then lift the loaf with both hands into your cotton banneton with the smooth side down and the seam side up.',
       'Place the entire banneton inside a large Ziploc bag and seal it closed to keep the moisture in.',
     ],
@@ -36,7 +38,8 @@ const steps: RecipeStep[] = [
     time: '8–16 hr at ~38°F',
     icon: Snowflake,
     title: 'Cold-proof overnight',
-    body: 'Keep the bag sealed and refrigerate immediately for 8–16 hours. Bake directly from the refrigerator.',
+    body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
+    cue: 'The steps below show the previous bake. Confirm the lining, temperatures and times before preheating for the Cairnspring loaf.',
   },
   {
     id: 'preheat',
