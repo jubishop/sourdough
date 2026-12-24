@@ -30,12 +30,12 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-16 | Change flour lot | Lower priority if crumb remains sticky |
 | LP-17 | Leave loaf intact overnight | Separate cooling comparison |
 | LP-18 | [400 g water with the full rack finish](#lp-18--400-g-water-with-the-full-rack-finish) | [Tested Dec 19](bakes/2026-12-19.md). Less gummy, still tacky, very little sourness. |
-| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. Use 40/80 first if returning to a cold start. |
+| LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. December 24. Cold start, 40 minutes covered and 80 on the rack. |
 | LP-20 | [Flour choice](#lp-20--compare-whole-wheat-flours) | Cairnspring Organic Whole Grain Expresso becomes the regular flour after December 24. Kirsop Farm is a later option. |
-| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | December 24. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), then 45 minutes uncovered at 325°F (340°F dial). Check the center at the switch (above 185°F) and finish (208°F). |
+| LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Saved for later. Review the old Dutch oven recipe before using it. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Proposed for the first Cairnspring loaf. Review before updating the live Dutch oven recipe. |
 
 ### LP-1 — No scoring
 
@@ -145,7 +145,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 
 ### LP-10 — Residual-heat drying with oven switched off
 
-**Deferred December 22.** [LP-21](#lp-21--hotter-shorter-bake) takes priority. If testing the rest later, use a matched loaf for comparison. Repeat the same flour, formula, 8-hour rise, cold proof, 40 minutes covered at 440°F and 80 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as the comparison loaf. No weigh-ins.
+**Deferred.** Skip the oven-off rest for Christmas Eve. If testing the rest later, use a matched loaf for comparison. Repeat the same flour, formula, 8-hour rise, cold proof, 40 minutes covered at 440°F and 80 minutes at 340°F on the rack. When the timer ends, turn the oven off without opening the door. Leave the loaf on the rack for **30 minutes with the door closed**. Remove it, brush the warm crust with olive oil and cool for the same length of time as the comparison loaf. No weigh-ins.
 
 **December 19 decision.** Justin chose 30 minutes closed over the earlier ideas of 60 minutes closed or 20 minutes with the door ajar. He then separated the hold from the cooler rack bake to isolate what the extra half hour changes. Leave the loaf undisturbed until it comes out for good. Apply the oil only then.
 
@@ -196,7 +196,7 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 **[December 22 result](bakes/2026-12-22.md).** On December 23 Justin confirmed the 30/90 split. The loaf went slack and spread when removed from the pan after 30 minutes. Justin liked the crumb’s appearance but reported tackiness to the touch and small pieces peeling onto the knife.
 
-**First bake if returning to a cold start, confirmed December 23.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Use the current flour and 400 g dough water. Skip the oven-off hold.
+**December 24, last Golden Wheat loaf.** Shift 10 minutes from the rack to the covered pan. The December 22 split was 30/90, so 40/80 keeps the same two-hour total. The extra support gives the loaf more time to firm up before transfer and may prevent spreading. Use the current flour and 400 g dough water. Skip the oven-off hold.
 
 1. After the last fold and transfer, give the covered pan **exactly 8 hours at 78°F** in the proofing box. Cold-proof overnight as usual. Score lengthwise.
 2. Start cold. Bake **40 minutes covered at 425°F (440°F dial)**, including warm-up. Remove both pans, leave parchment only under the loaf and bake **80 minutes uncovered at 325°F (340°F dial)** on the oven rack.
@@ -217,7 +217,7 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-21 — Hotter, shorter bake
 
-**December 24 loaf, decided December 23, 2026.** The December 22 loaf was still very gummy after 90 minutes on the rack. Justin chose to try a fully preheated oven now and set aside the cold-start 40/80 plan. Keep Golden Wheat, 400 g main water, the 8-hour rise at 78°F and the overnight proof for comparison. Save skipping the cold proof for a separate trial.
+**Deferred December 23.** The [cold-start loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) comes first. Justin plans to explore the hot start with a [Dutch oven](#lp-24--preheated-dutch-oven-with-the-current-dough) when Cairnspring arrives. Preserve the following loaf-pan option for later with 400 g dough water, eight hours at 78°F and the overnight proof.
 
 **Equipment.** Justin identified the liner as King Arthur. On December 22 the Specs tab for [King Arthur Loaf Pan Lifters #212416](https://shop.kingarthurbaking.com/items/loaf-pan-lifters-set-of-2) listed 500°F. This supersedes the earlier 465°F figure if that is the model in use. Justin wants to keep his Wrbin parchment over the silicone to avoid greasing and cleanup. He chose a 475°F oven temperature for the covered phase. That exceeds the [Wrbin liner’s listed 450°F maximum](https://www.wantitall.co.za/Wrbin-100-Pcs-Loaf-Pan-Liners-NonStick-Bread-Pan-Liners-ap-B0GX8G4VCZ.html) by 25°F. The rating remains 450°F. [King Arthur](https://www.kingarthurbaking.com/recipes/do-nothing-sourdough-bread-recipe) flags charring at exposed edges above 450°F. Keep paper clear of heating elements and use the silicone handles to support the hot loaf. Record any edge damage. The recipe calls for parchment rated to at least 475°F. The preferred Wrbin paper falls outside that rating.
 
@@ -252,11 +252,22 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**Saved for later, December 23, 2026.** Keep [LP-21](#lp-21--hotter-shorter-bake) for December 24. Justin considers the existing Dutch oven recipe outdated. Review its shaping, transfer, liners, dial settings and bake times before reviving it. The old recipe is not the starting point for dough preparation.
+**Proposal for the first Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Revisit this plan before updating the outdated Dutch oven checklist. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
-Use the current loaf-pan dough and keep the previous day’s steps the same, including 400 g dough water, the folds, 8 hours at 78°F and the overnight cold proof. The proposed change is on bake day. Fully preheat the Dutch oven and lid to about 475°F and transfer the proofed dough into it. Decide how to support the dough during transfer before scheduling the bake.
+**Day one.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). Follow the loaf-pan formula with 400 g dough water and the same mixing and folds. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
-Does the center heat faster and the cooled crumb feel less gummy? Keep both center readings for comparison. A reading at 30 minutes alone cannot show how long the center spent in the range of interest. To measure that, record when the center crosses both ends of the same temperature range in each bake. Note spreading or changes in thickness that could affect heating.
+**Bottom protection to revisit.** The two King Arthur pieces alone previously left the base too dark. Justin reports that the lifter and solid round liner are rated to 500°F. The two perforated liners sandwiched between them are rated to 450°F. Leave those out at 475°F, even if added only at loading. Use parchment rated for at least 475°F in place of the usual 450°F paper.
+
+- Preferred idea to review: loosely crumple foil, shape a level disk about ¼ inch thick to fit the flat base of the shallow Lodge half and preheat it with the Dutch oven. At loading, set the round lifter and solid liner above the foil with the parchment and dough on top. Adjust foil thickness based on bottom color. [King Arthur’s foil method](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark) inspired this adaptation.
+- Other options include 500°F-rated replacement layers or a [baking sheet on the rack below the pot](https://www.theperfectloaf.com/how-to-bake-bread-in-a-dutch-oven/) to shield the base from radiant heat.
+
+**Proposed bake.** Fully preheat the Lodge Double Dutch Oven, both halves, to **475°F (490°F dial)**. Start here rather than testing 500°F immediately because the base already browns quickly. Load the scored loaf onto the shallow half and cover with the deep half.
+
+1. Bake **30 minutes covered at 475°F** from loading. Remove the cover and record the center once, aiming for **above 185°F**. Continue on schedule even if low.
+2. Turn down to **325°F (340°F dial)**. Leave the loaf on the shallow base for **45 minutes uncovered**. The low sides leave room for moisture to escape. Direct rack finishing remains an option if the bottom gets too dark.
+3. Check the center immediately at removal, aiming for **208°F**. Brush with olive oil and cool completely for at least three hours. Compare the bottom crust, loaf shape, tackiness, gummy chew and residue after one center slice.
+
+**Interpretation.** A single reading at 30 minutes cannot show how fast the center passed through the range of interest. Measuring that would require timing both crossings, for example 150°F and 185°F, in comparable loaves. The flour, shape and vessel all change here. A better crumb would be useful, but would not identify the cause.
 
 ### LP-12 — Preheated oven instead of cold start
 

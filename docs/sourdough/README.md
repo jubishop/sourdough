@@ -112,9 +112,11 @@ Combine [LP-14 and LP-15](experiments.md#follow-up-ideas-from-december-15) using
 
 [December 19 and both photos](bakes/2026-12-19.md) show good lift at 400 g water. Justin reported much less gumminess and very little sourness. Danielle still felt tackiness.
 
-The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin confirmed the 30/90 split on December 23. If returning to a cold start, use [40/80](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) first to give the loaf ten more minutes of support.
+The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan at 30 minutes. The crumb looked fairly even but felt tacky, and small pieces stuck to the knife. Justin confirmed the 30/90 split on December 23. On December 24 use [40/80](experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying) first to give the loaf ten more minutes of support.
 
-**Next loaf, December 24.** Use Golden Wheat for the [preheated trial](experiments.md#lp-21--hotter-shorter-bake). Fully preheat the empty oven to 475°F (490°F dial). Bake 30 minutes covered, then 45 minutes uncovered on the rack at 325°F (340°F dial). Record the center temperature at the switch (above 185°F) and at removal (208°F). Keep the times fixed for this loaf. Use both readings, shape, crust and cooled crumb to adjust the next bake. After this last Golden Wheat loaf, use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) as the regular flour. Tune the recipe around it as needed. Skip the matched repeat and leave Golden Wheat behind. Kirsop Farm at the West Seattle Farmers Market is a possible later trial.
+**Christmas Eve, December 24.** Finish King Arthur Golden Wheat in the Lodge loaf pan. Start cold with the dial at 440°F. Count 40 minutes covered from switch-on, then bake 80 minutes out of the pan on the rack at a 340°F dial setting. Oil immediately and cool completely for at least three hours. Look for less spreading at transfer and check the cooled crumb for tackiness.
+
+**After Christmas Eve.** Use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) going forward. The proposed first bake is a [fully preheated Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough). Review that recipe before changing the live Dutch oven instructions. Kirsop Farm at the West Seattle Farmers Market remains a later option.
 
 ## Documentation rules
 

@@ -298,12 +298,14 @@ total and brush with oil immediately after removal.
 
 ### Loaf pan timing — December 24, 2026
 
-On December 23 Justin set aside the 40/80 plan. For the [next loaf](sourdough/experiments.md#lp-21--hotter-shorter-bake),
-fully preheat the empty oven to 475°F (490°F dial). Bake 30 minutes covered
-and check the center once, aiming for above 185°F. Proceed to 45 minutes
-uncovered at 325°F (340°F dial) regardless of that first reading. Check for
-208°F in the center at removal, then oil and cool. Use both temperatures
-and the result to adjust the next bake, even if the flour changes.
+On December 23 Justin chose the [cold-start 40/80 bake](sourdough/experiments.md#lp-19--cooler-rack-bake-and-oven-off-drying)
+for the last Golden Wheat loaf. Start the 40-minute covered bake when the
+cold oven is switched on at 440°F on the dial (425°F target). Remove both
+pans and the silicone. Bake uncovered on the rack for 80 minutes at 340°F
+on the dial (325°F target). Oil immediately and cool for at least three
+hours. Skip the oven-off rest. The [Dutch oven proposal](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
+is saved for review when Cairnspring arrives. The live Dutch oven recipe
+has not changed.
 
 ## Autolyse water
 
