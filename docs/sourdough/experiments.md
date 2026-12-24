@@ -35,6 +35,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | December 24. Fully preheat the empty oven. Bake 30 minutes covered at 475°F (490°F dial), then 45 minutes uncovered at 325°F (340°F dial). Check the center at the switch (above 185°F) and finish (208°F). |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Saved for later. Review the old Dutch oven recipe before using it. |
 
 ### LP-1 — No scoring
 
@@ -248,6 +249,14 @@ Repeat the Lodge 30/45 schedule with the same dough, proof, lining and cooling t
 **Possible bake.** Preheat the empty second pan with the oven. Keep the filled pan covered on the counter for the same interval as LP-21. Use liners rated for the bake and keep the outside of the lifter dry. Set the hot pan on a dry heatproof surface beside the filled pan. Remove the wrap. Grip the silicone tabs evenly and lift the dough and both liners together, just high enough to clear the rims. Lower straight down without reshaping. Score after the move. Use the emptied, dry, tempered pan as the inverted lid. Avoid putting refrigerator-cold iron on hot iron.
 
 Compare the loaf’s height and shape immediately before and after transfer, before scoring. Hold the formula, proof and 30/45 schedule steady. Compare the 30-minute center reading, oven spring, side and bottom browning, cooled tackiness and knife residue with LP-21. Record any deformation since the transfer itself can affect spring. [Lodge describes sling transfers](https://www.lodgecastiron.com/blogs/story/tips-for-making-bread-cast-iron), but this exact two-pan setup is untested.
+
+### LP-24 — Preheated Dutch oven with the current dough
+
+**Saved for later, December 23, 2026.** Keep [LP-21](#lp-21--hotter-shorter-bake) for December 24. Justin considers the existing Dutch oven recipe outdated. Review its shaping, transfer, liners, dial settings and bake times before reviving it. The old recipe is not the starting point for dough preparation.
+
+Use the current loaf-pan dough and keep the previous day’s steps the same, including 400 g dough water, the folds, 8 hours at 78°F and the overnight cold proof. The proposed change is on bake day. Fully preheat the Dutch oven and lid to about 475°F and transfer the proofed dough into it. Decide how to support the dough during transfer before scheduling the bake.
+
+Does the center heat faster and the cooled crumb feel less gummy? Keep both center readings for comparison. A reading at 30 minutes alone cannot show how long the center spent in the range of interest. To measure that, record when the center crosses both ends of the same temperature range in each bake. Note spreading or changes in thickness that could affect heating.
 
 ### LP-12 — Preheated oven instead of cold start
 
