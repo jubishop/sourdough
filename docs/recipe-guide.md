@@ -43,10 +43,14 @@ oiled container, the variable rise and the one-liter measurement. Shape on
 the counter, put the loaf seam up in the banneton, seal it in a bag and
 refrigerate immediately for 8–16 hours at about 38°F.
 
-The checklist keeps the earlier baking steps for reference. Review the
-[proposed bake](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
-before choosing the lining, temperatures and times. The Christmas Eve
-loaf-pan recipe still uses Golden Wheat.
+On 2026-12-23 Justin chose five liners, from bottom to top, for the Dutch
+oven. Use the King Arthur round lifter, two perforated silicone liners and
+two plain King Arthur rounds. The parchment goes above all five. Set the
+uncovered finish to 340°F for the existing 60 minutes. Confirm the times and
+hotter settings before baking. The perforated liners and usual parchment
+are rated to 450°F, below the previous 475°F preheat and 465°F covered bake.
+The [hotter trial](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
+remains a separate proposal. The Christmas Eve loaf pan still uses Golden Wheat.
 
 ## Loaf pan path
 

@@ -168,7 +168,7 @@ export function RecipePage() {
                 : comparing
                   ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
                   : method === 'dutch-oven'
-                    ? 'Follow the Cairnspring dough steps through the cold proof. The baking steps still show the previous method.'
+                    ? 'Use five liners and finish uncovered at 340°F. Confirm the preheat, covered temperature and bake times before baking.'
                     : `The tested ${path.name} recipe: the best loaf so far.`}
             </p>
           </div>

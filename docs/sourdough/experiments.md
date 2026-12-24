@@ -252,16 +252,18 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**First Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. The live Dutch oven checklist now covers the dough through the overnight proof. Its older baking steps remain for reference until the lining, temperatures and times are decided. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
+**First Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. The live Dutch oven checklist now specifies five liners and **60 minutes uncovered at 340°F**. Only the uncovered temperature changed in the schedule. The preheat, covered temperature and bake times still need review. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
 **Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). Follow the loaf-pan formula with 400 g dough water and the same mixing and folds. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
-**Bottom protection to revisit.** The two King Arthur pieces alone previously left the base too dark. Justin reports that the lifter and solid round liner are rated to 500°F. The two perforated liners sandwiched between them are rated to 450°F. Leave those out at 475°F, even if added only at loading. Use parchment rated for at least 475°F in place of the usual 450°F paper.
+**Current stack, bottom to top.** One King Arthur round lifter, two perforated silicone liners and two plain King Arthur round liners make five in all. The parchment sits on top. The 450°F limit of the perforated pair rules out using this stack with the previous 475°F preheat and 465°F covered bake.
+
+**Alternatives for the hotter trial.** The two King Arthur pieces alone previously left the base too dark. Justin reports that the lifter and solid round liner are rated to 500°F. The two perforated liners sandwiched between them are rated to 450°F. Leave those out at 475°F, even if added only at loading. Use parchment rated for at least 475°F in place of the usual 450°F paper.
 
 - Preferred idea to review: loosely crumple foil, shape a level disk about ¼ inch thick to fit the flat base of the shallow Lodge half and preheat it with the Dutch oven. At loading, set the round lifter and solid liner above the foil with the parchment and dough on top. Adjust foil thickness based on bottom color. [King Arthur’s foil method](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark) inspired this adaptation.
 - Other options include 500°F-rated replacement layers or a [baking sheet on the rack below the pot](https://www.theperfectloaf.com/how-to-bake-bread-in-a-dutch-oven/) to shield the base from radiant heat.
 
-**Proposed bake.** Fully preheat the Lodge Double Dutch Oven, both halves, to **475°F (490°F dial)**. Start here rather than testing 500°F immediately because the base already browns quickly. Load the scored loaf onto the shallow half and cover with the deep half.
+**Separate proposal without the 450°F liners or paper.** Fully preheat the Lodge Double Dutch Oven, both halves, to **475°F (490°F dial)**. Start here rather than testing 500°F immediately because the base already browns quickly. Load the scored loaf onto the shallow half and cover with the deep half.
 
 1. Bake **30 minutes covered at 475°F** from loading. Remove the cover and record the center once, aiming for **above 185°F**. Continue on schedule even if low.
 2. Turn down to **325°F (340°F dial)**. Leave the loaf on the shallow base for **45 minutes uncovered**. The low sides leave room for moisture to escape. Direct rack finishing remains an option if the bottom gets too dark.

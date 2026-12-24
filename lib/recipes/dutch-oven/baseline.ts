@@ -1,4 +1,4 @@
-// Dutch oven preparation is current through the overnight proof.
+// Preheat, covered temperature and bake times remain provisional.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { buildStarter, mixDough, motherRefresh, stretchAndFold } from '../shared';
@@ -37,7 +37,7 @@ const steps: RecipeStep[] = [
     icon: Snowflake,
     title: 'Cold-proof overnight',
     body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
-    cue: 'The steps below show the previous bake. Confirm the lining, temperatures and times before preheating for the Cairnspring loaf.',
+    cue: 'Confirm the preheat and covered temperatures and both bake times before baking. The uncovered setting is 340°F.',
   },
   {
     id: 'preheat',
@@ -45,8 +45,8 @@ const steps: RecipeStep[] = [
     time: 'At least 60 min',
     icon: Flame,
     title: 'Preheat the Dutch oven',
-    body: 'Preheat the empty Dutch oven at 475°F for at least 60 minutes.',
-    cue: 'Keep the loaf refrigerated until the Dutch oven is ready.',
+    body: 'The previous method preheated the empty Dutch oven at 475°F for at least 60 minutes.',
+    cue: 'The perforated liners and usual parchment are rated to 450°F. Do not use them with the previous 475°F preheat and 465°F covered bake. Keep the loaf refrigerated while the pot heats.',
   },
   {
     id: 'load',
@@ -58,7 +58,7 @@ const steps: RecipeStep[] = [
     details: [
       'Center a sheet of parchment paper over the open banneton, hold it in place, and invert the banneton and parchment together onto the countertop.',
       'Gently lift off the banneton. The seam is now underneath, and the smooth side faces up.',
-      'Stack two perforated silicone liners centered on the King Arthur round loaf lifter, then center a plain, flat, circular King Arthur silicone liner on top of them. Lift the parchment with the loaf on it and set it down centered on the plain liner.',
+      'Stack five liners from bottom to top. Start with the King Arthur round loaf lifter, center two perforated silicone liners on it, then add two plain, round King Arthur silicone liners on top. Center the loaf on the top liner, keeping the parchment under the dough.',
       'Score a big X in the smooth top with two diagonal cuts that cross in the center. Start and end each cut about 1 inch from the edge of the dough. Hold the blade straight down and cut ½ inch deep.',
       'Remove the hot Dutch oven. Hold the lifter handles to lower the scored loaf into the empty Dutch oven, with the parchment and liners between the loaf and the lifter. Put the lid on. Leave the lifter, liners, and parchment under the loaf during the bake.',
     ],
@@ -69,16 +69,16 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min covered',
     icon: CookingPot,
-    title: 'Bake covered at 465°F',
-    body: 'Lower the oven to 465°F and bake with the lid on for 30 minutes. The covered bake traps steam so the loaf can expand.',
+    title: 'Previous covered bake at 465°F',
+    body: 'The previous bake ran for 30 minutes at 465°F with the lid on. This exceeds the 450°F rating of the perforated liners.',
   },
   {
     id: 'uncovered-bake',
     phase: 'Bake',
     time: '60 min uncovered',
     icon: Flame,
-    title: 'Finish uncovered at 315°F',
-    body: 'Remove the lid, lower the oven to 315°F, and bake for 60 minutes. The uncovered bake lets the crust dry and brown. Then remove the Dutch oven from the oven.',
+    title: 'Finish uncovered at 340°F',
+    body: 'Remove the lid, lower the oven to 340°F, and bake for 60 minutes. The uncovered bake lets the crust dry and brown. Then remove the Dutch oven from the oven.',
   },
   {
     id: 'cool',
