@@ -47,9 +47,8 @@ On 2026-12-23 Justin replaced the five-liner plan with a flattened ¼-inch
 pad of crumpled aluminum foil in the shallow half of the Dutch oven.
 Preheat both halves with the foil for at least an hour at 475°F (490°F dial).
 Place one solid King Arthur round liner on the King Arthur round lifter.
-Invert the loaf onto parchment rated for at least 475°F and set it on
-the liner. Keep the parchment under the dough throughout the bake.
-Omit both perforated liners and the usual 450°F paper.
+Turn the cold loaf out of the banneton directly onto the silicone.
+Omit the parchment and both perforated liners, all rated to 450°F.
 
 Keep the dial at 490°F through loading and the full 30-minute covered bake.
 Uncover and finish in the pot for 60 minutes at 325°F (340°F dial).

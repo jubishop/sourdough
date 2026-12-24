@@ -65,9 +65,9 @@ On 2026-12-23 Justin updated Dutch oven preparation through the cold proof.
 Both paths use 400 g dough water. The starter build and mix use Cairnspring
 Organic Whole Grain Expresso for the Dutch oven and Golden Wheat for the
 Christmas Eve loaf pan. Keep the flour choice specific to each path. The
-Dutch oven preheats with a crumpled foil pad. Load the round lifter,
-one solid King Arthur round liner, parchment rated for at least 475°F
-and the loaf, in that order. Keep the dial at 490°F through
+Dutch oven preheats with a crumpled foil pad. Place one solid King Arthur
+round liner on the lifter and turn the dough directly onto the silicone.
+Keep the dial at 490°F through
 preheating and 30 minutes covered, then set it to 340°F for 60 minutes
 uncovered.
 

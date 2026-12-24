@@ -116,7 +116,7 @@ The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan a
 
 **Christmas Eve, December 24.** Finish King Arthur Golden Wheat in the Lodge loaf pan. Start cold with the dial at 440°F. Count 40 minutes covered from switch-on, then bake 80 minutes out of the pan on the rack at a 340°F dial setting. Oil immediately and cool completely for at least three hours. Look for less spreading at transfer and check the cooled crumb for tackiness.
 
-**After Christmas Eve.** Use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) going forward. The proposed first bake is a [fully preheated Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough). Preheat the Dutch oven with a ¼-inch crumpled foil pad at 490°F on the dial. Set the round lifter and one solid King Arthur liner on the foil, with parchment rated for at least 475°F directly under the loaf. Hold 490°F on the dial for 30 minutes covered, then set it to 340°F for 60 minutes uncovered. Kirsop Farm at the West Seattle Farmers Market remains a later option.
+**After Christmas Eve.** Use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) going forward. The proposed first bake is a [fully preheated Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough). Preheat the Dutch oven with a ¼-inch crumpled foil pad at 490°F on the dial. Turn the loaf directly onto one solid King Arthur silicone liner on the round lifter. Lower it onto the foil pad. Hold 490°F on the dial for 30 minutes covered, then set it to 340°F for 60 minutes uncovered. Kirsop Farm at the West Seattle Farmers Market remains a later option.
 
 ## Documentation rules
 

@@ -39,7 +39,7 @@ const steps: RecipeStep[] = [
     icon: Snowflake,
     title: 'Cold-proof overnight',
     body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
-    cue: 'Use parchment rated for at least 475°F. Leave out the usual 450°F paper and both perforated liners.',
+    cue: 'Use only the King Arthur round lifter and one solid round silicone liner over the foil pad.',
   },
   {
     id: 'preheat',
@@ -59,10 +59,9 @@ const steps: RecipeStep[] = [
     body: 'When the Dutch oven is fully preheated and the cold proof is complete, take the loaf from the refrigerator.',
     details: [
       'Center one round King Arthur silicone liner on the King Arthur round loaf lifter.',
-      'Lay a sheet of parchment paper rated for at least 475°F over the banneton. Hold it in place and invert the banneton onto the counter. Lift off the banneton so the smooth side of the loaf faces up.',
-      'Lift the loaf by the parchment and center it on the round silicone liner. Leave the parchment directly under the dough throughout the bake.',
+      'Hold the banneton close to the liner and gently turn the cold loaf out directly onto the silicone. Lift off the banneton so the smooth side of the loaf faces up.',
       'Score a big X in the smooth top with two diagonal cuts that cross in the center. Start and end each cut about 1 inch from the edge of the dough. Hold the blade straight down and cut ½ inch deep.',
-      'Remove the hot Dutch oven. Use the lifter handles to lower the loaf onto the foil pad in the shallow half. Keep the lifter, round liner and parchment under the loaf. Cover with the deep half.',
+      'Remove the hot Dutch oven. Use the lifter handles to lower the loaf onto the foil pad in the shallow half. Leave the lifter and round liner under the loaf throughout the bake. Cover with the deep half.',
     ],
     cue: 'The Dutch oven and lid are extremely hot. Use dry oven mitts and keep your hands clear of the iron.',
   },
