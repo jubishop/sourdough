@@ -1,4 +1,4 @@
-// Preheat, covered temperature and bake times remain provisional.
+// Dutch oven temperatures include the dial settings for this oven.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { buildStarter, mixDough, motherRefresh, stretchAndFold } from '../shared';
@@ -37,16 +37,16 @@ const steps: RecipeStep[] = [
     icon: Snowflake,
     title: 'Cold-proof overnight',
     body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
-    cue: 'Confirm the preheat and covered temperatures and both bake times before baking. The uncovered setting is 340°F.',
+    cue: 'Keep all five liners and the parchment out of the Dutch oven during preheating.',
   },
   {
     id: 'preheat',
     phase: 'Day 2',
     time: 'At least 60 min',
     icon: Flame,
-    title: 'Preheat the Dutch oven',
-    body: 'The previous method preheated the empty Dutch oven at 475°F for at least 60 minutes.',
-    cue: 'The perforated liners and usual parchment are rated to 450°F. Do not use them with the previous 475°F preheat and 465°F covered bake. Keep the loaf refrigerated while the pot heats.',
+    title: 'Preheat to 475°F · dial 490°F',
+    body: 'Set the dial to **490°F** and preheat the empty Dutch oven and lid for at least 60 minutes. Then turn the dial down to **465°F** before loading. Keep the loaf in the fridge while the pot cools toward 450°F.',
+    cue: 'The cast iron stays hot after you turn down the dial. With the 450°F perforated liners and parchment, wait until you can verify that both the oven and the cooking surface are at or below 450°F. The dial alone cannot confirm this.',
   },
   {
     id: 'load',
@@ -54,7 +54,7 @@ const steps: RecipeStep[] = [
     time: 'After 8–16 hr',
     icon: CookingPot,
     title: 'Score and load the loaf',
-    body: 'When your chosen 8–16-hour cold proof is complete and the Dutch oven is fully preheated, take the loaf from the refrigerator.',
+    body: 'Once the cold proof is complete and the oven and pot are within the liner temperature limit, take the loaf from the refrigerator.',
     details: [
       'Center a sheet of parchment paper over the open banneton, hold it in place, and invert the banneton and parchment together onto the countertop.',
       'Gently lift off the banneton. The seam is now underneath, and the smooth side faces up.',
@@ -69,16 +69,16 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min covered',
     icon: CookingPot,
-    title: 'Previous covered bake at 465°F',
-    body: 'The previous bake ran for 30 minutes at 465°F with the lid on. This exceeds the 450°F rating of the perforated liners.',
+    title: 'Bake covered at 450°F · dial 465°F',
+    body: 'Leave the dial at **465°F** and bake with the lid on for **30 minutes** from loading.',
   },
   {
     id: 'uncovered-bake',
     phase: 'Bake',
     time: '60 min uncovered',
     icon: Flame,
-    title: 'Finish uncovered at 340°F',
-    body: 'Remove the lid, lower the oven to 340°F, and bake for 60 minutes. The uncovered bake lets the crust dry and brown. Then remove the Dutch oven from the oven.',
+    title: 'Finish uncovered at 325°F · dial 340°F',
+    body: 'Remove the lid and turn the dial down to **340°F**. Leave the loaf in the Dutch oven and bake uncovered for **60 minutes**. Then take the Dutch oven out.',
   },
   {
     id: 'cool',

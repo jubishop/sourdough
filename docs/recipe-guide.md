@@ -45,10 +45,12 @@ refrigerate immediately for 8–16 hours at about 38°F.
 
 On 2026-12-23 Justin chose five liners, from bottom to top, for the Dutch
 oven. Use the King Arthur round lifter, two perforated silicone liners and
-two plain King Arthur rounds. The parchment goes above all five. Set the
-uncovered finish to 340°F for the existing 60 minutes. Confirm the times and
-hotter settings before baking. The perforated liners and usual parchment
-are rated to 450°F, below the previous 475°F preheat and 465°F covered bake.
+two plain King Arthur rounds. The parchment goes above all five. Preheat the
+empty pot and lid for at least an hour at 475°F (490°F dial). Turn down to
+465°F on the dial (about 450°F) before loading. The perforated liners and
+usual parchment are rated to 450°F. Check that both oven and iron have
+cooled to that limit or below before loading. Bake covered for 30 minutes,
+then uncovered in the pot at 340°F on the dial (about 325°F) for 60 minutes.
 The [hotter trial](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough)
 remains a separate proposal. The Christmas Eve loaf pan still uses Golden Wheat.
 

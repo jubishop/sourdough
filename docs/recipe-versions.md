@@ -65,8 +65,9 @@ On 2026-12-23 Justin updated Dutch oven preparation through the cold proof.
 Both paths use 400 g dough water. The starter build and mix use Cairnspring
 Organic Whole Grain Expresso for the Dutch oven and Golden Wheat for the
 Christmas Eve loaf pan. Keep the flour choice specific to each path. The
-Dutch oven now uses five liners and a 340°F uncovered finish. The preheat,
-covered temperature and bake times still need review.
+Dutch oven uses five liners. Set the dial to 490°F for the empty preheat,
+465°F before loading and 340°F for the uncovered finish. Observe the
+450°F limit for the perforated liners and parchment.
 
 ## Choose which recipe to change
 

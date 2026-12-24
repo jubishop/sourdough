@@ -168,7 +168,7 @@ export function RecipePage() {
                 : comparing
                   ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
                   : method === 'dutch-oven'
-                    ? 'Use five liners and finish uncovered at 340°F. Confirm the preheat, covered temperature and bake times before baking.'
+                    ? 'Preheat at 490°F on the dial. Turn down to 465°F before loading, then finish uncovered at 340°F.'
                     : `The tested ${path.name} recipe: the best loaf so far.`}
             </p>
           </div>
