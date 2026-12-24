@@ -45,12 +45,12 @@ refrigerate immediately for 8–16 hours at about 38°F.
 
 On 2026-12-23 Justin replaced the five-liner plan with a flattened ¼-inch
 pad of crumpled aluminum foil in the shallow half of the Dutch oven.
-Preheat both halves with the foil for at least an hour at 475°F (490°F dial).
+Preheat both halves with the foil for at least an hour at about 485°F (500°F dial).
 Place one solid King Arthur round liner on the King Arthur round lifter.
 Turn the cold loaf out of the banneton directly onto the silicone.
 Omit the parchment and both perforated liners, all rated to 450°F.
 
-Keep the dial at 490°F through loading and the full 30-minute covered bake.
+Keep the dial at 500°F through loading and the full 30-minute covered bake.
 Uncover and finish in the pot for 60 minutes at 325°F (340°F dial).
 See [the Dutch oven trial](sourdough/experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough).
 The Christmas Eve loaf pan still uses Golden Wheat.

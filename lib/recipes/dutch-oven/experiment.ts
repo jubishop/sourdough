@@ -46,9 +46,9 @@ const steps: RecipeStep[] = [
     phase: 'Day 2',
     time: 'At least 60 min',
     icon: Flame,
-    title: 'Preheat to 475°F · dial 490°F',
-    body: 'Loosely crumple aluminum foil and flatten it into a level disk about **¼ inch thick**. Fit it to the bottom of the shallow half of the Dutch oven. Set the dial to **490°F** and preheat both halves with the foil in place for at least 60 minutes.',
-    cue: 'Keep the silicone pieces out until loading. Leave the dial at 490°F through the entire covered bake.',
+    title: 'Preheat to 485°F · dial 500°F',
+    body: 'Loosely crumple aluminum foil and flatten it into a level disk about **¼ inch thick**. Fit it to the bottom of the shallow half of the Dutch oven. Set the dial to **500°F** and preheat both halves with the foil in place for at least 60 minutes.',
+    cue: 'Keep the silicone pieces out until loading. Leave the dial at 500°F through the entire covered bake. Check that the oven stays within the 500°F limit of both silicone pieces.',
   },
   {
     id: 'load',
@@ -70,8 +70,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '30 min covered',
     icon: CookingPot,
-    title: 'Bake covered at 475°F · dial 490°F',
-    body: 'Leave the dial at **490°F** and bake with the lid on for **30 minutes** from loading.',
+    title: 'Bake covered at 485°F · dial 500°F',
+    body: 'Leave the dial at **500°F** and bake with the lid on for **30 minutes** from loading.',
   },
   {
     id: 'uncovered-bake',

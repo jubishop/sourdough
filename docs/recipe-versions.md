@@ -67,8 +67,8 @@ Organic Whole Grain Expresso for the Dutch oven and Golden Wheat for the
 Christmas Eve loaf pan. Keep the flour choice specific to each path. The
 Dutch oven preheats with a crumpled foil pad. Place one solid King Arthur
 round liner on the lifter and turn the dough directly onto the silicone.
-Keep the dial at 490°F through
-preheating and 30 minutes covered, then set it to 340°F for 60 minutes
+Keep the dial at 500°F (about 485°F actual) through preheating and
+30 minutes covered, then set it to 340°F for 60 minutes
 uncovered.
 
 ## Choose which recipe to change
