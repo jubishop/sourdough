@@ -1,14 +1,15 @@
 ---
 name: oven-dial-offset
-description: The user's oven runs 15°F cooler than its dial; recipe oven temperatures are dial settings.
+description: The user's oven runs 15°F cooler than its dial; how to read recipe temperatures and convert outside ones.
 type: reference
 ---
 
 # Oven dial offset
 
-The user's oven runs 15°F cooler than its dial. Every oven temperature in
-the recipe is the dial setting, not the actual oven temperature. For
-example, a 415°F setting in the recipe means about 400°F in the oven.
+The user's oven runs about 15°F cooler than its dial. Recipe step titles give
+the actual temperature first, then the dial setting: "425°F · dial 440°F"
+means set 440°F to get about 425°F. Older unpaired oven temperatures in the
+recipe guide are dial settings.
 
 The user reported this offset on 2026-10-13. It supersedes the 25°F offset
 recorded on 2026-09-17 in the recipe guide's

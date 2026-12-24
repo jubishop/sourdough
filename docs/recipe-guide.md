@@ -1645,7 +1645,7 @@ They thought the silicone bread sling might provide enough protection for
 the bottom of the loaf. This temporarily superseded the foil instructions
 below until the 2026-09-17 restoration. The removal rationale and the saved
 method are recorded in the historical
-[bottom crust protection memory](../memory/bottom-crust-protection.md).
+[bottom crust protection memory](../memory/archive/bottom-crust-protection.md).
 
 On 2026-09-08, the user chose to place a pizza stone on the rack directly
 below the Dutch oven at the start of Step 9. Preheat both together and leave
