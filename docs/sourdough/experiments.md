@@ -35,7 +35,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Preparation is live through the cold proof. Lining, temperatures and bake times remain open. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Live Dutch oven option, deferred behind LP-20 and Maurizio’s method. |
 
 ### LP-1 — No scoring
 
@@ -207,6 +207,13 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 
 ### LP-20 — Compare whole-wheat flours
 
+**December 26, 2026.** For the first Cairnspring loaf use the loaf pan,
+500 g Expresso, 420 g water, 100 g of the usual liquid levain and 12 g salt.
+Keep the cold start and [40/80 bake](#lp-19--cooler-rack-bake-and-oven-off-drying).
+Both flour and hydration change, so judge the combination. Compare spread
+at pan removal and knife residue after cooling. Try [Maurizio’s method](#maurizio-leo-whole-wheat-reference-bake)
+next, ahead of the custom Dutch oven trial.
+
 **Decision, December 23.** December 24 is the last King Arthur Golden Wheat loaf. After that, use [Cairnspring Mills Organic Whole Grain Expresso Bread Flour](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour) as the default. Justin wants to make this flour work even if the first loaf needs adjustment. Keep recording the flour and adjusting the bake from the two temperature readings and the cooled crumb. Skip the matched comparison and do not switch back to King Arthur. When both timing and flour change, the result cannot isolate the effect of flour.
 
 **Why this flour.** Justin values regional milling, organic grain and keeping the whole berry. Cairnspring describes its Organic Whole Grain Expresso as unsifted, stone-milled hard red spring wheat, grown primarily in the Columbia Basin. The bran, germ and endosperm all remain. Choose the bag labeled **Whole Grain**. Maurizio Leo used this exact flour in [The Perfect Loaf’s 100% whole wheat sourdough](https://www.theperfectloaf.com/100-whole-wheat-sourdough/). That example supports trying it without assuming the same crumb in a pan loaf.
@@ -252,9 +259,9 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**First Cairnspring loaf, discussed December 23.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Preheat both halves of the Lodge Double Dutch Oven with the foil pad for at least 60 minutes at **about 485°F (500°F dial)**. Keep the dial at **500°F** while loading and for **30 minutes covered**. Finish in the shallow half for **60 minutes uncovered at 325°F (340°F dial)**. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
+**Original December 23 proposal, deferred December 26.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Preheat both halves of the Lodge Double Dutch Oven with the foil pad for at least 60 minutes at **about 485°F (500°F dial)**. Keep the dial at **500°F** while loading and for **30 minutes covered**. Finish in the shallow half for **60 minutes uncovered at 325°F (340°F dial)**. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
-**Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use the already-built **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
+**Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
 **Bottom protection.** Loosely crumple aluminum foil and flatten it into a level disk about ¼ inch thick to fit the shallow half. Preheat it with the pot. At loading, set the King Arthur round lifter on the foil with **one solid King Arthur round silicone liner** and the dough directly on the silicone. Cover with the deep half. Adjust foil thickness in future based on bottom color. [King Arthur’s foil method](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark) inspired this adaptation.
 
@@ -316,16 +323,16 @@ Compare top, side and bottom crust crunchiness, color and thickness separately; 
 | 12 | Levain quantity (50, 100, 150 g) | Full original below |
 | 13 | Salt quantity (10, 12, 14 g) | Full original below |
 | 14 | Bassinage at the SAME 81.8% hydration (reserve 20 g of existing water) | New independent controlled protocol below; not tested |
-| — | [Maurizio Leo whole wheat reference bake](#maurizio-leo-whole-wheat-reference-bake) | Proposed December 26, 2026 |
+| — | [Maurizio Leo whole wheat reference bake](#maurizio-leo-whole-wheat-reference-bake) | Next after LP-20, December 26 plan |
 | — | [Stiff levain at fixed dough hydration](#stiff-levain-at-fixed-dough-hydration) | Future comparison, added December 26, 2026 |
 | — | Scald 15–20% flour | New unnumbered proposal; not tested |
 
 ## Maurizio Leo whole wheat reference bake
 
-**December 26, 2026 — proposed for a later bake.** Try the complete
+**December 26, 2026 — next planned trial after the loaf pan.** Try the complete
 [Perfect Loaf method](https://www.theperfectloaf.com/100-whole-wheat-sourdough/)
 with Cairnspring Organic Whole Grain Expresso. Finish the current
-[420 g trial](#lp-24--preheated-dutch-oven-with-the-current-dough) separately.
+[420 g loaf pan trial](#lp-20--compare-whole-wheat-flours) separately.
 This tests whether the whole method produces a less tacky crumb. Keep the
 [levain-only comparison](#stiff-levain-at-fixed-dough-hydration) available
 to isolate that variable later.
@@ -374,7 +381,7 @@ exact half if needed. Published hydration is 90% with all the water.
 ## Stiff levain at fixed dough hydration
 
 **December 26, 2026 — future trial, unscheduled.** Justin already built the
-usual 100% hydration levain for the current Cairnspring Dutch oven loaf.
+usual 100% hydration levain for the current Cairnspring loaf pan bake.
 Keep that bake separate. The question for a later pair of loaves is whether
 a stiffer levain helps the dough hold its shape and reduces knife residue
 once the bread has cooled.

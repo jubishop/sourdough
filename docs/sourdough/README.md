@@ -118,6 +118,14 @@ The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan a
 
 **After Christmas Eve.** Use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) going forward. The proposed first bake is a [fully preheated Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough). Preheat the Dutch oven with a ¼-inch crumpled foil pad at 500°F on the dial (about 485°F actual). Turn the loaf directly onto one solid King Arthur silicone liner on the round lifter. Lower it onto the foil pad. Hold 500°F on the dial for 30 minutes covered, then set it to 340°F for 60 minutes uncovered. Kirsop Farm at the West Seattle Farmers Market remains a later option.
 
+## Current bake order — December 26, 2026
+
+Justin chose the [loaf pan for the first Cairnspring bake](experiments.md#lp-20--compare-whole-wheat-flours)
+with 420 g main water and the same 40/80 schedule. Follow with
+[Maurizio’s whole wheat method](experiments.md#maurizio-leo-whole-wheat-reference-bake).
+This replaces the proposed order above. The custom Dutch oven schedule
+remains available for later.
+
 ## Documentation rules
 
 - Add or update experiment plans in **experiments.md**, not separate numbered files.

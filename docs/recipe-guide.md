@@ -33,6 +33,16 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Loaf pan water and flour — December 26, 2026
+
+Later on December 26 Justin chose the familiar loaf pan schedule for the
+first Cairnspring loaf. Use Organic Whole Grain Expresso in the build and
+mix, with 420 g main water (85.5% overall), 500 g flour, 100 g liquid
+levain and 12 g salt. Keep 40 minutes covered from cold at 440°F on the
+dial and 80 minutes out of the pan on the rack at 340°F on the dial.
+This supersedes the 400 g loaf pan setting below. The Dutch oven stays
+unchanged. See the [trial sequence](sourdough/experiments.md#lp-20--compare-whole-wheat-flours).
+
 ## Dutch oven water — December 26, 2026
 
 Justin chose 420 g of main water for the Cairnspring Dutch oven loaf.

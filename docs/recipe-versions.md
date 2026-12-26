@@ -73,7 +73,9 @@ uncovered.
 
 On 2026-12-26 Justin set both Dutch oven recipe files to
 [420 g of water](recipe-guide.md#dutch-oven-water--december-26-2026).
-The loaf pan keeps 400 g. The shared mix computes hydration for each path.
+Later that day Justin also moved the [loaf pan](recipe-guide.md#loaf-pan-water-and-flour--december-26-2026)
+to 420 g and Cairnspring Organic Whole Grain Expresso. Both paths now
+pass their flour to the shared build and mix. The mix computes hydration.
 
 ## Choose which recipe to change
 

@@ -3,14 +3,16 @@
 // what the experiment changes.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
+import { buildStarter, mixDough, motherRefresh, stretchAndFold } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
+
+const flour = 'Cairnspring Organic Whole Grain Expresso Bread Flour';
 
 // Steps unique to this path take a `pan-` ID, so checklist progress never
 // carries over from a Dutch oven step.
 const steps: RecipeStep[] = [
-  wakeStarter,
-  mixDough(400),
+  buildStarter(flour),
+  mixDough(420, flour),
   stretchAndFold('Before transferring the dough, set a silicone liner inside your loaf pan. Fit parchment over the silicone. Trim any paper extending past the rim. After the last session, gently transfer the dough to the lined pan and cover it with plastic wrap.'),
   {
     id: 'pan-rise',
