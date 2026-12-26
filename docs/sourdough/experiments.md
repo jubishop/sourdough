@@ -214,6 +214,22 @@ Both flour and hydration change, so judge the combination. Compare spread
 at pan removal and knife residue after cooling. [Maurizio’s method](#maurizio-leo-whole-wheat-reference-bake)
 is the tentative next bake. Justin may reorder the later trials.
 
+**Why 420 g.** Justin reports that Expresso seems to absorb more water
+than King Arthur Golden Wheat. The extra 20 g may bring the dough closer
+in feel to Golden Wheat at 400 g. That is a working hypothesis. Including
+the levain, hydration rises from 81.8% to 85.5% (470 g water / 550 g flour).
+Keep the usual folds, eight hours in the pan at 78°F after the last fold
+and the overnight cold proof. Save the stiff levain, bran scald and
+shorter fermentation for later so the flour comparison stays useful.
+
+Compare how sticky and stretchy the dough feels at the first fold and how
+well it holds together at the last. Use the last loaf as the comparison
+for the 40/80 bake. For the same water amount, compare earlier Golden Wheat
+loaves on [December 1](bakes/2026-12-01.md) (more lift, larger holes, more
+gumminess) and [December 17](bakes/2026-12-17.md) (heavy knife residue).
+Those bakes used different oven schedules. No single comparison isolates
+the flour effect.
+
 **Decision, December 23.** December 24 is the last King Arthur Golden Wheat loaf. After that, use [Cairnspring Mills Organic Whole Grain Expresso Bread Flour](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour) as the default. Justin wants to make this flour work even if the first loaf needs adjustment. Keep recording the flour and adjusting the bake from the two temperature readings and the cooled crumb. Skip the matched comparison and do not switch back to King Arthur. When both timing and flour change, the result cannot isolate the effect of flour.
 
 **Why this flour.** Justin values regional milling, organic grain and keeping the whole berry. Cairnspring describes its Organic Whole Grain Expresso as unsifted, stone-milled hard red spring wheat, grown primarily in the Columbia Basin. The bran, germ and endosperm all remain. Choose the bag labeled **Whole Grain**. Maurizio Leo used this exact flour in [The Perfect Loaf’s 100% whole wheat sourdough](https://www.theperfectloaf.com/100-whole-wheat-sourdough/). That example supports trying it without assuming the same crumb in a pan loaf.
@@ -400,6 +416,52 @@ exact half if needed. Published hydration is 90% with all the water.
    center-slice tackiness, knife residue, crumb openness and bottom color
    against the current loaf. A change here cannot identify the cause alone.
 
+### Comparing fermentation schedules
+
+**December 26, 2026.** Count from adding the levain to refrigeration.
+Both methods then include an overnight cold proof.
+
+| Stage | Maurizio’s reference | Current loaf pan |
+| --- | --- | --- |
+| Mixing and folds | Levain at 2 pm. Four fold sets during the 2:30–5:30 pm bulk. | Four to six sets with 20–30 minutes before each, outside the box. |
+| Before refrigeration | Preshape, rest and shape until 6:30 pm. | Eight hours in the pan after the last fold. |
+| Total before chilling | 4½ hours | Roughly 9½–11 hours including mixing and folds |
+| Temperature | 75°F target dough, 74–76°F room | 78°F proofing box during the pan rise |
+| Flour in ripe levain, including seed | 80 of 937 g (8.5%) | 50 of 550 g (9.1%) |
+
+**What the loaves tell us.** The longer warm rise with similar proportions
+of prefermented flour makes overfermentation worth testing. Justin reports
+good oven spring despite many small holes. That weighs against severe
+overproofing. Small holes alone tell us little in a whole wheat pan loaf.
+The [December 15 trial](bakes/2026-12-15.md) still had a very gummy crumb
+after four hours at 78°F **after** folds. It excluded mixing and folds
+from the timer, so even that trial likely ran longer than Maurizio’s.
+Neither the timing nor the crumb establishes the cause.
+
+**For the later reference bake.** Record levain ripeness, actual dough
+temperature and rise. At three hours from the end of mixing, look for a
+puffy dough with surface bubbles and gently domed edges. Allow more time
+if it still looks dense. Note any loss of strength or flattening before
+chilling. Compare vertical oven spring and knife residue after full cooling.
+The three-hour mark is an observation point for the current pan loaf too,
+without shortening its scheduled rise.
+
+### Sifting and water for the reference bake
+
+Justin chose the **#20 sieve** specified in the recipe FAQ. Maurizio
+retained about 13% and suggests roughly 10–20%. For the 428.5 g half-batch
+above that is about 43–86 g, or 50–100 g for 500 g sifted. Weigh what
+stays on the sieve. The optional scald softens the coarse bran and germ
+while the rest of the dough develops strength. Return all of it.
+
+The water figures above follow the published recipe. In his replies,
+Maurizio advises adjusting the boiling water in proportion to the retained
+bran and deducting it from the mixing water. If the dough feels too wet,
+he suggests holding back 15–20% of the water initially and adding only what
+the dough can take. Record the actual amount. The stiff levain may help
+with strength and scheduling. Check ripeness before mixing and use the
+separate levain trial to assess its effect.
+
 ### Two jars for the stiff levain trial
 
 **December 26, 2026.** Justin wants to keep the mother at 100% hydration
@@ -437,6 +499,10 @@ also [discusses overheated cast iron](https://www.theperfectloaf.com/best-sourdo
 in a September 1, 2016 reply about dark bottoms. These are general
 comments, not a specific explanation for the Expresso recipe. Sources
 checked December 26, 2026.
+
+[King Arthur’s bottom-crust test](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark)
+is the source for the ¼-inch pad of crumpled and flattened foil. It is
+a separate option for protecting the base during a Dutch oven bake.
 
 **Possible follow-up, unscheduled.** Try the reference dough with the
 [LP-24 foil pad, handled lifter and solid round liner](#lp-24--preheated-dutch-oven-with-the-current-dough)
