@@ -33,7 +33,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. December 24. Cold start, 40 minutes covered and 80 on the rack. |
 | LP-20 | [Flour choice](#lp-20--compare-whole-wheat-flours) | Cairnspring Organic Whole Grain Expresso becomes the regular flour after December 24. Kirsop Farm is a later option. |
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
-| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Later option. Evaluate the Lodge 30/45 bake first. |
+| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Nordic Ware pair stacks well. Future bake after Maurizio’s trial. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
 | LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Live Dutch oven option, deferred behind LP-20 and Maurizio’s method. |
 
@@ -241,11 +241,25 @@ next, ahead of the custom Dutch oven trial.
 
 ### LP-22 — Matching aluminum loaf pans
 
-**Deferred December 22, 2026.** First evaluate the [Lodge bake in a fully preheated oven](#lp-21--hotter-shorter-bake). Revisit the pan choice after checking the cooled crumb and side crust. No purchase or bake date is planned.
+**December 26, 2026 — fit confirmed, bake pending.** Justin received
+two Nordic Ware Naturals 1 lb aluminum loaf pans and confirmed they stack
+well with one inverted as the lid. Steam retention and clearance during
+oven spring remain untested. Keep this trial for later, after
+[Maurizio’s recipe](#maurizio-leo-whole-wheat-reference-bake).
 
-If a comparison is worthwhile, try two matching lightweight, uncoated aluminum loaf pans rated for the covered bake. Aim for the Lodge’s interior dimensions and six-cup capacity. Invert the second pan as a lid. Check that the rigid, flat rims sit together without rocking and leave room for oven spring. Justin is concerned that disposable foil rims would flex and let too much steam escape.
+**Proposed comparison.** Use the same dough and bake schedule in the Lodge
+and Nordic Ware sets. The current [Cairnspring loaf](#lp-20--compare-whole-wheat-flours)
+with 420 g main water and a cold-start 40/80 bake is one possible reference.
+Keep proofing, lining, oil and cooling consistent. Record any difference
+in pan dimensions and dough depth. Compare shape at lid removal, side
+and bottom browning, crust crispness after cooling, crumb tackiness and
+knife residue. A lighter pan may warm up sooner, but the stacking check
+alone tells us nothing about how the loaf will bake.
 
-Repeat the Lodge 30/45 schedule with the same dough, proof, lining and cooling time. Compare center temperature at 30 minutes, loaf shape, side browning, cooled tackiness and knife residue. A lighter pan may warm up sooner. To tell whether the center actually passes through 150–175°F faster, time both crossings in both loaves.
+The December 22 proposal used the [preheated Lodge 30/45 trial](#lp-21--hotter-shorter-bake)
+as the comparison. If using that reference, repeat 30/45 in both sets.
+To test heating speed, record when the center crosses 150°F and 175°F in
+each loaf.
 
 ### LP-23 — Transfer to a preheated Lodge pan
 
