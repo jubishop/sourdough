@@ -400,6 +400,27 @@ exact half if needed. Published hydration is 90% with all the water.
    center-slice tackiness, knife residue, crumb openness and bottom color
    against the current loaf. A change here cannot identify the cause alone.
 
+### Two jars for the stiff levain trial
+
+**December 26, 2026.** Justin wants to keep the mother at 100% hydration
+and clean both jars each cycle without measuring a water correction.
+For this trial, reserve some original mother before building the levain.
+
+1. Leave enough mother in jar A to transfer about 10 g later. Keep it
+   covered and refrigerated while the levain ripens.
+2. In clean jar B, mix 16 g ripe mother with 16 g water, then knead in
+   32 g Cairnspring Expresso. This makes 64 g of 60% hydration levain
+   for one loaf. Use the whole build in the dough.
+3. Wash and dry jar B. Transfer about 10 g of the reserved mother from
+   jar A to jar B. Feed with 40 g flour and 40 g water. Cover, rest in
+   the pantry and refrigerate as usual. Clean jar A for the next build.
+   The jars swap roles each time.
+
+The same swap works for an evening build and morning mix. That timing
+is untested with this stiff levain. For the reference bake, follow the
+five-hour daytime build above and check for expansion and aeration before
+mixing. The current liquid-levain recipe keeps its usual refresh routine.
+
 ### Crust preference and a possible hotter start
 
 Justin’s family dislikes a very crisp exterior. Maurizio
