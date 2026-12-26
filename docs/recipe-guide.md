@@ -33,6 +33,15 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Dutch oven water — December 26, 2026
+
+Justin chose 420 g of main water for the Cairnspring Dutch oven loaf.
+Keep 500 g flour, 100 g ripe liquid levain and 12 g salt. Counting the
+levain gives 470 g water over 550 g flour, or 85.5% hydration. Keep the
+December 23 bake schedule. The loaf pan stays at 400 g main water.
+[Maurizio Leo’s full method](sourdough/experiments.md#maurizio-leo-whole-wheat-reference-bake)
+remains a separate future trial.
+
 ## Dutch oven preparation — December 23, 2026
 
 Use Cairnspring Organic Whole Grain Expresso for the starter build and

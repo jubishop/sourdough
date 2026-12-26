@@ -8,7 +8,7 @@ const flour = 'Cairnspring Organic Whole Grain Expresso Bread Flour';
 
 const steps: RecipeStep[] = [
   buildStarter(flour),
-  mixDough(400, flour),
+  mixDough(420, flour),
   stretchAndFold('After the last fold, leave the dough in the same glass bowl and cover it.'),
   {
     id: 'bulk',

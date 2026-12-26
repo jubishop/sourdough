@@ -71,6 +71,10 @@ Keep the dial at 500°F (about 485°F actual) through preheating and
 30 minutes covered, then set it to 340°F for 60 minutes
 uncovered.
 
+On 2026-12-26 Justin set both Dutch oven recipe files to
+[420 g of water](recipe-guide.md#dutch-oven-water--december-26-2026).
+The loaf pan keeps 400 g. The shared mix computes hydration for each path.
+
 ## Choose which recipe to change
 
 First choose the path:
