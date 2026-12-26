@@ -316,7 +316,37 @@ Compare top, side and bottom crust crunchiness, color and thickness separately; 
 | 12 | Levain quantity (50, 100, 150 g) | Full original below |
 | 13 | Salt quantity (10, 12, 14 g) | Full original below |
 | 14 | Bassinage at the SAME 81.8% hydration (reserve 20 g of existing water) | New independent controlled protocol below; not tested |
+| — | [Stiff levain at fixed dough hydration](#stiff-levain-at-fixed-dough-hydration) | Future comparison, added December 26, 2026 |
 | — | Scald 15–20% flour | New unnumbered proposal; not tested |
+
+## Stiff levain at fixed dough hydration
+
+**December 26, 2026 — future trial, unscheduled.** Justin already built the
+usual 100% hydration levain for the current Cairnspring Dutch oven loaf.
+Keep that bake separate. The question for a later pair of loaves is whether
+a stiffer levain helps the dough hold its shape and reduces knife residue
+once the bread has cooled.
+
+For a matched comparison, use the same ripe 100% hydration mother and
+Cairnspring Organic Whole Grain Expresso in both builds. Keep the mother
+on its usual feeding schedule. The proposed builds below each contain
+70 g flour including the seed. Weigh out only the indicated ripe portion.
+
+| Trial | Mother + flour + water | Ripe levain in dough | Main flour | Main water |
+|---|---|---|---|---|
+| Liquid (100%) | 20 g + 60 g + 60 g | 100 g (50 g flour, 50 g water) | 500 g | 420 g |
+| Stiff (60%) | 20 g + 60 g + 32 g | 80 g (50 g flour, 30 g water) | 500 g | 440 g |
+
+Both loaves have 550 g flour, 470 g water (85.5% hydration), 50 g
+prefermented flour and 12 g salt. Moving 20 g water from the levain
+to the final mix keeps the comparison separate from the levain quantity
+test (#12). If the control's main water changes, keep that same 20 g
+difference.
+
+Use each levain near peak and record the time to ripen. Keep dough
+temperature, folds, proofing, vessel, bake and cooling time the same.
+Compare spread at loading, oven spring, cooled crumb tackiness and
+residue on the knife. Note any difference in sourness.
 
 ## Next planned trial — Experiment #1: no autolyse (November 16, 2026)
 
