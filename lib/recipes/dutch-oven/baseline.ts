@@ -70,7 +70,7 @@ const steps: RecipeStep[] = [
     icon: CookingPot,
     title: 'Bake covered at 485°F · dial 500°F',
     body: 'Leave the dial at **500°F** and bake with the lid on for **30 minutes** from loading.',
-    cue: 'At 30 minutes, remove the lid and let the steam clear. Use an instant-read thermometer to check and record the temperature at the center of the loaf.',
+    cue: 'At 30 minutes, remove the lid and let the steam clear. If you can reach the loaf safely, slide the rack partway out and leave the Dutch oven on it. Use an instant-read thermometer to check and record the temperature at the center of the loaf. Slide the rack back in.',
   },
   {
     id: 'uncovered-bake',
