@@ -79,8 +79,8 @@ const steps: RecipeStep[] = [
     phase: 'Bake',
     time: '60 min uncovered',
     icon: Flame,
-    title: 'Finish uncovered at 325°F · dial 340°F',
-    body: 'Turn the dial down to **340°F**. Leave the loaf in the Dutch oven and bake uncovered for **60 minutes**. Then take the Dutch oven out.',
+    title: 'Finish uncovered at 335°F · dial 350°F',
+    body: 'Turn the dial down to **350°F**. Leave the loaf in the Dutch oven and bake uncovered for **60 minutes**. Then take the Dutch oven out.',
   },
   {
     id: 'cool',
