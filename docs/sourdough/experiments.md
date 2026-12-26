@@ -289,6 +289,8 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
+**Possible follow-up.** [Compare a same-day final proof with the overnight loaf](#same-day-final-proof-versus-overnight-refrigeration) if the cooled crumb still sticks to the knife.
+
 **Original December 23 proposal, deferred December 26.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Preheat both halves of the Lodge Double Dutch Oven with the foil pad for at least 60 minutes at **about 485°F (500°F dial)**. Keep the dial at **500°F** while loading and for **30 minutes covered**. Finish in the shallow half for **60 minutes uncovered at 325°F (340°F dial)**. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
 **Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
@@ -351,7 +353,7 @@ Compare top, side and bottom crust crunchiness, color and thickness separately; 
 | 2 | Bulk endpoint (1 US quart and 1.0 L both extensively tried) | Summary only; original not recovered |
 | 3 | Initial covered bake temperature (hotter start proposed) | Summary only; original not recovered |
 | 4 | Higher hydration ONLY (no bassinage; 81.8% vs. 85.5%) | Active separated protocol below; original combined plan preserved as history |
-| 5 | Cold-proof duration | Full original below |
+| 5 | Cold-proof duration | [Same-day versus overnight](#same-day-final-proof-versus-overnight-refrigeration) and original 8 vs. 13 hour comparison |
 | 6 | Folding frequency (two vs four tested; three provisional) | Summary only; original not recovered |
 | 7 | Bulk fermentation temperature (72°F working reference) | Summary only; original not recovered |
 | 8 | Covered bake duration (Nov 17: 30 min covered still showed little obvious spring; next trial returns to 20 min covered at 465°F + 45 min uncovered at 315°F) | Summary only; original not recovered; Nov 14 and Nov 17 results below; on both site recipes November 17 |
@@ -669,6 +671,33 @@ The levain contributes **50 g flour and 50 g water** to both trials; total flour
 <a id="experiment-05"></a>
 
 # Sourdough Future Experiment #5 — Cold-Proof Duration
+
+## Same-day final proof versus overnight refrigeration
+
+**December 26, 2026 · Future option.** If the overnight Dutch oven loaf still leaves
+gummy bits on the knife, consider this comparison before fine-tuning 8 versus
+13 hours in the fridge. Keep the upcoming overnight bake as planned.
+
+- **Overnight loaf.** Record the actual time in the fridge, fridge temperature
+  and how far the dough had risen when it went in.
+- **Same-day loaf.** After shaping, let the dough finish proofing at room
+  temperature and bake it without chilling. Aim for similar proof at loading.
+  Record the time, dough temperature and signs of readiness.
+- Keep flour, water, levain, loaf size and shape, Dutch oven setup, bake
+  schedule and cooling time as similar as practical. Record the center
+  temperature when the lid comes off at 30 minutes. Once fully cool, cut
+  an untoasted center slice and compare knife residue, pilling and tackiness.
+
+**What this can tell us.** A warmer loaf should reach 140°F sooner. There is
+no clear reason to assume it will then reach 185°F in fewer additional
+minutes. To compare time in that range, record when the center crosses
+each temperature in both loaves and subtract the two times for each loaf.
+The 30-minute reading alone cannot measure that interval. These are
+comparison points, not exact limits of amylase activity. Skipping the
+fridge also changes fermentation and dough structure, so a cleaner slice
+would be useful even though it would not establish the cause.
+
+## Original November 9 comparison
 
 **Detailed plan added:** November 9, 2026  
 **Status:** Proposed future, controlled experiment. Priority **#9** in the November 9 first-pass experiment ranking; user may rearrange it later. **Do not change the current loaf, baseline recipe, or published website.**  
