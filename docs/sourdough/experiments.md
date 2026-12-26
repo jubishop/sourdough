@@ -316,8 +316,60 @@ Compare top, side and bottom crust crunchiness, color and thickness separately; 
 | 12 | Levain quantity (50, 100, 150 g) | Full original below |
 | 13 | Salt quantity (10, 12, 14 g) | Full original below |
 | 14 | Bassinage at the SAME 81.8% hydration (reserve 20 g of existing water) | New independent controlled protocol below; not tested |
+| — | [Maurizio Leo whole wheat reference bake](#maurizio-leo-whole-wheat-reference-bake) | Proposed December 26, 2026 |
 | — | [Stiff levain at fixed dough hydration](#stiff-levain-at-fixed-dough-hydration) | Future comparison, added December 26, 2026 |
 | — | Scald 15–20% flour | New unnumbered proposal; not tested |
+
+## Maurizio Leo whole wheat reference bake
+
+**December 26, 2026 — proposed for a later bake.** Try the complete
+[Perfect Loaf method](https://www.theperfectloaf.com/100-whole-wheat-sourdough/)
+with Cairnspring Organic Whole Grain Expresso. Finish the current
+[420 g trial](#lp-24--preheated-dutch-oven-with-the-current-dough) separately.
+This tests whether the whole method produces a less tacky crumb. Keep the
+[levain-only comparison](#stiff-levain-at-fixed-dough-hydration) available
+to isolate that variable later.
+
+Use the detailed article as the reference (checked December 26). Its
+autolyse paragraph says 30 minutes although the headings imply an hour.
+Start at 1:30 pm to allow 30 minutes before mixing. The printable card
+instead gives an hour for autolyse and preheating, 30 minutes uncovered
+and a 208°F center. Use the article's bake below for consistency.
+
+| Stage | Original batch, two 900 g loaves | Half batch, one 900 g loaf |
+|---|---|---|
+| Levain, ripe 100% starter + flour + water | 32 + 64 + 32 g | 16 + 32 + 16 g |
+| Main flour before sifting | 857 g | 428.5 g |
+| Scald water | 200 g | 100 g |
+| Autolyse water after reserving scald water | 505 g | 252.5 g |
+| Final mix, ripe levain + salt + reserved water | 128 + 18 + 92 g | 64 + 9 + 46 g |
+
+Use the original batch for a full replication. The one-loaf column is an
+exact half if needed. Published hydration is 90% with all the water.
+
+1. At 9 am knead the levain and ripen it covered at 74–76°F for about
+   five hours. At 9:10 use the article's optional sift and scald as shown
+   in the demonstration. Sift the main flour and pour the boiling scald
+   water over the coarse fraction. Cool and retain all of it.
+2. At 1:30 pm mix the sifted flour with the autolyse water and cover.
+   At 2 pm break up the airy levain, add salt and a splash of reserved
+   water, then work by hand for about five minutes. Add the rest if
+   cohesive and strengthen another 3–5 minutes. Log water actually used.
+   Aim for 75°F dough.
+3. Bulk from 2:30 to about 5:30 at 74–76°F. Fold at 30, 60, 90 and
+   120 minutes, working the scald back in quarters during the first set.
+   Look for puffiness, bubbles and rounded edges. Record actual rise.
+4. Divide the full batch equally, preshape, rest uncovered 30 minutes,
+   then shape and basket seam up. Omit the optional extra bran topping.
+   Cover and refrigerate from 6:30 pm to 9 am.
+5. Preheat the Dutch oven in the lower third for 30 minutes at 450°F
+   actual (about 465°F on Justin's dial). Turn the cold loaf onto
+   parchment, score and load. Hold that temperature for 20 minutes covered
+   and 35 uncovered. Look for a deep crust color and about 204°F inside.
+   Reheat the pot and lid for 15 minutes before baking the second cold loaf.
+6. Cool on a rack for three hours without the usual oil finish. Compare
+   center-slice tackiness, knife residue, crumb openness and bottom color
+   against the current loaf. A change here cannot identify the cause alone.
 
 ## Stiff levain at fixed dough hydration
 
