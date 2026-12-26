@@ -121,10 +121,10 @@ The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan a
 ## Current bake order — December 26, 2026
 
 Justin chose the [loaf pan for the first Cairnspring bake](experiments.md#lp-20--compare-whole-wheat-flours)
-with 420 g main water and the same 40/80 schedule. Follow with
-[Maurizio’s whole wheat method](experiments.md#maurizio-leo-whole-wheat-reference-bake).
-This replaces the proposed order above. The custom Dutch oven schedule
-remains available for later.
+with 420 g main water and the same 40/80 schedule. This replaces the
+proposed order above. [Maurizio’s whole wheat method](experiments.md#maurizio-leo-whole-wheat-reference-bake)
+is tentatively next. Justin may reorder it, the [Nordic Ware comparison](experiments.md#lp-22--matching-aluminum-loaf-pans)
+and the [custom Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough).
 
 ## Documentation rules
 

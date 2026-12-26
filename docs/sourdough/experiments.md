@@ -33,9 +33,9 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-19 | [Cooler rack bake and oven-off drying](#lp-19--cooler-rack-bake-and-oven-off-drying) | [December 22](bakes/2026-12-22.md) showed spread at 30 minutes and a very gummy crumb. December 24. Cold start, 40 minutes covered and 80 on the rack. |
 | LP-20 | [Flour choice](#lp-20--compare-whole-wheat-flours) | Cairnspring Organic Whole Grain Expresso becomes the regular flour after December 24. Kirsop Farm is a later option. |
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
-| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Nordic Ware pair stacks well. Future bake after Maurizio’s trial. |
+| LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Nordic Ware pair stacks well. Comparison pending, order flexible. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Live Dutch oven option, deferred behind LP-20 and Maurizio’s method. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Live Dutch oven option. Timing flexible after LP-20. |
 
 ### LP-1 — No scoring
 
@@ -211,8 +211,8 @@ The [December 15 plan](bakes/2026-12-15.md#next-bake--lp-14-and-lp-15-together) 
 500 g Expresso, 420 g water, 100 g of the usual liquid levain and 12 g salt.
 Keep the cold start and [40/80 bake](#lp-19--cooler-rack-bake-and-oven-off-drying).
 Both flour and hydration change, so judge the combination. Compare spread
-at pan removal and knife residue after cooling. Try [Maurizio’s method](#maurizio-leo-whole-wheat-reference-bake)
-next, ahead of the custom Dutch oven trial.
+at pan removal and knife residue after cooling. [Maurizio’s method](#maurizio-leo-whole-wheat-reference-bake)
+is the tentative next bake. Justin may reorder the later trials.
 
 **Decision, December 23.** December 24 is the last King Arthur Golden Wheat loaf. After that, use [Cairnspring Mills Organic Whole Grain Expresso Bread Flour](https://cairnspring.com/products/organic-whole-grain-expresso-bread-flour) as the default. Justin wants to make this flour work even if the first loaf needs adjustment. Keep recording the flour and adjusting the bake from the two temperature readings and the cooled crumb. Skip the matched comparison and do not switch back to King Arthur. When both timing and flour change, the result cannot isolate the effect of flour.
 
@@ -244,8 +244,8 @@ next, ahead of the custom Dutch oven trial.
 **December 26, 2026 — fit confirmed, bake pending.** Justin received
 two Nordic Ware Naturals 1 lb aluminum loaf pans and confirmed they stack
 well with one inverted as the lid. Steam retention and clearance during
-oven spring remain untested. Keep this trial for later, after
-[Maurizio’s recipe](#maurizio-leo-whole-wheat-reference-bake).
+oven spring remain untested. The pan comparison can move earlier or later
+relative to [Maurizio’s recipe](#maurizio-leo-whole-wheat-reference-bake).
 
 **Proposed comparison.** Use the same dough and bake schedule in the Lodge
 and Nordic Ware sets. The current [Cairnspring loaf](#lp-20--compare-whole-wheat-flours)
@@ -278,6 +278,14 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 **Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
 **Bottom protection.** Loosely crumple aluminum foil and flatten it into a level disk about ¼ inch thick to fit the shallow half. Preheat it with the pot. At loading, set the King Arthur round lifter on the foil with **one solid King Arthur round silicone liner** and the dough directly on the silicone. Cover with the deep half. Adjust foil thickness in future based on bottom color. [King Arthur’s foil method](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark) inspired this adaptation.
+
+**Prior foil results, reported December 26, 2026.** Justin has already
+used crumpled foil successfully to reduce bottom browning. On a previous
+bake a pad that was too thick left the base underbaked. The earlier pad
+thicknesses are unknown. Use ¼ inch as a starting point and record the
+thickness after flattening. With the rest of the setup held steady, try a
+thinner pad if the bottom is pale and underdone, or a thicker one if it
+scorches. Judge the base separately from the sides, top and center crumb.
 
 The two King Arthur pieces alone previously left the base too dark. Justin reports both are rated to 500°F. The 485°F estimate assumes this oven runs 15°F cool at the highest setting. Check that actual temperatures stay within the silicone rating. The foil replaces the proposed five-liner stack and the drop to 465°F on the dial before loading. Omit both 450°F perforated liners and the usual 450°F parchment. Note whether the loaf releases cleanly from the silicone after baking.
 
@@ -337,13 +345,13 @@ Compare top, side and bottom crust crunchiness, color and thickness separately; 
 | 12 | Levain quantity (50, 100, 150 g) | Full original below |
 | 13 | Salt quantity (10, 12, 14 g) | Full original below |
 | 14 | Bassinage at the SAME 81.8% hydration (reserve 20 g of existing water) | New independent controlled protocol below; not tested |
-| — | [Maurizio Leo whole wheat reference bake](#maurizio-leo-whole-wheat-reference-bake) | Next after LP-20, December 26 plan |
+| — | [Maurizio Leo whole wheat reference bake](#maurizio-leo-whole-wheat-reference-bake) | Tentatively next after LP-20, order flexible |
 | — | [Stiff levain at fixed dough hydration](#stiff-levain-at-fixed-dough-hydration) | Future comparison, added December 26, 2026 |
 | — | Scald 15–20% flour | New unnumbered proposal; not tested |
 
 ## Maurizio Leo whole wheat reference bake
 
-**December 26, 2026 — next planned trial after the loaf pan.** Try the complete
+**December 26, 2026 — tentatively next after the loaf pan.** Try the complete
 [Perfect Loaf method](https://www.theperfectloaf.com/100-whole-wheat-sourdough/)
 with Cairnspring Organic Whole Grain Expresso. Finish the current
 [420 g loaf pan trial](#lp-20--compare-whole-wheat-flours) separately.
@@ -391,6 +399,32 @@ exact half if needed. Published hydration is 90% with all the water.
 6. Cool on a rack for three hours without the usual oil finish. Compare
    center-slice tackiness, knife residue, crumb openness and bottom color
    against the current loaf. A change here cannot identify the cause alone.
+
+### Crust preference and a possible hotter start
+
+Justin’s family dislikes a very crisp exterior. Maurizio
+[aims for a thin crust that snaps](https://www.theperfectloaf.com/how-to-bake-sourdough-bread-with-a-thin-crust/).
+Record thickness and crispness separately after three hours of cooling.
+If the crumb slices cleanly but the crust is too crisp, try Justin’s
+usual light olive-oil brush immediately after baking on a repeat loaf.
+Keep the reference loaf plain.
+
+In a [May 9, 2020 reply](https://www.theperfectloaf.com/about/comment-page-3/),
+Maurizio says he often uses 450°F to prevent burning in home ovens and
+has had good results starting wet or whole wheat doughs at 500°F. He
+also [discusses overheated cast iron](https://www.theperfectloaf.com/best-sourdough-recipe/comment-page-3/)
+in a September 1, 2016 reply about dark bottoms. These are general
+comments, not a specific explanation for the Expresso recipe. Sources
+checked December 26, 2026.
+
+**Possible follow-up, unscheduled.** Try the reference dough with the
+[LP-24 foil pad, handled lifter and solid round liner](#lp-24--preheated-dutch-oven-with-the-current-dough)
+instead of parchment. To isolate the hotter start, use that same stack
+for both temperature trials. Compare 450°F actual (465°F dial) with
+about 485°F actual (500°F dial) for preheating and the covered phase.
+Keep the reference times and uncovered temperature the same. Compare
+oven spring, bottom doneness, crust texture and knife residue. Changing
+both the lining and heat at once would make their effects hard to separate.
 
 ## Stiff levain at fixed dough hydration
 
