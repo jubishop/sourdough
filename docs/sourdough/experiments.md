@@ -35,7 +35,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Nordic Ware pair stacks well. Comparison pending, order flexible. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | Live Dutch oven option. Timing flexible after LP-20. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | [December 27 result](bakes/2026-12-27.md). Next Dutch oven bake is 40/30. |
 
 ### LP-1 — No scoring
 
@@ -289,11 +289,13 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
+**December 27, 2026.** The [30/30 bake and photos](bakes/2026-12-27.md) show the first result. Justin reported much less gumminess. For the next Dutch oven bake, check for 185°F at 40 minutes covered and keep the 30-minute finish. The dated record includes the revised liner and lid setup. The plans below predate this bake.
+
 **Possible follow-up.** [Compare a same-day final proof with the overnight loaf](#same-day-final-proof-versus-overnight-refrigeration) if the cooled crumb still sticks to the knife.
 
 **Original December 23 proposal, deferred December 26.** Finish the [Christmas Eve loaf](#lp-19--cooler-rack-bake-and-oven-off-drying) in its pan. Preheat both halves of the Lodge Double Dutch Oven with the foil pad for at least 60 minutes at **about 485°F (500°F dial)**. Keep the dial at **500°F** while loading and for **30 minutes covered**. Finish in the shallow half for **60 minutes uncovered at 325°F (340°F dial)**. The question is whether a fully heated pot gives a less gummy crumb by heating the center faster through the range where alpha-amylase can act on gelatinizing starch.
 
-**Settled preparation.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
+**Earlier preparation plan.** Use [Cairnspring Organic Whole Grain Expresso](#lp-20--compare-whole-wheat-flours). On December 26 Justin chose **420 g main water** in place of the original 400 g for this trial. Use **100 g of 100% hydration levain**, 500 g main flour and 12 g salt. That gives 470 g total water and 550 g total flour (85.5% hydration). Keep the same mixing and folds. The water, flour and baking method change together, so this loaf cannot isolate their effects. After the last fold, cover the glass mixing bowl and put it directly into the proofing box for **8 hours at 78°F**. Skip the separate proofing container and the one-liter rise measurement. Shape on the counter, transfer to the banneton, cover and cold-proof overnight.
 
 **Bottom protection.** Loosely crumple aluminum foil and flatten it into a level disk about ¼ inch thick to fit the shallow half. Preheat it with the pot. At loading, set the King Arthur round lifter on the foil with **one solid King Arthur round silicone liner** and the dough directly on the silicone. Cover with the deep half. Adjust foil thickness in future based on bottom color. [King Arthur’s foil method](https://www.kingarthurbaking.com/blog/2025/07/30/the-bottom-of-my-bread-gets-too-dark) inspired this adaptation.
 

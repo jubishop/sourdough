@@ -118,7 +118,11 @@ The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan a
 
 **After Christmas Eve.** Use [Cairnspring Organic Whole Grain Expresso](experiments.md#lp-20--compare-whole-wheat-flours) going forward. The proposed first bake is a [fully preheated Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-with-the-current-dough). Preheat the Dutch oven with a ¼-inch crumpled foil pad at 500°F on the dial (about 485°F actual). Turn the loaf directly onto one solid King Arthur silicone liner on the round lifter. Lower it onto the foil pad. Hold 500°F on the dial for 30 minutes covered, then set it to 340°F for 60 minutes uncovered. Kirsop Farm at the West Seattle Farmers Market remains a later option.
 
-## Current bake order — December 26, 2026
+## Dutch oven result — December 27, 2026
+
+The [December 27 Dutch oven loaf](bakes/2026-12-27.md) was much less gummy. The next Dutch oven bake extends the covered phase to 40 minutes and keeps the 30-minute uncovered finish.
+
+## Earlier bake order — December 26, 2026
 
 Justin chose the [loaf pan for the first Cairnspring bake](experiments.md#lp-20--compare-whole-wheat-flours)
 with 420 g main water and the same 40/80 schedule. This replaces the
@@ -162,6 +166,7 @@ and the [custom Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-wit
 - [December 17 — LP-14 and LP-15, unchanged gumminess at 420 g, 400 g next](bakes/2026-12-17.md)
 - [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
 - [December 22 — LP-19, spread at 30 minutes, very gummy crumb, three exterior photos and a slice](bakes/2026-12-22.md)
+- [December 27 — LP-24, much less gummy Dutch oven loaf, exterior and crumb photos](bakes/2026-12-27.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
@@ -171,4 +176,4 @@ The documents above were copied from ChatGPT Library and organized in GitHub. So
 
 ## Bake photos
 
-The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, December 17, December 19, and December 22 photos. The October 29 photos remain unconfirmed.
+The [photo archive](photos/) contains the original JPEGs recovered from ChatGPT Library, plus photos added since. The dated records link to the October 31, November 3, November 5, November 6, November 7, November 12, November 14, November 17, November 19, November 21, November 28, December 1, December 3, December 5, December 8, December 10, December 12, December 15, December 17, December 19, December 22, and December 27 photos. The October 29 photos remain unconfirmed.
