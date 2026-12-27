@@ -1,0 +1,8 @@
+{
+  "paths": [
+    ".", ":!.agents", ":!.claude", ":!.config", ":!.github", ":!.auto-deploy.json", ":!.project-starter.json",
+    ":!.gitignore", ":!.oxfmtrc.json", ":!.oxlintrc.json", ":!*.md", ":!LICENSE*", ":!bin", ":!docs", ":!memory",
+    ":!tests"
+  ],
+  "command": ["bin/vercel-deploy", "HEAD"]
+}

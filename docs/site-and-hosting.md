@@ -102,17 +102,33 @@ completed production build locally.
 
 ### When deployment is required
 
+The owner's Mac deploys `main` by itself (the owner's decision, 2026-12-26).
+Within minutes of a push that changes anything but the paths
+[`.auto-deploy.json`](../.auto-deploy.json) excludes, such as documentation,
+the owner's `~/bin/auto-deploy` runs
+[`bin/vercel-deploy`](#publish-through-the-cli) on it. After three failures it
+alerts and gives up on that commit.
+
 After the commit and push that
-[`AGENTS.md`](../AGENTS.md#complete-every-change) requires, deploy right away
-when the change affects recipe content, application behavior, appearance,
-dependencies, or build/runtime configuration. Confirm the deployment reaches
-`READY` and verify the live production site.
+[`AGENTS.md`](../AGENTS.md#complete-every-change) requires, have it deploy right
+away when the change affects recipe content, application behavior, appearance,
+dependencies, or build/runtime configuration:
+
+```sh
+~/bin/auto-deploy sourdough
+```
+
+It waits for Vercel's deployment to end and fails unless that succeeded. An
+agent that isn't on the Mac can deploy with the connected Vercel tool, below,
+and the Mac then deploys the same commit again, harmlessly. Then verify the live
+production site.
 
 Documentation, comments, formatting-only edits, and other functionally
 immaterial changes do not require deployment. The user requested this
 exception on 2026-09-28 to avoid deploying changes that do not affect the site.
-Assess what the changes do, not their file extension, and honor explicit
-instructions to deploy or stop before delivery steps.
+So don't deploy one yourself, though one in a file the site is built from
+deploys with the rest. A push deploys, so when the owner asks to hold a change
+back from the site, hold its push.
 
 ### Production project
 
