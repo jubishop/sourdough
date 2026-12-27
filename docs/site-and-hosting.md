@@ -291,12 +291,6 @@ its deploy of `d36608f` reached `READY` with exactly the files and SHA-1s
 that `bin/vercel-request` lists, while an untracked file and an uncommitted
 edit in the checkout stayed behind.
 
-Direct CLI deployment is configured. To enable deployment on Git pushes,
-connect GitHub in the Vercel account's login settings, then run
-`vercel git connect --scope artisanal-software` and select this repository.
-The initial connection attempt returned "You need to add a Login Connection
-to your GitHub account first." This does not prevent direct deployment.
-
 Sharing metadata uses Vercel's production hostname for production builds and
 the deployment hostname for previews. Set the optional `SITE_URL` to an
 absolute HTTPS URL when using a custom domain. Locally it uses
@@ -308,6 +302,5 @@ supports this deployment. Its
 provide the generated hostnames. These references were checked on 2026-09-05.
 
 After deployment, check the public URL without a session. Confirm the recipe,
-styles, and sharing image load, then check checklist persistence,
-and the mobile layout. Track delivery in
-[issue 1](https://github.com/jubishop/sourdough/issues/1).
+styles, and sharing image load, then check checklist persistence and the
+mobile layout.
