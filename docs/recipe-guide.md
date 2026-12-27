@@ -33,6 +33,20 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Dutch oven loading and finish — December 27, 2026
+
+The cold loaf stuck where it landed on the liner, and the lifter handles
+interfered with the lid. Keep the handled lifter and center a solid round
+liner on it. Turn the loaf onto a second solid round liner. Move that top
+liner with the dough until the loaf is centered over the bottom liner.
+Lower all three pieces onto the foil pad together, keeping the rim clear.
+
+The crust was already dark after 30 minutes covered, when the center
+measured about 130°F. For the next loaf, keep 30 minutes covered at 485°F
+(500°F dial) and shorten the uncovered finish from 60 to 30 minutes at
+335°F (350°F dial). This supersedes the previous single-liner setup and
+uncovered duration for the Dutch oven only.
+
 ## Loaf pan water and flour — December 26, 2026
 
 Later on December 26 Justin chose the familiar loaf pan schedule for the

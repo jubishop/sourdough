@@ -39,7 +39,7 @@ const steps: RecipeStep[] = [
     icon: Snowflake,
     title: 'Cold-proof overnight',
     body: 'Refrigerate the sealed banneton right after shaping. Cold-proof for 8–16 hours at about 38°F. Keep the loaf chilled until the Dutch oven is ready.',
-    cue: 'Use only the King Arthur round lifter and one solid round silicone liner over the foil pad.',
+    cue: 'Set out the King Arthur round loaf lifter and **two solid round silicone liners**. All three go over the foil pad.',
   },
   {
     id: 'preheat',
@@ -48,7 +48,7 @@ const steps: RecipeStep[] = [
     icon: Flame,
     title: 'Preheat to 485°F · dial 500°F',
     body: 'Loosely crumple aluminum foil and flatten it into a level disk about **¼ inch thick**. Fit it to the bottom of the shallow half of the Dutch oven. Set the dial to **500°F** and preheat both halves with the foil in place for at least 60 minutes.',
-    cue: 'Keep the silicone pieces out until loading. Leave the dial at 500°F through the entire covered bake. Check that the oven stays within the 500°F limit of both silicone pieces.',
+    cue: 'Keep the silicone pieces out until loading. Leave the dial at 500°F through the entire covered bake. Check that the oven stays within the 500°F limit of all three silicone pieces.',
   },
   {
     id: 'load',
@@ -58,10 +58,12 @@ const steps: RecipeStep[] = [
     title: 'Score and load the loaf',
     body: 'When the Dutch oven is fully preheated and the cold proof is complete, take the loaf from the refrigerator.',
     details: [
-      'Center one round King Arthur silicone liner on the King Arthur round loaf lifter.',
-      'Hold the banneton close to the liner and gently turn the cold loaf out directly onto the silicone. Lift off the banneton so the smooth side of the loaf faces up.',
+      'Lay the handled loaf lifter flat on the counter. Center the bottom round liner on the lifter and stack the second liner on top.',
+      'Hold the banneton close to the top liner and gently turn the cold loaf out onto it, smooth side up.',
+      'If the loaf lands off center, keep the bottom liner centered on the lifter. Shift the top liner and dough together until the loaf is centered over the bottom liner. The top liner can sit off center.',
       'Score a big X in the smooth top with two diagonal cuts that cross in the center. Start and end each cut about 1 inch from the edge of the dough. Hold the blade straight down and cut ½ inch deep.',
-      'Remove the hot Dutch oven. Use the lifter handles to lower the loaf onto the foil pad in the shallow half. Leave the lifter and round liner under the loaf throughout the bake. Cover with the deep half.',
+      'Remove the hot Dutch oven. Use the handles to lower the whole stack onto the foil pad in the shallow half. Center the lifter and bottom liner in the pot. Leave all three pieces under the loaf throughout the bake.',
+      'Keep the handles and liner edges clear of the rim so the deep half sits flush when you cover the loaf.',
     ],
     cue: 'The Dutch oven and lid are extremely hot. Use dry oven mitts and keep your hands clear of the iron.',
   },
@@ -77,10 +79,10 @@ const steps: RecipeStep[] = [
   {
     id: 'uncovered-bake',
     phase: 'Bake',
-    time: '60 min uncovered',
+    time: '30 min uncovered',
     icon: Flame,
     title: 'Finish uncovered at 335°F · dial 350°F',
-    body: 'Turn the dial down to **350°F**. Leave the loaf in the Dutch oven and bake uncovered for **60 minutes**. Then take the Dutch oven out.',
+    body: 'Turn the dial down to **350°F**. Leave the loaf in the Dutch oven and bake uncovered for **30 minutes**. Then take the Dutch oven out.',
   },
   {
     id: 'cool',
