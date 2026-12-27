@@ -162,13 +162,14 @@ export function RecipePage() {
                 </button>
               ))}
             </fieldset>
+            {/* Keep times and temperatures out of this note: only the checklist is updated when the recipe changes. */}
             <p className="version-note">
               {nextLoaf
                 ? 'Follow this checklist for your next loaf pan bake.'
                 : comparing
                   ? `The trial for the next loaf, with ${plural(experimentChanges)} from the baseline highlighted.`
                   : method === 'dutch-oven'
-                    ? 'Preheat with the foil pad at 500°F on the dial. Keep that setting for 30 minutes covered, then finish uncovered for 60 minutes at 340°F.'
+                    ? 'Follow this checklist for your Dutch oven bake.'
                     : `The tested ${path.name} recipe: the best loaf so far.`}
             </p>
           </div>
