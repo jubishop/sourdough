@@ -42,14 +42,14 @@ The site has two baking paths, Dutch oven and loaf pan. A change to a step
 they share changes both. For a step with a counterpart in each, ask which path
 a change targets when the instruction does not say.
 
-Each path has two recipes: the baseline, the owner's tested best, and the
-experiment, what they are trying on the next loaf. While a path's two match,
-it has no experiment: apply a recipe change to both, without asking or
-mentioning the experiment, unless the owner raises it. While they differ, ask
-which one a change targets when the instruction does not say. Weekly
-mother-starter care belongs to no path or recipe, so it needs neither
-question. [Baking paths and recipe versions](docs/recipe-versions.md) lists
-which steps the paths share and which files hold each recipe.
+Each path has two recipes: the baseline, the owner's main recipe, and the
+experiment, a trial for the next loaf. While a path's two match, it has no
+experiment: apply a recipe change to both, without asking or mentioning the
+experiment, unless the owner raises it. While they differ, ask which one a
+change targets when the instruction does not say. Weekly mother-starter care
+belongs to no path or recipe, so it needs neither question.
+[Baking paths and recipe versions](docs/recipe-versions.md) lists which steps
+the paths share and which files hold each recipe.
 
 ## Complete every change
 

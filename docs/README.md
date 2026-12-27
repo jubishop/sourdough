@@ -63,7 +63,7 @@ hand-written pages to bypass failed checks.
 - [Recipe guide decisions](recipe-guide.md): accepted choices for the baking
   instructions.
 - [Baking paths and recipe versions](recipe-versions.md): the Dutch oven and
-  loaf pan paths, each path's tested recipe and next-loaf trial, and how to
+  loaf pan paths, each path's main recipe and next-loaf trial, and how to
   change and promote them.
 - [Sourdough research](sourdough/README.md): experiment register, goals,
   dated bake records, and photos.

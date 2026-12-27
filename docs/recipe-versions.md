@@ -5,12 +5,12 @@ status: current
 # Baking paths and recipe versions
 
 The site holds two baking paths, Dutch oven and loaf pan, which share the
-starter and mixing methods, stretch and fold, and the
-mother-starter refresh. Each path
-holds two complete recipes. The baseline is the tested recipe. The experiment
-is what the owner is trying on the next loaf, and the site highlights every
-way it differs from that path's baseline. While a path's two recipes match,
-that path has no experiment, and the site shows only its baseline.
+starter and mixing methods, stretch and fold, and the mother-starter refresh.
+Each path holds two complete recipes. The baseline is the path's main recipe.
+The experiment is what the owner is trying on the next loaf, and the site
+highlights every way it differs from that path's baseline. While a path's two
+recipes match, that path has no experiment, the site shows only its baseline,
+and that baseline may hold changes the owner has not baked yet.
 
 ## Decision
 
@@ -39,43 +39,18 @@ and to be asked which path a change targets when a step has a counterpart in
 both, because those steps could diverge. The loaf pan recipe itself is under
 [Loaf pan path](recipe-guide.md#loaf-pan-path).
 
-On 2026-12-01, the owner promoted a loaf pan experiment with its own mix step,
-420 g water and the bread paddle, so mixing now differs between the paths and
-counts as a step with a counterpart in both.
+On 2026-12-19, the owner said they use the main loaf pan recipe for their next
+bakes, changing it with each bake, and want to save comparisons for when they
+have a reliable favorite. Keep the two loaf pan files in sync for routine
+next-bake changes unless they ask to use the separate Experiment view. While
+the two match, label the loaf pan checklist “Next loaf”. The dated bake
+records distinguish planned settings from results.
 
-On 2026-12-02, the owner promoted the next loaf pan experiment and made the
-Dutch oven path match it through stretch and fold, so the paths share mixing
-again and first differ at the transfer that closes stretch and fold.
+On 2026-12-23, the owner chose a different flour for each path. Keep the flour
+choice specific to each path, even while both use the same one.
 
-On 2026-12-17, the owner lowered the loaf pan dough water to 400 g while the
-Dutch oven keeps 420 g. The shared mix step now takes each path's water, so
-the rest of mixing stays shared.
-
-On 2026-12-19, Justin said he is currently using the main loaf pan recipe
-for his next bakes. He promoted the [cooler rack bake and closed-oven
-rest](recipe-guide.md#loaf-pan-recipe--december-19-2026) before trying
-it. He then moved the closed-oven rest to the following bake to assess
-the rack schedule first. Keep the two loaf pan files in sync for routine next-bake changes
-unless he asks to use the separate Experiment view. While the two match,
-label the loaf pan checklist “Next loaf”. Justin changes the recipe with
-each bake and wants to save comparisons for when he has a reliable favorite.
-The dated bake records distinguish planned settings from results.
-
-On 2026-12-23 Justin updated Dutch oven preparation through the cold proof.
-Both paths use 400 g dough water. The starter build and mix use Cairnspring
-Organic Whole Grain Expresso for the Dutch oven and Golden Wheat for the
-Christmas Eve loaf pan. Keep the flour choice specific to each path. The
-Dutch oven preheats with a crumpled foil pad. Place one solid King Arthur
-round liner on the lifter and turn the dough directly onto the silicone.
-Keep the dial at 500°F (about 485°F actual) through preheating and
-30 minutes covered, then set it to 340°F for 60 minutes
-uncovered.
-
-On 2026-12-26 Justin set both Dutch oven recipe files to
-[420 g of water](recipe-guide.md#dutch-oven-water--december-26-2026).
-Later that day Justin also moved the [loaf pan](recipe-guide.md#loaf-pan-water-and-flour--december-26-2026)
-to 420 g and Cairnspring Organic Whole Grain Expresso. Both paths now
-pass their flour to the shared build and mix. The mix computes hydration.
+[Recipe guide decisions](recipe-guide.md) record each path's quantities, times,
+and temperatures as they change; keep them out of this page.
 
 ## Choose which recipe to change
 
@@ -85,10 +60,9 @@ First choose the path:
   stretch and fold except its closing transfer, and the mother-starter
   refresh change both paths at once.
 - **Steps with a counterpart in both paths:** such as flour, dough water, the
-  cold proof,
-  the bakes, the olive-oil brush, and the cooling rest. If
-  the owner's instruction does not name a path, ask: Dutch oven, loaf pan, or
-  both. The owner set this rule on 2026-11-22.
+  cold proof, the bakes, the olive-oil brush, and the cooling rest. If the
+  owner's instruction does not name a path, ask: Dutch oven, loaf pan, or both.
+  The owner set this rule on 2026-11-22.
 - **Steps only one path has:** such as the Dutch oven's preheat and shaping,
   or the loaf pan's rise in the pan, change that path.
 
@@ -112,12 +86,12 @@ nor recipe, so a change to it needs no such question.
 
 - [Shared steps](../lib/recipes/shared.ts) hold steps 1–3 and the
   mother-starter refresh, written once. An edit there reaches every recipe
-  file that imports the step, currently all four. Mixing takes each path's
-  dough water in grams, and stretch and fold its closing transfer, as an
-  argument. To change a shared step in one experiment
-  only, replace that file's import with an edited copy that keeps the step's
-  ID. To change one for the baselines while an experiment keeps the old text,
-  give that experiment a copy of the old step first.
+  file that imports the step, currently all four. Each file passes its flour to
+  the starter build and the mix, its dough water in grams to the mix, and its
+  closing transfer to stretch and fold. To change a shared step in one
+  experiment only, replace that file's import with an edited copy that keeps
+  the step's ID. To change one for the baselines while an experiment keeps the
+  old text, give that experiment a copy of the old step first.
 - [Dutch oven baseline](../lib/recipes/dutch-oven/baseline.ts) and
   [experiment](../lib/recipes/dutch-oven/experiment.ts), and
   [loaf pan baseline](../lib/recipes/loaf-pan/baseline.ts) and
