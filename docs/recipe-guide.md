@@ -52,6 +52,14 @@ December 23 bake schedule. The loaf pan stays at 400 g main water.
 [Maurizio Leo’s full method](sourdough/experiments.md#maurizio-leo-whole-wheat-reference-bake)
 remains a separate future trial.
 
+## Dutch oven bulk fermentation — December 26, 2026
+
+Justin restored the separate 2-quart glass proofing container for the Dutch
+oven loaf. After the last fold, lightly oil the bottom and sides, transfer
+the dough once, cover it and put it in the proofing box at 78°F. Shape when
+the dough reaches the 1 qt mark where it meets the glass. This replaces
+the fixed eight-hour rise in the mixing bowl. The loaf pan path is unchanged.
+
 ## Dutch oven preparation — December 23, 2026
 
 Use Cairnspring Organic Whole Grain Expresso for the starter build and
