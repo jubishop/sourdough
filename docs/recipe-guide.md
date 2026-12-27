@@ -39,7 +39,9 @@ The cold loaf stuck where it landed on the liner, and the lifter handles
 interfered with the lid. Keep the handled lifter and center a solid round
 liner on it. Turn the loaf onto a second solid round liner. Move that top
 liner with the dough until the loaf is centered over the bottom liner.
-Lower all three pieces onto the foil pad together, keeping the rim clear.
+The liners are about the same size as the loaf and leave too little edge
+to grip. Use the lifter to lower all three pieces onto the foil pad together.
+Tuck both handles inside so the lid sits flush.
 
 The crust was already dark after 30 minutes covered, when the center
 measured about 130°F. For the next loaf, keep 30 minutes covered at 485°F

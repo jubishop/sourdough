@@ -63,7 +63,7 @@ const steps: RecipeStep[] = [
       'If the loaf lands off center, keep the bottom liner centered on the lifter. Shift the top liner and dough together until the loaf is centered over the bottom liner. The top liner can sit off center.',
       'Score a big X in the smooth top with two diagonal cuts that cross in the center. Start and end each cut about 1 inch from the edge of the dough. Hold the blade straight down and cut ½ inch deep.',
       'Remove the hot Dutch oven. Use the handles to lower the whole stack onto the foil pad in the shallow half. Center the lifter and bottom liner in the pot. Leave all three pieces under the loaf throughout the bake.',
-      'Keep the handles and liner edges clear of the rim so the deep half sits flush when you cover the loaf.',
+      '**Tuck both lifter handles inside the Dutch oven.** Check that the handles and liner edges are clear of the rim, then cover with the deep half so it sits flush.',
     ],
     cue: 'The Dutch oven and lid are extremely hot. Use dry oven mitts and keep your hands clear of the iron.',
   },
