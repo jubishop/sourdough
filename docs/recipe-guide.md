@@ -44,10 +44,12 @@ to grip. Use the lifter to lower all three pieces onto the foil pad together.
 Tuck both handles inside so the lid sits flush.
 
 The crust was already dark after 30 minutes covered, when the center
-measured about 130°F. For the next loaf, keep 30 minutes covered at 485°F
-(500°F dial) and shorten the uncovered finish from 60 to 30 minutes at
-335°F (350°F dial). This supersedes the previous single-liner setup and
-uncovered duration for the Dutch oven only.
+measured about 130°F. For the next Dutch oven loaf, Justin first
+shortened the uncovered finish from 60 to 30 minutes at 335°F (350°F dial).
+He then extended the covered bake from 30 to 40 minutes at 485°F (500°F
+dial) to see whether the center reaches 185°F. Check and record the center
+temperature when the lid comes off at 40 minutes, then begin the uncovered
+finish.
 
 ## Loaf pan water and flour — December 26, 2026
 
