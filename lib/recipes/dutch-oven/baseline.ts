@@ -1,14 +1,12 @@
 // Dutch oven temperatures include the dial settings for this oven.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
-import { buildStarter, mixDough, motherRefresh, stretchAndFold } from '../shared';
+import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
 import type { Recipe, RecipeStep } from '../types';
 
-const flour = 'Cairnspring Organic Whole Grain Expresso Bread Flour';
-
 const steps: RecipeStep[] = [
-  buildStarter(flour),
-  mixDough(420, flour),
+  wakeStarter,
+  mixDough(420),
   stretchAndFold('After the last fold, lightly coat the bottom and sides of the 2-quart glass proofing container with olive oil. Gently transfer the dough into it and cover it.'),
   {
     id: 'bulk',

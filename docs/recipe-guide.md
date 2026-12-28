@@ -2417,6 +2417,12 @@ higher. The reason was not stated.
 
 ## Flour specification
 
+On 2026-12-28, the user asked to remove the exact flour from every live
+recipe and say only 100% whole wheat. The starter build and the mix now read
+"100% whole wheat flour" in both paths. This supersedes every flour name below
+and in the dated decisions above, for the site's wording only; the flour
+actually used is unchanged and stays in the [bake journal](sourdough/README.md).
+
 On 2026-09-05, the user declined specifying flour brands and types for the
 dough and starter and asked to skip this topic. Leave the current flour
 specification unchanged. The starter's flour composition remains unspecified;

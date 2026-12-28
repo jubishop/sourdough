@@ -46,8 +46,9 @@ next-bake changes unless they ask to use the separate Experiment view. While
 the two match, label the loaf pan checklist “Next loaf”. The dated bake
 records distinguish planned settings from results.
 
-On 2026-12-23, the owner chose a different flour for each path. Keep the flour
-choice specific to each path, even while both use the same one.
+On 2026-12-28, the owner asked that the live recipes never name the exact
+flour, only 100% whole wheat. This supersedes the flour named separately for
+each path since 2026-12-23. Record the flour each loaf uses in the bake journal.
 
 [Recipe guide decisions](recipe-guide.md) record each path's quantities, times,
 and temperatures as they change; keep them out of this page.
@@ -56,11 +57,11 @@ and temperatures as they change; keep them out of this page.
 
 First choose the path:
 
-- **Shared steps:** the starter and mixing methods except flour and dough water,
-  stretch and fold except its closing transfer, and the mother-starter
-  refresh change both paths at once.
-- **Steps with a counterpart in both paths:** such as flour, dough water, the
-  cold proof, the bakes, the olive-oil brush, and the cooling rest. If the
+- **Shared steps:** the starter and mixing methods except dough water, stretch
+  and fold except its closing transfer, and the mother-starter refresh change
+  both paths at once.
+- **Steps with a counterpart in both paths:** such as dough water, the cold
+  proof, the bakes, the olive-oil brush, and the cooling rest. If the
   owner's instruction does not name a path, ask: Dutch oven, loaf pan, or both.
   The owner set this rule on 2026-11-22.
 - **Steps only one path has:** such as the Dutch oven's preheat and shaping,
@@ -87,12 +88,12 @@ nor recipe, so a change to it needs no such question.
 
 - [Shared steps](../lib/recipes/shared.ts) hold steps 1–3 and the
   mother-starter refresh, written once. An edit there reaches every recipe
-  file that imports the step, currently all four. Each file passes its flour to
-  the starter build and the mix, its dough water in grams to the mix, and its
-  closing transfer to stretch and fold. To change a shared step in one
-  experiment only, replace that file's import with an edited copy that keeps
-  the step's ID. To change one for the baselines while an experiment keeps the
-  old text, give that experiment a copy of the old step first.
+  file that imports the step, currently all four. Each file passes its dough
+  water in grams to the mix and its closing transfer to stretch and fold. To
+  change a shared step in one experiment only, replace that file's import with
+  an edited copy that keeps the step's ID. To change one for the baselines
+  while an experiment keeps the old text, give that experiment a copy of the
+  old step first.
 - [Dutch oven baseline](../lib/recipes/dutch-oven/baseline.ts) and
   [experiment](../lib/recipes/dutch-oven/experiment.ts), and
   [loaf pan baseline](../lib/recipes/loaf-pan/baseline.ts) and
