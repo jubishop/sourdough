@@ -70,9 +70,10 @@ Then choose the recipe within each chosen path:
 
 - **The recipes match:** apply a recipe change to both, keeping them
   identical, without asking or mentioning the experiment. Edit only the
-  experiment when the owner asks for an experiment or a trial for the next
-  loaf; the switch then reappears on the site. The owner set this rule on
-  2026-11-17.
+  experiment when the owner asks for an experiment by that name; the switch
+  then reappears on the site. Wording such as "next loaf" or "I want to try"
+  means the main recipe. The owner set this rule on 2026-11-17 and corrected
+  a 45-minute bake wrongly made an experiment on 2026-12-28.
 - **The recipes differ:** each change applies to the baseline or the
   experiment. If the owner's instruction does not say which, ask before
   editing. Do not infer the answer from earlier changes or from which recipe
