@@ -33,6 +33,23 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Dutch oven parchment and covered bake — December 28, 2026
+
+Turn the cold loaf out of the banneton onto a sheet of parchment on the
+counter. Trim the parchment until it is just barely wider than the loaf, move
+the two together onto the King Arthur silicone lifter, and center them. Lower
+the lifter onto the foil pad. This replaces both solid round liners from
+December 27 and brings back the parchment omitted on December 23. The foil
+pad, the scoring, and tucking both handles inside are unchanged. Peel off the
+parchment before cooling.
+
+The usual parchment is rated to 450°F, below the covered bake's roughly 485°F.
+
+Bake covered for 45 minutes instead of 40, and check the center temperature
+when the lid comes off. The temperatures and the 30-minute uncovered finish
+are unchanged. Justin asked for both changes in the main recipe, not as an
+experiment.
+
 ## Dutch oven loading and finish — December 27, 2026
 
 The cold loaf stuck where it landed on the liner, and the lifter handles
@@ -50,11 +67,6 @@ He then extended the covered bake from 30 to 40 minutes at 485°F (500°F
 dial) to see whether the center reaches 185°F. Check and record the center
 temperature when the lid comes off at 40 minutes, then begin the uncovered
 finish.
-
-On December 28, the Dutch oven experiment for the next loaf extended the
-covered bake from 40 to 45 minutes, with the center check at 45 minutes. The
-baseline stays at 40 minutes, and the temperatures and 30-minute uncovered
-finish are unchanged.
 
 ## Loaf pan water and flour — December 26, 2026
 

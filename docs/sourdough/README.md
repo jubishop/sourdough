@@ -120,7 +120,7 @@ The [December 22 loaf](bakes/2026-12-22.md) spread when it came out of the pan a
 
 ## Dutch oven result — December 27, 2026
 
-The [December 27 Dutch oven loaf](bakes/2026-12-27.md) was much less gummy. The next Dutch oven bake extends the covered phase to 40 minutes and keeps the 30-minute uncovered finish.
+The [December 27 Dutch oven loaf](bakes/2026-12-27.md) was much less gummy. The next Dutch oven bake extends the covered phase to 45 minutes, keeps the 30-minute uncovered finish, and swaps the round liners for [trimmed parchment](../recipe-guide.md#dutch-oven-parchment-and-covered-bake--december-28-2026).
 
 ## Earlier bake order — December 26, 2026
 

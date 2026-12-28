@@ -35,7 +35,7 @@ Started November 24, 2026. These experiments apply specifically to the covered c
 | LP-21 | [Hotter, shorter bake](#lp-21--hotter-shorter-bake) | Deferred. Keep the preheated loaf-pan method as a later option. |
 | LP-22 | [Matching aluminum loaf pans](#lp-22--matching-aluminum-loaf-pans) | Nordic Ware pair stacks well. Comparison pending, order flexible. |
 | LP-23 | [Transfer to a preheated Lodge pan](#lp-23--transfer-to-a-preheated-lodge-pan) | Later option after LP-21. Check whether the supported loaf keeps its shape. |
-| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | [December 27 result](bakes/2026-12-27.md). Next Dutch oven bake is 40/30. |
+| LP-24 | [Preheated Dutch oven with the current dough](#lp-24--preheated-dutch-oven-with-the-current-dough) | [December 27 result](bakes/2026-12-27.md). Next Dutch oven bake is 45/30. |
 
 ### LP-1 — No scoring
 
@@ -289,7 +289,7 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**December 27, 2026.** The [30/30 bake and photos](bakes/2026-12-27.md) show the first result. Justin reported much less gumminess. For the next Dutch oven bake, check for 185°F at 45 minutes covered (extended from 40 on December 28) and keep the 30-minute finish. The dated record includes the revised liner and lid setup. The plans below predate this bake.
+**December 27, 2026.** The [30/30 bake and photos](bakes/2026-12-27.md) show the first result. Justin reported much less gumminess. For the next Dutch oven bake, check for 185°F at 45 minutes covered (extended from 40 on December 28) and keep the 30-minute finish. Load it on [trimmed parchment over the lifter](../recipe-guide.md#dutch-oven-parchment-and-covered-bake--december-28-2026), without the round liners. The plans below predate this bake.
 
 **Possible follow-up.** [Compare a same-day final proof with the overnight loaf](#same-day-final-proof-versus-overnight-refrigeration) if the cooled crumb still sticks to the knife.
 
