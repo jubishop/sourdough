@@ -289,7 +289,7 @@ Compare the loaf’s height and shape immediately before and after transfer, bef
 
 ### LP-24 — Preheated Dutch oven with the current dough
 
-**December 27, 2026.** The [30/30 bake and photos](bakes/2026-12-27.md) show the first result. Justin reported much less gumminess. For the next Dutch oven bake, check for 185°F at 40 minutes covered and keep the 30-minute finish. The dated record includes the revised liner and lid setup. The plans below predate this bake.
+**December 27, 2026.** The [30/30 bake and photos](bakes/2026-12-27.md) show the first result. Justin reported much less gumminess. For the next Dutch oven bake, check for 185°F at 45 minutes covered (extended from 40 on December 28) and keep the 30-minute finish. The dated record includes the revised liner and lid setup. The plans below predate this bake.
 
 **Possible follow-up.** [Compare a same-day final proof with the overnight loaf](#same-day-final-proof-versus-overnight-refrigeration) if the cooled crumb still sticks to the knife.
 

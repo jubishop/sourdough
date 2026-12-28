@@ -51,6 +51,11 @@ dial) to see whether the center reaches 185°F. Check and record the center
 temperature when the lid comes off at 40 minutes, then begin the uncovered
 finish.
 
+On December 28, the Dutch oven experiment for the next loaf extended the
+covered bake from 40 to 45 minutes, with the center check at 45 minutes. The
+baseline stays at 40 minutes, and the temperatures and 30-minute uncovered
+finish are unchanged.
+
 ## Loaf pan water and flour — December 26, 2026
 
 Later on December 26 Justin chose the familiar loaf pan schedule for the
