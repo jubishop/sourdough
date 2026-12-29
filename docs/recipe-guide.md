@@ -2137,8 +2137,9 @@ sessions". The step's title and its first sentence, "Stretch and fold for four
 to six sessions", still describe the sessions.
 
 On 2026-12-29, the user changed the rest before each stretch and fold session
-from 20–30 to 25–30 minutes in all versions of both baking paths. The first
-rest still begins after the Rubaud round at the end of mixing.
+from 20–30 to 25–30 minutes, then to 25–35 minutes in all versions of both
+baking paths. Increase the rest time slightly with each set.
+The first rest still begins after the Rubaud round at the end of mixing.
 
 With no autolyse, the checklist now has 11 numbered steps. Mixing is Step 2,
 squash and fold is Step 3, bulk is Step 4, shaping is Step 5, cold proof is
