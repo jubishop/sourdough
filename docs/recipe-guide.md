@@ -33,6 +33,12 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Dutch oven finish — December 30, 2026
+
+After [the December 30 bake](sourdough/bakes/2026-12-30.md), Justin shortened
+the uncovered finish from 30 to 15 minutes at 335°F (350°F dial). Keep the
+45-minute covered bake and the 185°F center check at lid removal.
+
 ## Dutch oven parchment and covered bake — December 28, 2026
 
 Turn the cold loaf out of the banneton onto a sheet of parchment on the
