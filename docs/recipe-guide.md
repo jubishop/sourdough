@@ -35,9 +35,12 @@ decision that supersedes the earlier 12–24-hour range.
 
 ## Dutch oven finish — December 30, 2026
 
-After [the December 30 bake](sourdough/bakes/2026-12-30.md), Justin shortened
-the uncovered finish from 30 to 15 minutes at 335°F (350°F dial). Keep the
-45-minute covered bake and the 185°F center check at lid removal.
+For [the December 30 bake](sourdough/bakes/2026-12-30.md), Justin baked
+45 minutes covered and shortened the uncovered finish from 30 to 15 minutes.
+The center was well above 185°F at lid removal. For the next loaf, shift
+five minutes to the uncovered phase to allow more drying. Bake covered for
+40 minutes at 485°F (500°F dial), check the center against the 185°F target,
+then bake uncovered for 20 minutes at 335°F (350°F dial).
 
 ## Dutch oven parchment and covered bake — December 28, 2026
 

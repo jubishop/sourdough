@@ -167,7 +167,7 @@ and the [custom Dutch oven trial](experiments.md#lp-24--preheated-dutch-oven-wit
 - [December 19 — LP-18, improved crumb at 400 g with residual tackiness and little sourness](bakes/2026-12-19.md)
 - [December 22 — LP-19, spread at 30 minutes, very gummy crumb, three exterior photos and a slice](bakes/2026-12-22.md)
 - [December 27 — LP-24, much less gummy Dutch oven loaf, exterior and crumb photos](bakes/2026-12-27.md)
-- [December 30 — Dutch oven, 45 minutes covered and 15 minutes uncovered](bakes/2026-12-30.md)
+- [December 30 — Dutch oven, loose and well-aerated crumb after 45 minutes covered and 15 uncovered, 40/20 planned](bakes/2026-12-30.md)
 
 Historical plans in these files may have been superseded. Use the most recent verified bake notes and the working decisions above when planning future tests.
 
