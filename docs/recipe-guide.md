@@ -1043,7 +1043,7 @@ order and keep the loaf refrigerated until the Dutch oven is ready.
 
 On 2026-09-17, the user requested that the recipe show only the temperatures
 they set on their oven, so the instructions are easy to read. The settings
-were 500°F for preheating, 475°F for the covered bake, and 435°F for the
+were 500°F for preheating, 475°F for the covered bake, and 445°F for the
 uncovered bake in the schedule and checklist, including step titles. This superseded the
 earlier same-day choice to put the adjusted settings in parentheses beside
 the target temperatures.
