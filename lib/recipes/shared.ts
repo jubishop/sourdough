@@ -44,8 +44,8 @@ export const stretchAndFold = (transfer: string): RecipeStep => ({
   time: '4–6 sessions · 20–45 min before each',
   icon: RotateCcw,
   title: 'Stretch and fold',
-  body: 'Stretch and fold for four to six sessions. Start with the Rubaud method until the gluten has started to develop. Rest 20–45 minutes before each session, starting after the Rubaud round at the end of mixing.',
-  cue: `Increase the rest time slightly with each set. During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
+  body: 'Stretch and fold for four to six sessions. Start with the Rubaud method until the gluten has started to develop. After the Rubaud round at the end of mixing, rest 20 minutes before the first session. Add 5 minutes to each successive rest.',
+  cue: `Rest 20, 25, 30, and 35 minutes before sessions 1–4. If you continue, rest 40 minutes before session 5 and 45 minutes before session 6. During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
 });
 
 export const motherRefresh: Recipe['motherRefresh'] = {
