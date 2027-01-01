@@ -33,6 +33,14 @@ Cold-proof timing is also flexible within 8–16 hours at approximately 38°F.
 See [Cold-proof timing and flavor](#cold-proof-timing-and-flavor) for the
 decision that supersedes the earlier 12–24-hour range.
 
+## Dutch oven temperature change — January 1, 2027
+
+The thin edges of [the January 1 loaf](sourdough/bakes/2027-01-01.md)
+started to scorch immediately after uncovering. For the next bake, turn the
+dial from 500°F to 350°F at 30 minutes, leaving the lid on for 10 more
+minutes as the oven cools. Keep the center-temperature check at 40 minutes
+and the 20-minute uncovered finish with the dial at 350°F.
+
 ## Dutch oven finish — December 30, 2026
 
 For [the December 30 bake](sourdough/bakes/2026-12-30.md), Justin baked
