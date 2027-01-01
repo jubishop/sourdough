@@ -41,10 +41,10 @@ export const mixDough = (waterGrams: number): RecipeStep => {
 export const stretchAndFold = (transfer: string): RecipeStep => ({
   id: 'slap-and-fold',
   phase: 'Day 1',
-  time: '4–6 sessions · 20–35 min before each',
+  time: '4–6 sessions · 20–45 min before each',
   icon: RotateCcw,
   title: 'Stretch and fold',
-  body: 'Stretch and fold for four to six sessions. Start with the Rubaud method until the gluten has started to develop. Rest 20–35 minutes before each session, starting after the Rubaud round at the end of mixing.',
+  body: 'Stretch and fold for four to six sessions. Start with the Rubaud method until the gluten has started to develop. Rest 20–45 minutes before each session, starting after the Rubaud round at the end of mixing.',
   cue: `Increase the rest time slightly with each set. During every wait, keep the dough covered in the glass bowl outside the proofing box. ${transfer}`,
 });
 
