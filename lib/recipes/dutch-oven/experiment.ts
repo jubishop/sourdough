@@ -46,7 +46,7 @@ const steps: RecipeStep[] = [
     icon: Flame,
     title: 'Preheat to 485°F · dial 500°F',
     body: 'Loosely crumple aluminum foil and flatten it into a level disk about **¼ inch thick**. Fit it to the bottom of the shallow half of the Dutch oven. Set the dial to **500°F** and preheat both halves with the foil in place for at least 60 minutes.',
-    cue: 'Keep the silicone lifter out until loading. Leave the dial at 500°F for the first 30 minutes of baking. Check that the oven stays within the lifter’s 500°F limit.',
+    cue: 'Keep the silicone lifter out until loading. Leave the dial at 500°F for the first 20 minutes of baking. Check that the oven stays within the lifter’s 500°F limit.',
   },
   {
     id: 'load',
@@ -71,7 +71,7 @@ const steps: RecipeStep[] = [
     time: '40 min covered',
     icon: CookingPot,
     title: 'Bake covered · dial 500°F, then 350°F',
-    body: 'Bake covered for **30 minutes** with the dial at **500°F**. Without opening the oven, turn the dial down to **350°F** and bake for **10 more minutes** with the lid on.',
+    body: 'Bake covered for **20 minutes** with the dial at **500°F**. Without opening the oven, turn the dial down to **350°F** and bake for **20 more minutes** with the lid on.',
     cue: 'At 40 minutes, remove the lid and let the steam clear. If you can reach the loaf safely, slide the rack partway out and leave the Dutch oven on it. Use an instant-read thermometer to check and record the temperature at the center of the loaf. The target is **185°F**. Slide the rack back in.',
   },
   {
