@@ -127,10 +127,10 @@ Vercel CLI, deploy with
 run it with `--check-only`. The Mac deploys a commit published elsewhere again,
 harmlessly.
 
-After a change to layout, behavior, dependencies, or build configuration, which
-wording can't confirm, also open the public URL in a browser without a session.
-Check that the recipe, styles, and sharing image load, that checklist progress
-persists, and that the mobile layout holds.
+After a change to appearance, behavior, dependencies, or build configuration,
+which wording can't confirm, also open the public URL in a browser without a
+session. Check that the recipe, styles, and sharing image load, that checklist
+progress persists, and that the mobile layout holds.
 
 Documentation, comments, formatting-only edits, and other functionally
 immaterial changes do not require deployment. The user requested this
