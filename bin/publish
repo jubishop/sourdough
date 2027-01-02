@@ -4,10 +4,11 @@
 Usage: bin/publish [--check-only] [--gone TEXT]... [TEXT]...
 
 Give each TEXT as wording the change added, and each --gone TEXT as wording it
-removed, copied from the source. The check reads the page and the scripts it
-loads, which hold every path's recipes, and tries again for half a minute,
-since the domain can serve the previous build just after a deploy. Without any
-text it confirms only that the page and its scripts load.
+removed, copied from the source and used nowhere else in it. The check reads
+the page and the scripts it loads, which hold every path's recipes, and tries
+again for half a minute, since the domain can serve the previous build just
+after a deploy. Without any text it confirms only that the page and its scripts
+load.
 
 HEAD must already be on origin/main. The owner's Mac deploys through its
 ~/bin/auto-deploy, and any other machine through bin/vercel-deploy.
@@ -90,8 +91,12 @@ def check(texts, gone):
             return 0
     print("\n".join(wrong), file=sys.stderr)
     if any(problem.startswith("not served") for problem in wrong):
-        print("Only the page's default view, the Dutch oven baseline, holds values the code fills in, such as the "
-              "dough water; for another view, give the wording around them.", file=sys.stderr)
+        print("Only the page's default view, the Dutch oven baseline, holds text the code assembles. For another view, "
+              "give wording from one string in the source, and check a value the code fills in, such as the dough "
+              "water, in a browser.", file=sys.stderr)
+    if any(problem.startswith("still served") for problem in wrong):
+        print("Wording that another path, recipe, or step still uses stays served. If the source still has it, give "
+              "wording that only this change removed.", file=sys.stderr)
     return 1
 
 
