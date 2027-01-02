@@ -1,6 +1,7 @@
-// The loaf pan experiment: what the owner is trying on the next loaf pan bake.
-// The site highlights every difference from the loaf pan baseline, so edit only
-// what the experiment changes.
+// The loaf pan experiment. It matches the loaf pan baseline, and every
+// change goes to both files, until the owner asks for an experiment by that
+// name. The site highlights every difference, so edit only what the experiment
+// changes.
 import { CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';

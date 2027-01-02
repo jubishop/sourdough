@@ -6,11 +6,12 @@ status: current
 
 The site holds two baking paths, Dutch oven and loaf pan, which share the
 starter and mixing methods, stretch and fold, and the mother-starter refresh.
-Each path holds two complete recipes. The baseline is the path's main recipe.
-The experiment is what the owner is trying on the next loaf, and the site
-highlights every way it differs from that path's baseline. While a path's two
-recipes match, that path has no experiment, the site shows only its baseline,
-and that baseline may hold changes the owner has not baked yet.
+Each path holds two complete recipes. The baseline is the path's main recipe,
+which the owner changes from loaf to loaf. The experiment is a separate trial,
+made only when they ask for one by that name, and the site highlights every way
+it differs from that path's baseline. While a path's two recipes match, that
+path has no experiment, the site shows only its baseline, and that baseline may
+hold changes the owner has not baked yet.
 
 ## Decision
 

@@ -1,6 +1,7 @@
-// The Dutch oven experiment: what the owner is trying on the next loaf. The site
-// highlights every difference from the Dutch oven baseline, so edit only what the
-// experiment changes.
+// The Dutch oven experiment. It matches the Dutch oven baseline, and every
+// change goes to both files, until the owner asks for an experiment by that
+// name. The site highlights every difference, so edit only what the experiment
+// changes.
 import { Circle, CookingPot, Flame, FlaskConical, Snowflake, Sparkles } from 'lucide-react';
 
 import { mixDough, motherRefresh, stretchAndFold, wakeStarter } from '../shared';
