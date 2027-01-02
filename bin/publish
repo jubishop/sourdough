@@ -1,0 +1,125 @@
+#!/usr/bin/env python3
+"""Deploy the pushed commit to the live site now and confirm the site serves it.
+
+Usage: bin/publish [--check-only] [--gone TEXT]... [TEXT]...
+
+Give each TEXT as wording the change added, and each --gone TEXT as wording it
+removed, copied from the source. The check reads the page and the scripts it
+loads, which hold every path's recipes, and tries again for half a minute,
+since the domain can serve the previous build just after a deploy. Without any
+text it confirms only that the page and its scripts load.
+
+HEAD must already be on origin/main. The owner's Mac deploys through its
+~/bin/auto-deploy, and any other machine through bin/vercel-deploy.
+--check-only skips the deploy, as after one through the connected Vercel tool.
+"""
+
+import argparse
+import html
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+
+sys.dont_write_bytecode = True
+from _vercel import ROOT, pushed_commit
+
+SITE = "https://sourdough.jubishop.com"
+# Vercel's bot protection has blocked about 30 requests in five minutes, and
+# one try can take eight, so keep the tries few and fetch each script once.
+TRIES = 4
+SECONDS_BETWEEN_TRIES = 10
+
+
+def deploy():
+    commit = pushed_commit("HEAD")
+    auto_deploy = Path.home() / "bin" / "auto-deploy"
+    command = [auto_deploy, "sourdough"] if auto_deploy.exists() else [ROOT / "bin" / "vercel-deploy", commit]
+    return subprocess.run(command, cwd=ROOT).returncode
+
+
+def fetch(path):
+    with urllib.request.urlopen(SITE + path, timeout=20) as response:
+        return response.read().decode()
+
+
+def plain(text):
+    """Return text without bold marks, escaped quotes, or line breaks, so source wording matches what is served."""
+    return " ".join(re.sub(r"\\(?=[\"'`])", "", text.replace("**", "")).split())
+
+
+def served(scripts):
+    """Return the text of the live page and its scripts, keeping each script fetched in scripts."""
+    page = fetch("/")
+    for path in set(re.findall(r'/_next/static/[^"\\\s]+\.js', page)):
+        if path not in scripts:
+            scripts[path] = fetch(path)
+    visible = html.unescape(re.sub(r"<!--.*?-->|<[^>]+>", "", page))
+    return [plain(visible), *(plain(scripts[path]) for path in scripts if path in page)]
+
+
+def problems(texts, gone, scripts):
+    sources = served(scripts)
+    if len(sources) == 1:
+        return ["the page loads no scripts"]
+    found = {text: any(plain(text) in source for source in sources) for text in [*texts, *gone]}
+    return [f"not served: {text}" for text in texts if not found[text]] + [
+        f"still served: {text}" for text in gone if found[text]]
+
+
+def check(texts, gone):
+    scripts = {}
+    for attempt in range(TRIES):
+        if attempt:
+            time.sleep(SECONDS_BETWEEN_TRIES)
+        try:
+            wrong = problems(texts, gone, scripts)
+        except urllib.error.HTTPError as error:
+            wrong = [f"{error.url} answered HTTP {error.code}"]
+            if error.code in (403, 429):
+                wrong.append("Vercel's bot protection may be blocking scripts; check the site in a browser instead.")
+                break
+        except OSError as error:
+            wrong = [f"{SITE} can't be read: {error}"]
+        if not wrong:
+            print(f"{SITE} serves the change." if texts or gone else
+                  f"{SITE} and its scripts load. No text was given, so check the change itself in a browser.")
+            return 0
+    print("\n".join(wrong), file=sys.stderr)
+    if any(problem.startswith("not served") for problem in wrong):
+        print("Only the page's default view, the Dutch oven baseline, holds values the code fills in, such as the "
+              "dough water; for another view, give the wording around them.", file=sys.stderr)
+    return 1
+
+
+def main():
+    parser = argparse.ArgumentParser(usage=argparse.SUPPRESS, description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("texts", nargs="*", metavar="TEXT")
+    parser.add_argument("--gone", action="append", default=[], metavar="TEXT")
+    parser.add_argument("--check-only", action="store_true")
+    arguments = parser.parse_args()
+    if not all(plain(text) for text in [*arguments.texts, *arguments.gone]):
+        parser.error("a TEXT is empty")
+    try:
+        if not arguments.check_only:
+            failed = deploy()
+            if failed:
+                print("The deploy didn't succeed, so the live site wasn't checked.", file=sys.stderr)
+                return failed
+        return check(arguments.texts, arguments.gone)
+    except subprocess.CalledProcessError as error:
+        print(error.stderr.decode().strip() or error, file=sys.stderr)
+        return 1
+    except RuntimeError as error:
+        print(error, file=sys.stderr)
+        return 1
+    except KeyboardInterrupt:
+        return 130
+
+
+if __name__ == "__main__":
+    sys.exit(main())

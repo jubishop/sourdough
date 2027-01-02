@@ -110,18 +110,27 @@ the owner's `~/bin/auto-deploy` runs
 alerts and gives up on that commit.
 
 After the commit and push that
-[`AGENTS.md`](../AGENTS.md#complete-every-change) requires, have it deploy right
-away when the change affects recipe content, application behavior, appearance,
+[`AGENTS.md`](../AGENTS.md#complete-every-change) requires, publish at once when
+the change affects recipe content, application behavior, appearance,
 dependencies, or build/runtime configuration:
 
 ```sh
-~/bin/auto-deploy sourdough
+bin/publish "<wording the change added>" --gone "<wording it removed>"
 ```
 
-It waits for Vercel's deployment to end and fails unless that succeeded. An
-agent that isn't on the Mac can deploy with the connected Vercel tool, below,
-and the Mac then deploys the same commit again, harmlessly. Then verify the live
-production site.
+On the Mac it runs `~/bin/auto-deploy sourdough`, and elsewhere
+`bin/vercel-deploy`. Either waits for Vercel's deployment to end and fails
+unless that succeeded. It then checks the live page, and the scripts that hold
+the views the page doesn't open on, for the wording. Without an authenticated
+Vercel CLI, deploy with
+[the connected Vercel tool](#publish-through-the-connected-vercel-tool), then
+run it with `--check-only`. The Mac deploys a commit published elsewhere again,
+harmlessly.
+
+After a change to layout, behavior, dependencies, or build configuration, which
+wording can't confirm, also open the public URL in a browser without a session.
+Check that the recipe, styles, and sharing image load, that checklist progress
+persists, and that the mobile layout holds.
 
 Documentation, comments, formatting-only edits, and other functionally
 immaterial changes do not require deployment. The user requested this
@@ -243,13 +252,14 @@ needs [the CLI](#publish-through-the-cli) instead.
 Poll the returned deployment ID with `get_deployment`, setting `idOrUrl` to
 it and `teamId` to the team ID, until it reaches `READY` or a terminal
 failure. If it fails, read its build logs with `list_deployment_events`.
-Then verify the intended content at the production URL above, rather than
-treating an upload, a Git push, or an initializing deployment as publication.
-On 2026-11-03, Vercel's bot protection began answering a `curl` polling loop
-against the production URL with a 403 "Vercel Security Checkpoint" page after
-about 30 requests in five minutes. A browser passed the challenge and showed
-the new content. Verify in a browser, or check once after `READY`, rather than
-polling the production URL with a script.
+Then confirm the live site with `bin/publish --check-only`, as
+[when deployment is required](#when-deployment-is-required) describes, rather
+than treating an upload, a Git push, or an initializing deployment as
+publication. On 2026-11-03, Vercel's bot protection began answering a `curl`
+polling loop against the production URL with a 403 "Vercel Security Checkpoint"
+page after about 30 requests in five minutes. A browser passed the challenge
+and showed the new content. So don't poll the production URL with a script of
+your own; `bin/publish` makes at most about 20 requests.
 
 These steps follow the connected tool schemas as checked on 2026-11-18;
 Vercel's [MCP tool reference](https://vercel.com/docs/agent-resources/vercel-mcp/tools)
@@ -270,8 +280,8 @@ bin/vercel-deploy
 
 It fetches `origin/main` and deploys it to production, or a revision given as
 its argument, which must already be on `origin/main`; add `--force` to build
-without the build cache. The CLI waits for the build and exits nonzero if it fails; then
-verify the production site as the connected-tool steps describe. No database,
+without the build cache. The CLI waits for the build and exits nonzero if it
+fails; then confirm the live site with `bin/publish --check-only`. No database,
 authentication keys, or secret environment values are needed. Keep the
 production domain accessible to anonymous visitors.
 
@@ -300,7 +310,3 @@ Vercel's [Next.js integration](https://vercel.com/docs/frameworks/full-stack/nex
 supports this deployment. Its
 [system environment variables](https://vercel.com/docs/environment-variables/system-environment-variables)
 provide the generated hostnames. These references were checked on 2026-09-05.
-
-After deployment, check the public URL without a session. Confirm the recipe,
-styles, and sharing image load, then check checklist persistence and the
-mobile layout.

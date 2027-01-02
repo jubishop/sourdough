@@ -99,8 +99,8 @@ checks need only Python 3.9 or later and ShellCheck. These follow the
 
 The owner's Mac deploys each push to `main` that affects the site to Vercel, as
 [when deployment is required](site-and-hosting.md#when-deployment-is-required)
-describes, with the call that does so at once. A Git push alone does not prove
-that production updated.
+describes. `bin/publish` does so at once and confirms the live site, since a Git
+push alone does not prove that production updated.
 
 ## Project Starter
 
